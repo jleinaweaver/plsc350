@@ -60,7 +60,7 @@ Justin Leinaweaver (Fall 2026)
 
 - [Week 10: Can the ICC help us reduce global torture?]{style="color:gray;"}
 
-- [Week 11: Case Studies of ICC Effectiveness]{style="color:gray;"}
+- [Week 11: Wrapping-up Section 2]{style="color:gray;"}
 
 ::: notes
 

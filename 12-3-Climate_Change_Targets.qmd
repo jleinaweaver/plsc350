@@ -1,0 +1,482 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r, echo = FALSE, warning = FALSE, message = FALSE}
+library(tidyverse)
+```
+
+<br>
+
+**Section 3: How effective have international institutions been in addressing global climate change?**
+
+- Should we cut total emissions, per capita emissions, or historical emissions?
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Review Canvas submissions
+
+2. [Our World in Data link](https://ourworldindata.org/co2-emissions)
+
+<br>
+
+**SLIDE**: Recapping our work so far
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in addressing global climate change?**
+
+<br>
+
+Week 12: Defining and Measuring the Outcome
+
+::: {.incremental}
+- Barrett's (2003) necessary conditions for environmental effectiveness
+
+- Young's (2011) tests of effectiveness
+
+- How is climate change currently impacting our world?
+
+- Brainstorming designs for international institutions
+:::
+
+::: notes
+
+This week we've been setting the baseline for our work to come in trying to answer this research question
+
+<br>
+
+**REVEAL**: First we explored Scott Barrett's case study of the fur seals in the Bering Sea
+
+- **What do Barrett's necessary conditions add to our other tools for designing an international institution?**
+
+    - Create an Aggregate Gain
+    - Distribute the Gain
+    - Deter Non-Participation
+    - Deter Non-Compliance
+    - Deter Entry by Third Parties
+
+<br>
+
+**REVEAL**: Then we discussed Oran Young's review of the academic literature analyzing the effectiveness of international environmental regimes
+
+- **What does Young's review of the literature help us understand about designing an effective international institution?**
+
+<br>
+
+Young argued in that piece that we should prefer tests rooted in the no-regime counterfactual
+
+- **What would it mean to apply that to the international climate regime?**
+
+- **In other words, what should we compare the impact of the climate treaties against?**
+
+- (The no-regime counterfactual: “In every case, we want to compare the actual course of events regarding the relevant problem with what would have happened in the no-regime counterfactual” (19854).)
+
+- Complicated because it requires precise information describing a world we can never observe because it never existed
+
+<br>
+
+**REVEAL**: Next, you each brought in cases to help us see how climate change is currently impacting our world
+
+- **What are the strongest conclusions we are willing to draw about the importance of climate change based on those cases?**
+
+<br>
+
+**REVEAL**: Finally, we ended last class by applying our tools of design to the global climate change problem
+
+- **What were your takeaways from thinking through combating climate change with an international institution?**
+
+<br>
+
+**SLIDE**: Today I want to us to discuss how the global climate negotiations are frequently bogged down by arguments about measurement
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Choosing the "right" target for action...**
+
+![](Images/12_3-annual-co2-emissions-global_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Clearly, the world has an issue with anthropogenic emissions
+
+- The science is ABSOLUTELY clear on this fact
+
+- CO2 and GhGs capture heat and trap it in our atmosphere which destabilizes the climate system
+
+- Preventing this dangerous dynamic will require us to emit less GhGs (or rapidly learn to capture and dispose of them)
+
+<br>
+
+The problem is that deciding WHICH emissions to cut and HOW to cut them are political questions
+
+- For class today I asked you to review the three main points of debate that the global community continues to grapple with to this day
+
+- This is FAR from a settled issue and you need to understand it deeply before we dig into the global negotiations and institutions next week
+
+<br>
+
+*Split class into small groups (3) for brainstorming purposes leading to class discussion*
+
+- Go sit with your group
+
+<br>
+
+**SLIDE**: Option 1
+
+:::
+
+
+
+
+## Option 1 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**We should focus on reducing absolute total emissions**
+
+![](Images/12_3-annual-co2-emissions-per-country_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Groups discuss your Canvas work on option 1 and get ready to report back
+
+- What is the strongest argument we can make that THIS is the correct target for global climate action?
+
+<br>
+
+*Build argument diagram ON BOARD as a class (notes Fall 2026)*
+
+- Total emissions ARE the problem, so target the biggest emitters
+
+- Most straightforward to measure
+
+- Most straightforward to assign accountability
+
+
+<br>
+
+**Who are the top "offenders" according to this metric?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## Option 1 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**We should focus on reducing absolute total emissions**
+
+![](Images/12_3-annual-co2-emissions-per-country-map_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Here's our map of biggest offenders using this measure of emissions
+
+<br>
+
+**How does this impact our thinking about the strength of this argument?**
+
+- **Is this the "right" list of first-movers (e.g. those who should carry the costs first)? Why or why not**
+
+<br>
+
+**SLIDE**: Option 2
+
+:::
+
+
+
+
+
+## Option 2 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**We should focus on reducing per capita emissions**
+
+![](Images/12_3-co-emissions-per-capita_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Groups discuss your Canvas work on option 2 and get ready to report back
+
+- What is the strongest argument we can make that THIS is the correct target for global climate action?
+
+<br>
+
+*Build argument diagram ON BOARD as a class (notes Fall 2026)*
+
+- Assigns responsibility to the individual level
+
+- Leads directly to pro-efficiency arguments (?)
+
+- More equitable approach than total emissions
+
+<br>
+
+**Who are the top "offenders" according to this metric?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## Option 2 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**We should focus on reducing per capita emissions**
+
+![](Images/12_3-co-emissions-per-capita_map_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Here's our map of biggest offenders using this measure of emissions
+
+<br>
+
+**How does this impact our thinking about the strength of this argument?**
+
+- **Is this the "right" list of first-movers (e.g. those who should carry the costs first)? Why or why not**
+
+<br>
+
+**SLIDE**: Option 3
+
+:::
+
+
+
+
+## Option 3 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**We should focus on reducing cumulative emissions**
+
+![](Images/12_3-cumulative-co-emissions_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Groups discuss your Canvas work on option 3 and get ready to report back
+
+- What is the strongest argument we can make that THIS is the correct target for global climate action?
+
+<br>
+
+*Build argument diagram ON BOARD as a class (notes Fall 2026)*
+
+- You got rich on emissions, now pay the costs!
+
+- Nobody actually starts from zero
+
+- Appeals directly to the developing world
+
+<br>
+
+**Who are the top "offenders" according to this metric?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## Option 3 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**We should focus on reducing cumulative emissions**
+
+![](Images/12_3-cumulative-co-emissions-map_v2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Here's our map of biggest offenders using this measure of emissions
+
+<br>
+
+**How does this impact our thinking about the strength of this argument?**
+
+- **Is this the "right" list of first-movers (e.g. those who should carry the costs first)? Why or why not**
+
+<br>
+
+**SLIDE**: Out of curiosity, can we combine all three measures?
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r}
+# Pull data from Our World in Data to compare across the three options
+library(jsonlite)
+
+# Fetch the data
+d_cumulative <- read.csv("https://ourworldindata.org/grapher/cumulative-co-emissions.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map")
+
+d_total <- read.csv("https://ourworldindata.org/grapher/annual-co2-emissions-per-country.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map")
+
+d_pc <- read.csv("https://ourworldindata.org/grapher/co-emissions-per-capita.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map")
+
+# # Fetch the metadata
+# metadata <- fromJSON("https://ourworldindata.org/grapher/cumulative-co-emissions.metadata.json?v=1&csvType=filtered&useColumnShortNames=true&tab=map")
+
+# Merge the datasets
+# Covert each emissions measure into quartiles
+# Count all "top quartile" scores
+
+d <- left_join(d_total, d_pc, by = "code") %>%
+  left_join(., d_cumulative, by = "code") |>
+  tibble() |>
+  select(state = entity.x, code, year = year.x, emissions_total, emissions_total_per_capita, cumulative_emissions_total)
+
+d2 <- d |>
+  mutate(
+    total_top25pct = case_when(
+      emissions_total >= quantile(d$emissions_total, probs = .75, na.rm = TRUE) ~ 1,
+      TRUE ~ 0
+    ),
+    pc_top25pct = case_when(
+      emissions_total_per_capita >= quantile(d$emissions_total_per_capita, probs = .75, na.rm = TRUE) ~ 1,
+      TRUE ~ 0
+    ),
+    cumulative_top25pct = case_when(
+      cumulative_emissions_total >= quantile(d$cumulative_emissions_total, probs = .75, na.rm = TRUE) ~ 1,
+      TRUE ~ 0
+    ),
+    Total = total_top25pct + pc_top25pct + cumulative_top25pct
+  )
+
+# Map it!
+# library(countrycode)
+# countrycode::guess_field(d$code)
+library(sf)
+library(rnaturalearth)
+library(rnaturalearthdata)
+library(countrycode)
+
+world <- ne_countries(scale = "medium", returnclass = "sf")
+
+d3 <- left_join(world, d2, by = c("adm0_a3" = "code"))
+
+ggplot(data = d3) +
+  geom_sf(aes(fill = factor(Total))) +
+  labs(fill = "", title = "Countries with the 'highest' emissions across three measures") +
+  scale_fill_manual(values = c("green3", "yellow2", "orange", "red"))
+
+```
+
+::: notes
+
+I pulled the data from Our World in Data and used it to flag the top quartile of emissions in each category
+
+- For example, countries in the top quartile (75th percentile and above) of total emissions get flagged with a "1"
+
+- Then I repeated that for the per capita data and the historical data
+
+- I then added them together
+
+- SO, a "3" means you were in the top quartile of emitters for ALL THREE measures
+
+- A "2" is bad on two of the three, etc.
+
+- **Make sense?**
+
+<br>
+
+**Does this help us?**
+
+- **Is this a way to address the debate about primary responsibility? Why or why not?**
+
+<br>
+
+**SLIDE**: Secret option 4?
+
+:::
+
+
+
+## Option 4 {background-image="./Images/background-scales_justice_v3.png"}
+
+**We should focus on adaptation, NOT mitigation**
+
+::: {.fragment}
+
+![](Images/12_3-adaptation_strategies.png){.absolute width="750" bottom=0 left=175}
+
+:::
+
+::: notes
+
+[Ideas from the Global Center on Adaptation](https://gca.org/12-great-examples-of-how-countries-are-adapting-to-climate-change/)
+
+<br>
+
+I want to take a brief moment just to highlight that given the complexity of the challenge, some are actively arguing for an approach that ignores mitigation
+
+- **REVEAL**
+
+<br>
+
+Adaptation basically means hardening infrastructure and agriculture so we can survive in a much hotter more unstable climate
+
+- *Read ideas from slide*
+
+<br>
+
+**Do we have any objections to a plan that allows the world to keep emitting GhGs, and focuses spending on surviving the worst parts of climate change to come?**
+
+<br>
+
+**SLIDE**: For next class
+
+:::
+
+
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+
+**Analyzing the Big Picture Framing of the UNFCCC**
+
+- Review the pre-negotiation of the convention, and
+
+- Identify who won the emissions framing battle 
+
+:::
+::: notes
+
+<br>
+
+**Questions on the assignment?**
+
+<br>
+
+Canvas ASSIGNMENT: Analyzing the Big Picture Framing of the UNFCCC
+
+Based on the UN General Assembly resolutions (43/53, 44/207, 45/212 and 46/169) that structured the negotiations and the opening of the convention itself (the UNFCCC preamble and Articles 1, 2 and 3), who do you think "won" the debate we explored last class? 
+
+Make an argument and be sure to support it with specific citations to the evidence.
+
+:::

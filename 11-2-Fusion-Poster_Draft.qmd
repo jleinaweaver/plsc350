@@ -1,0 +1,253 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r}
+# background-size="1920px 1080px"
+library(tidyverse)
+library(readxl)
+```
+
+<br>
+
+**Section 2: How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+- Design a research poster
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Review Canvas submissions
+
+2. HAVE THE CLASS CIRCLE UP SEMINAR STYLE
+
+<br>
+
+**SLIDE**: The assignment prompt
+
+:::
+
+
+
+
+## Design a Fusion Day poster {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+Your assignment is to produce a research poster for Fusion Day that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source** of the weakness and **makes a recommendation** for how the international community can address this weakness.
+
+::: notes
+
+Here is what you are working on this week
+
+- **Any big picture questions on the assignment?**
+
+<br>
+
+As you shift into the design phase of your project, I want to offer you some advice for making a compelling research poster
+
+- Remember, your target is a non-expert audience who, we assume, can be convinced that global human rights issues are important
+
+- Your job is to catch their eye as they walk by and draw them in to learn more about your project!
+
+<br>
+
+**SLIDE**: A bad strategy looks like this...
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/11_2-bad_research_poster.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Your poster should not look like you've squeezed a research paper onto a poster board.
+
+<br>
+
+**SLIDE**: Wordy doesn't have to mean off-putting though
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/11_2-Better_Poster.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+This poster may border on too wordy, BUT undoubtedly this is compelling
+
+- The map and photos do a great job drawing the eye
+
+<br>
+
+**SLIDE**: Another cool one
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/11_2-Better_Poster2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+My general advice:
+
+- Remember posters are a visual medium which means pictures and data are WAY more compelling than words
+
+- If it's an important takeaway for the audience, it should be visualized!
+
+- Keep the text short (e.g. bullet points or very short chunks)
+
+<br>
+
+**Sound good?**
+
+<br>
+
+Let's make sure everybody is making progress on this visual evidence piece of the project
+
+- I'd like us to zip around the circle a few times to focus just on how you plan to illustrate your arguments for a non-expert viewer
+
+- We can then give feedback or offer suggestions!
+
+- **SLIDE**: 
+
+:::
+
+
+
+## Visualizing Part 1 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+### What evidence or examples will you use to help the non-expert viewer understand the importance of your chosen weakness?
+
+::: notes
+
+In Part 1, what evidence or examples will you use to help the non-expert viewer understand the importance of your chosen weakness?
+
+- *PRESENT and DISCUSS each*
+
+<br>
+
+**SLIDE**: Part 2
+
+:::
+
+
+
+
+## Visualizing Part 2 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+### What evidence or examples will you use to help the non-expert viewer understand why the weakness exists?
+
+::: notes
+
+In Part 2, what evidence or examples will you use to help the non-expert viewer understand why the weakness exists?
+
+- *PRESENT and DISCUSS each*
+
+<br>
+
+**SLIDE**: Part 3
+
+:::
+
+
+
+
+## Visualizing Part 3 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+### What evidence or examples will you use to help the non-expert viewer understand your proposed "fix" for the institution?
+
+::: notes
+
+In Part 3, what evidence or examples will you use to help the non-expert viewer understand your proposed "fix" for the institution?
+
+- *PRESENT and DISCUSS each*
+
+<br>
+
+**SLIDE**: For next class and then in-class work 
+
+:::
+
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Upload a REVISED version of your poster before class**
+
+1. The poster should have a clear title
+
+2. The poster should be be organized in three parts
+
+3. Each part should include the needed text to explain your arguments
+
+4. Each part should include visual evidence to catch the audience's attention and give them takeaways you want them to remember
+
+::: notes
+
+**Questions on the assignment?**
+
+<br>
+
+IF time remains, let's get to work!
+
+<br>
+
+Canvas ASSIGNMENT: Fusion Poster Rough Draft
+
+Upload a more polished version of your poster before class. 
+
+- The poster should have a clear title
+- The poster should be be organized in three parts (in line with the assignment prompt)
+- Each part should include the needed text to explain your arguments
+- Each part should include visual evidence to catch the audience's attention and give them takeaways they should remember
+
+In class we'll be reviewing all of the posters and giving each other constructive feedback to improve them.
+
+
+
+
+:::
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -6,22 +6,13 @@ format: revealjs
 
 ```{r, echo = FALSE, warning = FALSE, message = FALSE}
 library(tidyverse)
-library(readxl)
-library(lubridate)
-library(sf)
-library(rnaturalearth)
-library(rnaturalearthdata)
-
-d <- read_excel("../../Data/Kyoto_Protocol_and_WDI/Data-Kyoto_Protocol_Negotiation.xlsx", na = "NA")
 ```
 
 <br>
 
-**IV. International Institutions for Aggregate Effort**
+**Section 3: How effective have international institutions been in addressing global climate change?**
 
-- Design Analysis
-
-- Kyoto Protocol to the United Nations Framework Convention on Climate Change
+- Solving environmental problems with international institutions
 
 <br>
 
@@ -33,143 +24,110 @@ Justin Leinaweaver (Fall 2026)
 
 **Prep for Class**
 
-1. Post on Canvas
-    - UNFCCC
-    - Kyoto Protocol
-    - [UN General Assembly Resolution 43/53 of 6 December 1988](https://www.ipcc.ch/site/assets/uploads/2019/02/UNGA43-53.pdf)
-    - [Reservations](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-a&chapter=27&clang=_en)
-    - Effectiveness and negotiation data
+1. Review Canvas submissions
+
+2. Readings
+
+    - Barrett (2003), read chapter 6 on "International Environmental Agreements"
+    - Young (2011) on the effectiveness of international environmental regimes
+
+<br>
+
+This week we kick off Section 3 of our class
+
+- The final third of our class shifts us to a new research question
+
+- RQ: How effective have international institutions been in addressing global climate change?
+
+<br>
+
+**SLIDE**: I really like using this research question in our class for at least two reasons
+
+<br>
+
+Canvas ASSIGNMENT: Solving Environmental Problems with International Institutions
+Read and reflect on the arguments from Barrett (2003) and Young (2011), then make an argument to answer the following questions:
+
+1. Give us AT LEAST TWO specific ways it appears that solving an environmental problem with an international institution is EASIER than using one to prevent political violence (e.g. torture)?
+
+2. Give us AT LEAST TWO specific ways it appears that solving an environmental problem with an international institution is HARDER than using one to prevent political violence (e.g. torture)?
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+**1. Climate change is the most pressing and difficult problem facing the world right now**
+
+![](Images/12_1-drought.avif){.absolute width="325" left=0}
+
+![](Images/12_1-coastal_flooding.jpeg){.absolute width="325" left=0 bottom=0}
+
+![](Images/12_1-climate_storms.png){.absolute width="325" left=370 bottom=0}
+
+![](Images/12_1-hunger.jpg){.absolute width="325" left=370}
+
+![](Images/12_1-fires.avif){.absolute width="325" right=0 bottom=0}
+
+![](Images/12_1-climate_poster_refugees.jpeg){.absolute width="325" right=0}
+
+
+
+::: notes
+
+FIRST, global climate change is probably the most pressing and difficult problem facing the world right now
+
+- The causes are diverse and deeply embedded in our lives
+
+- The impacts will be unequal and incredibly substantial
+
+<br>
+
+If you thought protecting human rights was hard, that's got nothing on the environment
+
+- There are so many ways in which climate is going to, and already is, impacting our world
+
+<br>
+
+I want to ensure each of you have a much deeper understanding of how the international community is working to address this problem
+
+<br>
+
+**SLIDE**: Second
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+**2. Climate change illustrates the convention-protocol approach to designing international institutions**
+
+![](Images/12_1-UNGA.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+SECOND, the international climate regime is an excellent example of what we call the convention-protocol approach to solving problems
+
+<br>
+
+The UN system has long approached problems in a sort-of two-step approach
     
-2. Post assignment prompt on Canvas at end of class
-
-<br>
-
-*FUTURE: Optional to just give them the negotiation data and time to review it rather than diving straight into your maps*
-
-:::
-
-
-
-
-## Semester Plan of Attack {background-image="./Images/background-scales_justice_v3.png" .center}
-
-1. Basics of Analyzing International Institutions
-
-2. International Institutions for Mutual Restraint
-
-3. [**International Institutions for Coordination**]{style="color:blue;"}
-
-4. International Institutions for Aggregate Effort
-
-::: notes
-
-Over the last three weeks we explored the complex international institution: The United Nations
-
-- We explored its design as both a Charter of constitutional principles and a series of delegated agents with various powers and make-ups.
-
-- We explored its effectiveness as a peacekeeper and as a distributor of global norms
-
-- Last week we explored how we might reform the institution to improve its ability to coordinate preferred behaviors among member states.
-
-<br>
-
-Let's do a quick refresher tied to PA theory
-
-**What are the benefits of delegation according to PA theory?**
-
-- (1. Divide the labor & create gains from specialization, 2. Managing policy externalities, 3. Facilitating collective decision-making, 4. Resolving disputes, 5. Enhancing credibility, 
-6. Creating policy bias)
-
-<br>
-
-**Pick one of these benefits and give me a specific function/institution within the UN that provides it.**
-
-- (ICJ: Specialization, resolving disputes)
-
-:::
-
-
-
-## Semester Plan of Attack {background-image="./Images/background-scales_justice_v3.png" .center}
-
-1. Basics of Analyzing International Institutions
-
-2. International Institutions for Mutual Restraint
-
-3. International Institutions for Coordination
-
-4. [**International Institutions for Aggregate Effort**]{style="color:blue;"}
-
-::: notes
-
-Today we shift to the final section of our class
-
-<br>
-
-For the rest of the semester we analyze international institutions designed for aggregate effort
-
-- By aggregate effort we mean outcomes that depend on the contributions of all states 
-
-<br>
-
-The specific aggregate effort problem we will focus on is the global effort to address climate change
-
-- Due to the various and varied causes, climate change presents a problem that will take the effort of all states working together to address
-
-- Think of this like a style of problem that requires overcoming free riding
-
-<br>
-
-We will focus on two specific international institutions
-
-1. The Kyoto Protocol, agreed in 1997, was the first global effort to reduce CO2 emissions
-    - It focused on the period from 2008 to 2012
-
-2. The Paris Agreement, agreed in 2015, is the next treaty in that same lineage (e.g. the rules that came after Kyoto)
-    - It has been designed to adapt and evolve over time
+- First, we adopt a convention that frames the problem but carries no substantial obligations in an effort to draw in wide participation
     
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-![](Images/13_1-IPCC_Cover.png){style="display: block; margin: 0 auto"}
-
-::: notes
-
-To kick off our work today on climate change I want us to begin by discussing the Second Assessment Report produced by the IPCC in 1995.
-
-- I know this is a VERY dated look at climate science, HOWEVER...
-
-- This allows us to examine and consider the state of the art at the time the Kyoto Protocol was being negotiated.
+- THEN we develop protocols that generate more substantial obligations for member states
 
 <br>
 
-Everybody open the [UN General Assembly Resolution 43/53 of 6 December 1988](https://www.ipcc.ch/site/assets/uploads/2019/02/UNGA43-53.pdf) on Canvas.
+This approach has been used to address endangered species, the ozone hole, acid rain, climate change, oil pollution and so much more
 
-- Read through it and get ready to tell me about the IPCC
-
-- How significant an act of delegation is the IPCC?
+- Think of this like moving from soft to hard law across treaties within a single regime
 
 <br>
 
-**Ok, who is the IPCC and how significant is this delegation?**
-
-- **What are the key elements from the GA resolution?**
-
-- (Clause 5. Who are they and what is their mission? A body of the WMO)
-- (Clause 6. Urges global cooperation)
-- (Clause 10. Initial requests for a reoport, topics to include)
-
-<br>
-
-Now go to the Foreword in the SAR and review the process by which the report was written
-
-**Based on the design in the GA Resolution and the steps outlined in the Foreward, how confident should we be in the conclusions made by the IPCC?**
-
-- **Strengths and weaknesses?**
+**SLIDE**: We will proceed through section 3 of the class in the same way we did with section 2
 
 :::
 
@@ -178,60 +136,135 @@ Now go to the Foreword in the SAR and review the process by which the report was
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**Summary for Policymakers: The Science of Climate Change**]
+**How effective have international institutions been in addressing global climate change?**
 
-1. Greenhouse gas concentrations have continued to increase
+- Week 12: Defining and Measuring the Outcome
 
-2. Anthropogenic aerosols tend to produce negative radiative forcings
+::: {.incremental}
 
-3. Climate has changed over the past century
+- Week 13: The United Nations Framework Convention on Climate Change (UNFCCC)
 
-4. The balance of evidence suggests a discernible human influence on global climate
+- Week 14: The Kyoto Protocol
 
-5. Climate is expected to continue to change in the future
+- Week 14.5: Pre-Negotiation of the Paris Agreement
 
-6. There are still many uncertainties
+- Week 15: The Paris Agreement and Nationally Determined Contributions (NDCs)
+
+:::
 
 ::: notes
 
-Alright, let's talk the state of the art of government edited science in 1995!
-
-- Open the SAR to the Summary for Policymakers: The Science of Climate Change (p21 in the document, but p31 in the pdf)
+This week, Week 12, we set the baseline we need for thinking about international environmental problems and focus on the outcome variation to explain
 
 <br>
 
-**How definitive are these conclusions?**
+**REVEAL**: Next week we turn to our first international institution designed to address the climate change problem
 
-- **What was the state of the art as states headed in to negotiate the Kyoto Protocol?**
+- We will examine the agenda setting done by the UN General Assembly, the design of the convention and then turn to the data to see if it had any detectable impacts on the problem
 
 <br>
 
-**What level of climate action does this report support in terms of demanding emissions cuts around the world?**
+**REVEAL**: After that we turn to the Kyoto Protocol
 
-- *Make sure to zoom in on Point 4 and Point 6*
+- The first treaty in this lineage to carry substantial obligations on participant states
+
+<br>
+
+**REVEAL**: Thanksgiving week we'll take a brief detour into climate denialism
+
+- It is frankly impossible to understand the development of the climate negotiations and the effectiveness of these treaties without reflecting on these pressures.
+
+<br>
+
+**REVEAL**: Finally, we turn to most recent treaty, the Paris Agreement
+
+- That agreement paved the way for states to make somewhat independent climate commitments in the form of Nationally Determined Contributions
+
+- We'll end our semester analyzing those NDCs as a test of the effectiveness of that agreement
+
+<br>
+
+**Any questions on this plan?**
+
+<br>
+
+Today we setup our work with some important baseline information from experts working in this issue area
+
+- **SLIDE**: And let's start by focusing on the North Pacific Fur Seal
 
 :::
 
 
 
+## {background-image="./Images/background-scales_justice_v3.png"}
 
-## {background-image="./Images/13_1-UNFCCC_Conference.png" .center}
+::: {.r-fit-text}
+**The Northern Fur Seal (callorhinus ursinus)**
+:::
+
+![](Images/12_1-fur_seal_pup.jpeg){.absolute width="400" left=0}
+
+![](Images/12_1-seal_herd.png){.absolute width="600" right=0 bottom=50}
 
 ::: notes
 
-My plan is to have us focus our work this week on the Kyoto Protocol
+I really appreciate how Barrett tells us a cool story as a means to explain his theory of international environmental cooperation
+
+- We'll speed through the story and then hit the theory piece
+
+- Clearly the chapter goes DEEP on the details but let's hit some highlights
 
 <br>
 
-HOWEVER, without the 1992 United Nations Framework Convention on Climate Change there is no Kyoto Protocol
+**Big picture, what's the root of this environmental case study?**
 
-- While we could easily spend a full day exploring the design of this first global climate treaty, the emission cuts don't come until Kyoto.
+- **In other words, what is the "problem" facing the international community?**
 
-- So, I want to quickly hit a few important points of the UNFCCC and then transition into Kyoto
+1. (Over-hunting of the fur seals to the brink of extinction)
+
+2. (Fur seals spend a big chunk of time in international waters)
 
 <br>
 
-**SLIDE**: Everybody open up the UNFCCC on Canvas and read Article 2
+**And why is the international community so gung ho to wipe out these adorable critters in the 18th and 19th centuries?**
+
+- (**SLIDE**: Fashion!)
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+::: {.r-fit-text}
+**The Northern Fur Seal as Environmental Good**
+:::
+
+![](Images/12_1-Baby_fur_seal_South_Georgia.jpg){.absolute width="850" left=0}
+
+![](Images/12_1-fur-coat1.png){.absolute width="300" right=0 bottom=20}
+
+::: notes
+
+The height of 18th century fashion, especially in Russia.
+
+- 350,000 hairs per square inch (apparently that’s quite a lot).
+
+<br>
+
+In this case I'm referring to environmental "goods" using the language of economics
+
+- **How do economists define "goods"?**
+
+- (Merriam-Webster: a commodity or service that can be utilized to satisfy human wants and that has exchange value.)
+
+- (Wikipedia: materials that satisfy human wants and provide utility.)
+
+<br>
+
+So, humanity discovered an animal whose fur could be used to make fine clothing and blankets and set about harvesting as many of them as we could find.
+
+- **SLIDE**: The territory
 
 :::
 
@@ -240,268 +273,84 @@ HOWEVER, without the 1992 United Nations Framework Convention on Climate Change 
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**UNFCCC Article 2**]
+::: {.r-fit-text}
+**The Northern Fur Seal Territories**
+:::
 
-"The ultimate objective of this Convention and any related legal instruments that the Conference of the Parties may adopt is to achieve, in accordance with the relevant provisions of the Convention, stabilization of greenhouse gas concentrations in the atmosphere at a level that would prevent dangerous anthropogenic interference with the climate system.  Such a level should be achieved within a time frame sufficient to allow ecosystems to adapt naturally to climate change, to ensure that food production is not threatened and to enable economic development to proceed in a sustainable manner."
+![](Images/12_1-fur_seal_map.png){style="display: block; margin: 0 auto"}
 
 ::: notes
 
-Article 2 of the UNFCCC represents the "ultimate objective" for the international community's effort on climate change.
-
-- It took a LOT of debate to get to this wording.
+This map, shared online by Craig Pemberton, shows the standard territory of each of the 9 species of fur seal.
 
 <br>
 
-Everybody read this and give me your analysis of it.
+**Which color represents the fur seals at the heart of this story?**
 
-- **What stands out to you as important? Why?**
+- **Where are we focusing?**
+
+- (Black)
 
 <br>
 
-- **Anything in Article 2 that strikes you as problematic?**
+**And with your international law hat on, what makes managing this environmental resource so difficult?**
 
-- (Might include two sentences that contradict each other...)
-    1. Stabilize GHGs before dangerous human interference in the system, BUT
+- (International seas!)
+
+- (No one country controls all of the seals' territory.)
+
+<br>
+
+Hence, introducing the first important "international" element into this environmental story.
+
+<br>
+
+**SLIDE**: Zoom in on the Bering Sea
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**The Northern Fur Seal Territories**
+:::
+
+![](Images/12_1-beringsea.webp){style="display: block; margin: 0 auto"}
+
+::: notes
+
+At the beginning of this story seals are being hunted primarily off the coast of Siberia
+
+- **Why didn't this hunting off the coast of Siberia threaten the sustainability of the herd?**
+
+1. (Really hard to catch in the Bering Sea)
     
-    2. Don't interrupt efforts to fight hunger and preserve economic growth.
+    - Bering sea was uncharted and brutal.
+
+    - Strong currents and dense fog were common.
+
+2. (We didn't know where their home was.)
+
+    - Huge numbers of fur seals were observed to pass through the Aleutian chain twice per year. Heading north in the Spring and South in the Fall.
 
 <br>
 
-This is the first important legacy of the UNFCCC: 
-
-- The global community agreed to this wording of the ultimate objective and that has endured for 30 years
-
-:::    
-    
-    
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Article 3: Principles**]
-
-1. ...protect the climate system...
-
-2. ...specific needs and special circumstances of developing country Parties...
-
-3. ...precautionary measures...
-
-4. ...a right to...sustainable development...
-
-5. ...supportive and open international economic system...
-
-::: notes
-
-Now review the principles in Article 3.
-
-**What catches your eye in Article 3?**
-
-- **What stands out to you as important? Why?**
+So, the initial status quo had the seal population doing fine.
 
 <br>
 
-Some HUGE and controversial ideas in here!
+Russian sailor Gerassim Pribilof spends five years searching these rough seas for the home of the seals
 
-- Principle 1 has tons: protect the system, future generations, common but differentiated responsibilities, rich states should "take the lead"
+- In 1786 he stumbles onto what we now call the Pribilof islands and he claims them for Russia.
 
-- Principle 2: Developing states have special duties and responsibilities
-
-- P3: Attempt to adopt the precautionary principle!
-
-- P4: Economic growth should not be harmed
-
-- P5: No using environmental rules to harm trade
+- There he found a massive herd of fur seals and, on land, he faced none of the problems we faced with harvesting at sea
 
 <br>
 
-These substantial principles represent the second legacy of the UNFCCC
-
-- For good or ill, these ideas continue to represent complex points of debate in the climate negotiations
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-**Annex I Parties** include the industrialized countries that were members of the OECD in 1992, plus countries with economies in transition (the EIT Parties)
-
-**Annex II Parties** consist of the OECD members of Annex I, but not the EIT Parties.
-
-::: notes
-
-Now turn to the Annexes at the end of the treaty (p32-33)
-
-- In short, Annex I and II, represent the world's agreement on who the "rich" states were in 1992
-
-- Annex I states were expected to cut their emissions
-
-- Annex II states to help pay for some of the costs incurred by developing states
-
-- I'm not gonna lie, this snapshot in time of who was meant to act and who was meant to pay for the effort might not have been the best approach to this problem...
-
-<br>
-
-In short, the UNFCCC:
-
-- gives us our over-arching goals and principals, 
-
-- establishes some basic conceptual definitions, 
-
-- strongly encourages states to increase their tracking, reporting and information sharing related to emissions
-
-- creates an expectation for future COPs (conferences that state members will attend to keep working together on the problem), and then
-
-- Lays out the foundation for a series of delegations of power (to be fleshed out later) including
-    - A secretariat,
-    - A financial mechanism,
-    - Subsidiary bodies for scientific advice and implementation
-    
-<br>
-
-In sum, the UNFCCC gives us vital foundational material but mostly just mapping out the needs rather than setting any firm rules of behavior
-
-- A very strong example of what we call the convention-protocol approach to international problem-solving
-
-- The convention sets up the big picture aims and outlines the institutions, the protocols carry the teeth!
-
-:::
-
-
-
-## {background-image="./Images/13_1-Kyoto_Conference.png" .center}
-
-::: notes
-
-Let's now jump forward to the teeth that are the Kyoto Protocol of 1998.
-
-<br>
-
-Lanchberry (1997) does an excellent job tracking the period between agreeing the UNFCCC and the Kyoto meeting.
-
-- Lanchberry is focused on what we refer to in the treaty-making process as "pre-negotiation"
-
-- "Pre-negotiation" is the label we apply to how states work to frame an upcoming treaty negotiation before ever showing up.
-
-<br>
-
-**If the UNFCCC already "frames" the problem and the global effort to address it, then what does Lanchberry argue the states were battling over before Kyoto?**
-
-1. (Adequacy of UNFCCC rules and need for replacement)
-
-2. (Precise mechanism of the obligation e.g. aims, suggestions, binding commitments, Joint Implementation (JI) e.g. CDM, emissions trading)
-
-<br>
-
-**SLIDE**: I think it's useful to look at some data to help us wrap our heads around the details from Lanchberry.
-
-*FUTURE: Optional to just give them the negotiation data and time to review it*
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.align='center', out.width='100%', fig.width=9, fig.height=4.5, cache=FALSE}
-# Emissions map - Kyoto (1997)
-# quantile(d1997$CO2_kt, probs = .25)[[1]]
-#summary(d$co2_per_capita[d$year == 1997])
-
-d1997 <- d |> 
-  filter(year == 1997) |>
-  mutate(
-    co2_cat = case_when(
-      co2_emissions < 1e3 ~ "< 1,000",
-      co2_emissions < 1e4 ~ "< 10,000",
-      co2_emissions < 1e5 ~ "< 100,000",
-      co2_emissions < 1e6 ~ "< 1,000,000",
-      co2_emissions < 1e7 ~ "< 10,000,000"
-    ),
-    co2_pc_cat = case_when(
-      co2_per_capita < 1 ~ "< 1",
-      co2_per_capita < 5 ~ "< 5",
-      co2_per_capita < 10 ~ "< 10",
-      co2_per_capita >= 10 ~ "10+"
-    )
-  )
-
-# Use rnaturalearth to define world map data
-worldmap <- ne_countries(scale = 'medium', type = 'map_units', returnclass = 'sf')
-
-# Merge data onto worldmap
-d10 <- left_join(worldmap, d1997, by = c("adm0_a3" = "ccode"))
-
-d10 |>
-  mutate(
-    co2_cat = factor(co2_cat, levels = c("< 1,000", "< 10,000", "< 100,000", "< 1,000,000", "< 10,000,000"))
-  ) |>
-  ggplot() +
-  geom_sf(aes(fill = co2_cat)) +
-  labs(fill = "", title = "CO2 Emissions (kt): Kyoto Protocol (1997)") +
-  #scale_fill_brewer(type = "seq", palette = 7)
-  scale_fill_manual(values = c("floralwhite", "khaki2", "yellow1", "orange1", "red")) #+
-  #theme(legend.position = "bottom")
-```
-
-::: notes
-
-Here is what the state of CO2 emissions looked like per country at the date of the Kyoto Agreement
-
-**What stands out here? Key observations?**
-
-<br>
-
-**According to this map, where are the big emissions coming from? Who needs to act?**
-
-<br>
-
-This tends to be the metric that the developed world emphasizes at the negotiations.
-
-- **Why is this the map the rich world prefers we focus on?**
-
-<br>
-
-- **Is this a misleading framing of the problem? Why or why not?**
-
-<br>
-
-**SLIDE**: Many developing states in the world prefer we focus on per capita emissions
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.align='center', out.width='100%', fig.width=9, fig.height=4.5, cache=FALSE}
-# Emissions per capita map - Kyoto (1997)
-d10 |>
-  mutate(
-    co2_pc_cat = factor(co2_pc_cat, levels = c("< 1", "< 5", "< 10", "10+"))
-  ) |>
-  ggplot() +
-  geom_sf(aes(fill = co2_pc_cat)) +
-  labs(fill = "", title = "CO2 Emissions per capita (kt): Kyoto Protocol (1997)") +
-  scale_fill_manual(values = c("floralwhite", "yellow1", "orange1", "red"))
-```
-
-::: notes
-
-**How does this framing of climate change alter the baseline of the problem?**
-
-- **According to this map, where are the big emissions coming from? Who needs to act?**
-
-<br>
-
-- **Is this a misleading framing of the problem? Why or why not?**
-
-<br>
-
-While developing states think this map is more important, this isn't their preferred way to think of the problem.
-
-- **Can anybody tell me how the poorer countries in the world think we should frame the baseline of the climate problem?**
-
-- (**SLIDE**: Historical emissions)
+**SLIDE**
 
 :::
 
@@ -510,29 +359,91 @@ While developing states think this map is more important, this isn't their prefe
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-![](Images/13_1-cumulative-co-emissions.svg){style="display: block; margin: 0 auto"}
+![](Images/12_1-natives_harvest.png){style="display: block; margin: 0 auto"}
 
 ::: notes
 
-Here we see an effort to account for all historical emissions since 1750.
-
-- Of course, this is a deeply problematic series of estimates to produce in any precise manner
-
-- HOWEVER, no one contests that the general proportions of this are broadly accurate.
+Of course, the Pribiloff Islands were empty of people so the Russian traders began forcibly relocating local Unangax^ men and using them as slave labor on the islands
 
 <br>
 
-**How does this framing of climate change alter the baseline of the problem?**
+It turns out the seals are docile and easy to harvest on land
 
-- **According to this map, where are the big emissions coming from? Who needs to act?**
+- They can walk on their flippers like cattle and so can be herded quite easily (seen here).
 
-<br>
-
-- **Is this a misleading framing of the problem? Why or why not?**
+- The men would march large sections of the herd into the village for the "harvest"
 
 <br>
 
-**SLIDE**: Compare and contrast
+**SLIDE**: The "harvest" is as awful as you'd imagine
+
+:::
+
+
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/12_1-Killing_fur_seals_St_Paul_Island.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+The seals are quite easy to kill on land
+
+- No real threat to the hunters
+
+- And a single well placed blow to the head would kill them without damaging the valuable fur
+
+<br>
+
+**Once the Russians had killed so many seals that they became harder to locate, what did they do next?**
+
+- (Within two years all of the sea otters on the islands were eradicated)
+
+<br>
+
+So, this valuable environmental resource is being hunted to extinction
+
+- The good news is that the massive killing is all happening on a Russian territory, SO...
+
+- **SLIDE**: The Russian government can do something about it!
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+::: {.r-fit-text}
+**Russian Privatization to the Rescue!**
+:::
+
+![](Images/12_1-Russian_American_Company.svg){.absolute width="800" left=0}
+
+![](Images/12_1-tsar_paul_russia.jpg){.absolute width="350" right=0 bottom=100}
+
+::: notes
+
+In 1799, the Russian tsar, Paul I, steps in and grants a monopoly license to the Russian-American Company.
+
+- Yes, they had their own flag.
+
+<br>
+
+You will not be surprised to learn the single biggest shareholder in the new company was the family of the Tsar!
+
+- Corruption and politics, a tale as old as time
+
+<br>
+
+**What rules did the Russians create to manage and sustain this environmental resource?**
+
+- **What were the two conditions they put on the hunting license given to the Russian-American Company?**
+
+- (SLIDE)
 
 :::
 
@@ -541,266 +452,395 @@ Here we see an effort to account for all historical emissions since 1750.
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-![](Images/13_1-cumulative-co-emissions.svg)
+::: {.r-fit-text}
+**Russian Privatization to the Rescue!**
+:::
 
 :::: {.columns}
-::: {.column width="50%"}
-```{r, fig.retina=3, fig.align = 'center', out.width = '100%', fig.width=9, fig.height=4.5, cache=FALSE}
-d10 |>
-  mutate(
-    co2_cat = factor(co2_cat, levels = c("< 1,000", "< 10,000", "< 100,000", "< 1,000,000", "< 10,000,000"))
-  ) |>
-  ggplot() +
-  geom_sf(aes(fill = co2_cat)) +
-  labs(fill = "", title = "CO2 Emissions (kt): Kyoto Protocol (1997)") +
-  scale_fill_manual(values = c("floralwhite", "khaki2", "yellow1", "orange1", "red"))
-```
+::: {.column width="35%"}
+![](Images/12_1-Emperor_Paul_I_of_Russia.png)
 :::
 
-::: {.column width="50%"}
-```{r, fig.retina=3, fig.align = 'center', out.width = '100%', fig.width=9, fig.height=4.5, cache=FALSE}
-# Emissions per capita map - Kyoto (1997)
-d10 |>
-  mutate(
-    co2_pc_cat = factor(co2_pc_cat, levels = c("< 1", "< 5", "< 10", "10+"))
-  ) |>
-  ggplot() +
-  geom_sf(aes(fill = co2_pc_cat)) +
-  labs(fill = "", title = "CO2 Emissions per capita (kt): Kyoto Protocol (1997)") +
-  scale_fill_manual(values = c("floralwhite", "yellow1", "orange1", "red"))
-```
+::: {.column width="65%"}
+
+<br>
+
+<br>
+
+
+**Monopoly License Conditions**
+
+1. Seals must be hunted on land
+
+2. Only surplus males may be taken
+
 :::
 ::::
 
 ::: notes
 
-And here is a data representation of the framing battle that we still haven't actually settled as a global community.
+**What makes a male "surplus" and why did they believe this would help?**
 
-**Which of these three views is the "right" one? Why?**
+- (Only the biggest males get to breed.)
+
+- (Males must be able to defend their harem, 20-100 females, for 50 days without eating.)
+
+- (Therefore, small males must be "surplus" to population.)
 
 <br>
 
-**What are the pros and cons of adopting each one as our preferred framing for the climate change negotiations?**
+**How well did these domestic rules work?**
+
+- (You bet it did.)
+
+- The population recovered and the company harvested over 2.5 million seals without threatening the herd’s survival
 
 <br>
 
-This debate is a serious one and a problem we haven't solved.
+Ok, let's think about why this management system "worked"
 
-- All three frames are "true," but all three suggest different policies to address them.
+- **Big picture, why did privatization "work" for managing this environmental resource on these islands?**
+
+<br>
+
+First and foremost this approach "worked" because it was a piece of domestic law being applied in sovereign territory
+
+- Yes, the Russian tsar claimed the ENTIRE Bering Sea as Russian territory
+
+- Island belongs to Russia, Russia can make and enforce rules in its own territory
+    
+- No problem of enforcement or dispute adjudication
+
+- Break the rules, and the tsar will punish you
+
+<br>
+
+**SLIDE**: Second, private ownership creates some interesting incentives for environmental stewardship
 
 :::
 
 
 
 
-## {background-image="./Images/background-scales_justice_v3.png" .center .smaller}
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
 
-- Group of 77 (G77) and China
-- Alliance of Small Island States (AOSIS)
-- Least Developed Countries (LDC)
-- European Union (EU)
-- The Umbrella Group (formerly JUSSCANNZ)
-- Environmental Integrity Group (EIG)
-- Organization of Petroleum Exporting Countries (OPEC)
-- Central Asia, Caucasus, Albania and Moldova (CACAM)
-- The League of Arab States
-- The Independent Alliance of Latin America and the Caribbean (AILAC)
-- The BASIC Group (Brazil, South Africa, China India)
-- The Bolivarian Alliance for the Peoples of our America (ALBA)
+**Option 1: Privatize the Resource**
+
+![](Images/12_1-seal_herd2.jpg){style="display: block; margin: 0 auto"}
 
 ::: notes
 
-All state parties to the UNFCCC are represented by their own national delegation at the climate negotiations
+**When Pribilof arrived on the islands, what did he see?**
 
-- However, many also find it useful to ally with other states and form negotiating groups
+- **In other words, and in the absence of ownership, what does a herd of seal represent?**
 
-- This is a list of some of the most common groupings that arise during climate negotiations ([UN Party groupings](http://unfccc.int/parties_and_observers/parties/negotiating_groups/items/2714.php))
+- (A resource to be exploited before others arrive to do the same!)
 
-- Note that states can belong simultaneously to more than one group.
-
-<br>
-
-**Why would joining a climate group be an appealing strategy?**
-
-- (Amplify your voice)
-
-- (Try to control the agenda)
-
-- (Greater weight of draft resolutions)
+- Any seal you don't kill, is a seal someone else will profit from!
 
 <br>
 
-**Per Lanchberry, how united was the developed world pre-negotiation?**
-
-- **Did all the richer states want the same things?**
-
-1. Hard to figure out who the "rich" or "developed" world even is!
-    - Using UNFCCC Annex I to define developed has problems (e.g. developed in 1991 excludes recent joiners of OECD like Mexico and South Korea)
-    - Countries of former USSR and central and eastern europe given special status as "countries in transition" even though developed. 
-    - Positions vary dramatically within that group of states: Countries aiming for EU membership (Poland, Czech Rep, Hungary) typically align with EU vs Russia which depends on oil exports and suspects it may benefit from climate change
-    - Important to note: Internal Russian ministries tend to hold different positions on this related to their area e.g. energy vs environment ministries
-
-2. EU supposed to speak with one voice BUT
-    - northern countries want big cuts (Germany, Denmark, Austria, Netherlands, UK)
-    - Southern countries willing to go along in return for aid from EU
-
-3. JUSCANZ: "Shaky, largely informal and decreasingly important"
-    - Japan, US, Canada, Australia and New Zealand
-    - Mostly major emitters who want less stringent rules than the EU
-    - Australia most extreme opponent
-    - Internal rifts evident in Japanese (MITI vs Environmental Agency) and US (EPA vs Dept of Energy; Clinton vs Congress) delegations
-
-<br>
-
-**Per Lanchberry, how united was the developing world pre-negotiation?**
-
-- **Did all the "poorer" states want the same things?**
-
-(Developing world can also be split into camps:)
-
-- Pace-setters? (AOSIS)
-    - Alliance of Small Island States (AOSIS), Bangladesh and Egypt fear being inundated by sea-level rise and so demand binding cuts
-
-- Fence-sitters? (China, India and Brazil)
-
-- Foot-draggers? (OPEC especially Saudi Arabia and Kuwait)
-    - OPEC demands compensation for any cuts
-
-<br>
-
-**Notes**
-
-Global Climate Coalition (US NGO tied to oil and coal industry) - Big time foot-draggers
-
-Developed World:
-
-- NOTE: Many states face considerable internal splits.
-
-EU
-
-- Northern countries want big cuts and soon (Germany, Denmark, Austria, Netherlands, UK)
-- Southern countries willing to go along in return for aid from EU
-
-JUSCANZ (Japan, US, Canada, Australia and New Zealand)
-
-- "Shaky, largely informal and decreasingly important"
-- Mostly major emitters who want less stringent rules than the EU
-
-Australia 
-
-- King of the foot-draggers, opposes all cuts
-
-Canada 
-
-- Similarly a big foot-dragger
-
-Japan 
-
-- Big internal split: MITI vs Environmental Agency
-- WHY DOES LANCHBERY THINK THE JAPANESE WILL CAVE?
-(Oddly racial explanation rooted in their culture's respect for consensus)
-
-G77 and China
-
-- significant cuts but only if no JI commitments for them in short term.
-
-US 
-
-- Big internal split: Clinton (science scary) vs Senate (only if developing world acts too)
-- Big supporter of emissions trading and JI
+**SLIDE**: The analogy is to shift the perspective to that of a farmer
 
 :::
 
 
 
-## {background-image="./Images/background-scales_justice_v3.png" .center .smaller}
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
 
-- Group of 77 (G77) and China
-- Alliance of Small Island States (AOSIS)
-- Least Developed Countries (LDC)
-- European Union (EU)
-- The Umbrella Group (formerly JUSSCANNZ)
-- Environmental Integrity Group (EIG)
-- Organization of Petroleum Exporting Countries (OPEC)
-- Central Asia, Caucasus, Albania and Moldova (CACAM)
-- The League of Arab States
-- The Independent Alliance of Latin America and the Caribbean (AILAC)
-- The BASIC Group (Brazil, South Africa, China India)
-- The Bolivarian Alliance for the Peoples of our America (ALBA)
+**Option 1: Privatize the Resource**
+
+![](Images/12_1-happy_farmer.jpg){style="display: block; margin: 0 auto"}
 
 ::: notes
 
-**Based on the way Lanchberry maps out the competing interests, what should our expectations be for the Kyoto Protocol?**
+**What does a farmer see when she looks at the herd?**
 
-- **What kind of rules are likely to get through this array of interests?**
-
-<br>
-
-**What does Lanchberry predict for the Kyoto Protocol?**
-
-- (Lanchbery Prediction for Kyoto: Protocol (or maybe an amendment) 10% reduction by 2010 (from 1990 levels) with emissions trading by 2000; Japan, Canada, Australia stay on outside. No "green group" then only 5% likely.)
+- **Does she feel pressure to use up all the cows as fast as possible? Why not?**
 
 <br>
 
-*Notes at bottom for the rest of the article; May be some good stuff in there*
+Ownership of the resource links the profit motive to the sustainability of the herd
+
+- In other words, the owner of the resource has a strong incentive to maximize the value of the herd over time
+
+- That means monitoring its health, providing for its needs and protecting it from threat
 
 <br>
 
-**Notes**
+The long and short of it is, this Russian case was one of those best case scenario type arguments for solving an environmental problem with privatization
 
-The Origins of the Present Climate Negotiations
+- The Russian government controlled the area and the profit motive suggested the seals would be valuable forever!
 
-- Aim to strengthen UNFCCC begins March/April 1995 at Berlin CoP (however, discussions had begun earlier in NYC Feb 1995 where AOSIS made formal proposal for new protocol)
-- Debate continues about the adequacy of the rules in FCC
-- OPEC led by Saudi Arabia and Kuwait try to undermine planning for Berlin by blocking rules of procedure (FOOT-DRAGGERS!) supported by Global Climate Coalition (US NGO tied to oil and coal industry) 
-- Outcome: meeting breaks up with no decision on anything except a new ban on NGOs on floor during debates
+<br>
 
-Berlin issues
+Before we get back to the seals, let's keep going with the privatization approach
 
-1. Adequacy of UNFCCC rules and need for replacement?
-2. Sanction joint implementation (JI) between developed and developing countries e.g. can developed countries pay for cuts in developing instead of changes at home?
--- many in developing world think these changes should start in developed world.
--- US and Netherlands big fans and also want emissions trading
+- **How can the privatization story go wrong?**
 
-Berlin conclusions
+- **Can you think of any reasons this could go wrong as a strategy to solving environmental problems in our lives?**
 
-1. Led by Germany, the EU and a "green group" led by India pushed forward consensus on inadequacy of FCC rules and establish process moving forward
-- OPEC opposition fades under pressure of oil consuming states
-- Australia and Canada alone as obstacles, but eventually give in so as to remain part of future negotiations
-2. Berlin sets up 4 year pilot program for JI with testing and monitoring but no credits given
+- (**SLIDE**: Profit motive can lead to bad outcomes too!)
 
-Post-Berlin AGBM negotiations
+:::
 
-- Ad-hoc Group on the Berlin Mandate
-- Very slow progress that few states or groups had solid idea of what they wanted next.
-- Only AOSIS had firm proposal, "which was politely ignored..."
-- US and other sought to actively side-track the negotiations which by third meeting led to chairman rebuking US for wasting time.
-- IPCC releases second assessment report that really pissed off the "no action" states e.g. 1. detection of human impact on climate, 2. climate change impacts will be adverse, 3. most countries could reduce GHG at little to no cost. 
--- Much debate ensues: OPEC and some of JUSCANZ vs EU and northern nations
 
-CoP 2 in Geneva (July 1996)
 
-- no clear progress on much of anything had been made e.g. rules of procedure, accept or not the IPCC report, need for a protocol or an amendment
-- After frantic meetings, G77, China, EU and US accept the report (Geneva Declaration) but never formally made because no rules of procedure agreed and OPEC, Australia and others opposed it.
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
 
-Afterward, comments and proposal fragments flood into AGBM
+**Option 1: Privatize the Resource (but be careful!)**
 
-- Only AOSIS and EU willing to offer a complete draft protocol with targets and time-frames included
-- G77 and China say developed world should take the lead in cuts
-- US proposal emphasizes emissions trading and JI
-- Some of JUSCANZ push differentiated commitments
-- EU pushes some "obligatory coordinated policies and measures"
-- France and Japan push per capita standards (likely because they rely so much on nuclear)
+![](Images/12_1-nuke_waste.png){style="display: block; margin: 0 auto"}
 
-Where Next?
+::: notes
 
-- EU takes climate issue very seriously and wants significant emissions cuts in short term. Supported by AOSIS, prospective members of EU. Lanchbery thinks Russia, Switzerland Norway eventually will back EU position.
-- US position too hard to read as Clinton battles Congress; likely focused on emissions trading and requirement by Senate that developing states participate.
-- Australia opposes all cuts
-- Japan similar but as host of meeting may be pressured to give in.
-- G77 and China endorse significant cuts but only if no JI commitments for them in short term.
-- OPEC will agree so long as compensation included
-- Possibility of new "green group" arising from within G77 would transform the negotiations.
+The first big problem with privatization is that protecting nature is basically never the most profitable option
+
+<br>
+
+What if the farmer finds out that a local power company is willing to pay an exorbitant amount of money to store their waste?
+
+- If that proposed payout far exceeds what the herd can produce, that resource is toast!
+
+<br>
+
+**SLIDE**: What happens when time horizons shrink?
+
+:::
+
+
+
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Option 1: Privatize the Resource (but be careful!)**
+
+:::: {.columns}
+::: {.column width="8%"}
+:::
+
+::: {.column width="42%"}
+![](Images/12_1-debt.webp){width="350"}
+:::
+
+::: {.column width="50%"}
+![](Images/12_1-deathbed.jpeg){width="350"}
+
+![](Images/12_1-gambling.webp){width="350"}
+:::
+::::
+
+::: notes
+
+The second big problem with privatization is that it depends on the owner maintaining long time horizons
+
+- e.g. caring about future value
+
+<br>
+
+If bad things happen in their lives, they may come to think that a seal pup 20 years from now is less valuable than the money he needs right now
+
+- You may run into a debt crisis, an illness or the repercussions of bad investments
+
+- Under those conditions, the resource is going to be destroyed
+
+<br>
+
+**SLIDE**: Let's say despite these concerns you decide that government is bad and you want to privatize more resources...
+
+:::
+
+
+
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Option 1: Privatize the Resource (but be careful!)**
+
+:::: {.columns}
+::: {.column width="5%"}
+:::
+
+::: {.column width="45%"}
+![](Images/12_1-water_privatization.jpg){width="400"}
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="45%"}
+
+![](Images/12_1-private_hospital.webp){width="370"}
+
+![](Images/12_1-eton.jpg){width="370"}
+
+:::
+
+::::
+
+::: notes
+
+The third big problem with privatization is that deciding who gets to own a public resource is VERY HARD to do 
+
+<br>
+
+The seal fur is a luxury good
+
+- No one's survival depends on that
+
+<br>
+
+BUT, many communities use privatization to deliver things we need to survive and thrive
+
+- Access to clean water, electricity, hospitals, education, ...
+
+<br>
+
+Giving these resources to an "owner" means deciding access to these needs will not be protected over profitability
+
+<br>
+
+**SLIDE**: And at least one more problem
+
+:::
+
+
+
+
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Option 1: Privatize the Resource (but be careful!)**
+
+:::: {.columns}
+::: {.column width="5%"}
+:::
+
+::: {.column width="45%"}
+![](Images/12_1-dogwood_waterfall.jpg){width="500"}
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="45%"}
+
+![](Images/12_1-Dogwood-Canyon-Nature-Park-entrance.jpg){width="350"}
+
+![](Images/12_1-dogwood_building.jpg){width="350"}
+
+:::
+
+::::
+
+::: notes
+
+The fourth big problem with privatization is that it almost always exacerbates and reinforces inequality
+
+<br>
+
+Parks like Dogwood Canyon are stunning, and I deeply appreciate any group willing to invest in maintaining wild areas in our world
+
+<br>
+
+HOWEVER, I can't quite shake the feeling that these wild areas belong to us all and that reserving them for only those who can afford to access them is a violation of the spirit of these public resources
+
+<br>
+
+Long story short, as we explore climate change over the next few weeks I want you to be aware of the competing options
+
+- Privatization can leverage significant power and use the "invisible hand" of the market to maintain and protect resources
+
+- I just want you to understand some of the dangers in leaving our natural resources up to market forces to manage
+
+<br>
+
+Back to the seals!
+
+- **SLIDE**: The next big step in our story happens when Russia agrees to sell Alaska to the United States
+
+:::
+
+
+
+## Alaska Purchase (1867) {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/12_1-signing-Alaska-Treaty-of-Cessation-March-30-1867.webp){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Russia does the math and figures out that the benefits of keeping Alaska (mining, fishing, timber) are MUCH LESS than the costs of defending and maintaining it
+
+- So they sell it to America for 7.2 million dollars in gold
+
+- Equivalent to about $163 million today
+
+<br>
+
+Here we see a painting depicting the final transaction in 1867
+
+- From left to right is Robert S. Chew, Secretary of State (USA) William H. Seward, William Hunter, Mr. Bodisco, Russian Ambassador Baron de Stoeckl, Charles Sumner, Fredrick W. Seward
+
+<br>
+
+The US has learned from Russia's success managing the herd and so embraces their logic.
+
+- **SLIDE**: The US sets up its own company to manage the resource with a monopoly license
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+::: {.r-fit-text}
+**American Privatization to the Rescue!**
+:::
+
+:::: {.columns}
+::: {.column width="35%"}
+![](Images/12_1-ACC_logo.png)
+
+![](Images/12_1-1901_NorthernCommercialCompany.jpg)
+:::
+
+::: {.column width="65%"}
+
+<br>
+
+**The New Rules**
+
+- Harvest: Only 100k/year mature male seals
+
+- Process: Hunted on land, no firearms
+
+- Cost: $55k per year to the US Treasury plus \$2.625 per skin
+
+- Local Benefits: Food, schooling and gifts to local native tribes
+
+:::
+::::
+
+::: notes
+
+The US binds the Alaska Commercial Company with the following rules
+
+- A firm cap of 100,000 mature male seals may be killed per year
+
+- Must be hunted on land only with no firearms
+
+- Pay $55k per year to the US Treasury plus \$2.625 per skin
+
+- Plus provide food, schooling and other gifts to the local native tribes
+
+<br>
+
+**Why did these rules eventually fail when the Russian ones worked so well?**
+
+<br>
+
+(All of this trapping coincided with a massive boom in demand)
+
+- Huge profits to any successful hunters.
+
+- **SLIDE**: As the demand increased, the interest in seal hunting exploded
 
 :::
 
@@ -809,39 +849,70 @@ Where Next?
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-![](Images/13_1-Kyoto_Preamble.png){style="display: block; margin: 0 auto"}
+::: {.r-fit-text}
+**American Privatization Fails: The Rise of Pelagic Sealing**
+:::
+
+![](Images/12_1-pelagic_hunting.jpg){style="display: block; margin: 0 auto"}
 
 ::: notes
 
-Let's dig into the treaty itself
+And since sealers from around the world couldn't access the Priboloff Islands, they simply shifted their harvesting strategy: Kill the seals in international waters!
 
-- Everybody open up the Kyoto Protocol and let's start with the preamble.
+- Pelagic hunting when the seals go into international waters to feed.
 
-<br>
+- Market creates huge incentives to hunt them any way possible.
 
-I just want to emphasize the importance and power of soft law here
-
-- The UNFCCC is definitely soft law, but:
-
-- The Kyoto Protocol is only open to parties of the UNFCCC,
-
-- Pride of place for Art 2, the ultimate objective,
-
-- Accepting all the rules in the UNFCCC,
-
-- Accepting the PRINCIPLES in Art 3!
+- Think of this like all of the bad parts of privatization with none of the good ones!
 
 <br>
 
-So, even if a convention is weak in terms of creating strict obligations I hope you can see how big a deal it is to enshrine a specific problem-framing in it.
+Pelagic hunting is an AWFUL environmental management strategy
 
-- Winning the battle to design the convention is a HUGE victory.
+- For every 1 seal caught, 4 lost.
+
+- Some sank before they could be harvested
+
+- Many eaten by killer whales before collecting the bodies was possible.
+
+- Too many females killed, many while getting food to bring back to pups on the land. Kill the mother and the babies die as well.
 
 <br>
 
-Now, before we talk specific obligations we need to jump to the Annex.
+So, the herd begins to suffer dramatic losses.
 
-- **SLIDE**: Annex B represents the heart of the obligations in the Kyoto Protocol
+- **And what happens when a US business feels like its profits are being threatened?**
+
+- (**SLIDE**: The US responds with military force!)
+
+:::
+
+
+
+
+
+
+## The Fight to Stop Pelagic Sealing {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/12_1-US_Navy_March-9-1847.webp){style="display: block; margin: 0 auto"}
+
+::: notes
+
+The US passes laws to criminalize any takings from the fur seal herds by any actor not authorized by the Alaska Commercial Company on our islands AND ANYWHERE ELSE!
+
+- We then used the Navy to enforce those laws
+
+- e.g. seize the sealers ships, prosecute the sailors and sell off the assets
+
+<br>
+
+**What was the international reaction to the US Navy capturing ships and prosecuting sailors in international waters?**
+
+- (UK, representing Canada, awfully pissed; leads to the brink of war.)
+
+<br>
+
+**SLIDE**: Before things get out of hand, the US and the UK agree to arbitration
 
 :::
 
@@ -850,21 +921,383 @@ Now, before we talk specific obligations we need to jump to the Annex.
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**Kyoto Protocol: Annex B Emission Commitments**]
+::: {.r-fit-text}
+**The 1893 Paris Tribunal of Arbitration**
+:::
 
-Australia 108, Austria 92, Belgium 92, Bulgaria 92, Canada 94, Croatia 95, Czech Republic 92, Denmark 92, Estonia 92, European Community 92, Finland 92, France 92, Germany 92, Greece 92, Hungary 94, Iceland 110, Ireland 92, Italy 92, Japan 94, Latvia 92, Liechtenstein 92, Lithuania 92, Luxembourg 92, Monaco 92, Netherlands 92, New Zealand 100, Norway 101, Poland 94, Portugal 92, Romania 92, Russian Federation 100, Slovakia 92, Slovenia 92, Spain 92, Sweden 92, Switzerland 92, Ukraine 100, UK 92, USA 93
+![](Images/12_1-fur_seal_arbitration.jpg){style="display: block; margin: 0 auto"}
 
 ::: notes
 
-Annex B represents the emission cuts these states are required to make during the first period of the Kyoto Protocol (2008-2012).
+**What does the international tribunal rule in this dispute?**
 
-- You may notice this list is essentially Annex I from the UNFCCC!
-
-- Path dependency for the win!
+- **In other words, who wins the case?**
 
 <br>
 
-**How can a number higher than 100 be considered an emissions cut?**
+The UK wins on the big point: You can't make domestic rules binding in international territory!
+
+- The tribunal invoked the "reach of a cannon shot from shore" test (approx 3 miles) for how much of the open ocean the US could actually claim!
+
+- The US was forced to pay compensation to the UK for ships seized ($472k USD)
+
+<br>
+
+**SLIDE**: HOWEVER, the Tribunal does say a ban on hunting is needed as the herd is almost eradicated
+
+:::
+
+
+
+## Managing Environmental Resources {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Option 2: Regulate the Resource**
+
+<br>
+
+:::: {.columns}
+::: {.column width="50%"}
+![](Images/12_1-US_and_UK_following_Britain's_agreement_to_go_to_arbitration_in_1896.jpg){width="450"}
+:::
+
+::: {.column width="50%"}
+**Bilateral Rules (US-UK)**
+
+- No pelagic sealing
+
+- Limit land harvest to 7,500 for the native hunters
+:::
+::::
+
+::: notes
+
+So the two sides agree a new set of rules between them
+
+- A bilateral international institution!
+
+- Essentially, these rules restricted the land harvest by these two countries and banned pelagic sealing 
+
+<br>
+
+**Why did this bilateral approach to international law fail?**
+
+- (**SLIDE**)
+
+<br>
+
+1. (Leakage: Agreement only covered the area around the Pribiloff Islands so hunters could simply move to territory not covered by treaty)
+
+    - The seals migrated huge distances during the winter well beyond the Bering Sea
+
+2. (Flags of convenience: Only the US and UK accept the new regulations, so ships just change their flag and the rules don't apply.)
+
+    - You'd be shocked to know how easy this is.
+
+3. (Low barrier to entry: Restricting the hunting by Canada and the US simply created an opening for the Japanese!)
+
+    - By 1898 Japan had replaced all of the shuttered Canadian ships and then some.
+
+    - They were now the biggest pelagic hunting nation.
+
+    - The result is a mess of new states start killing the seals (wasteful pelagic sealing) and a collapse of the seal population in the Bering sea.
+
+<br>
+
+The lesson here is that managing an international environmental resource is REALLY hard
+
+- The lack of enforcement at the international level makes for a serious obstacle in managing a finite resource
+
+- PLUS, the better you do at increasing the size or value of the herd, the more incentive there is for others to exploit it too!
+
+<br>
+
+**SLIDE**: From here we jump all the way forward to the 1911 Fur Seal Treaty
+
+:::
+
+
+
+## The Fur Seal Treaty (1911) {background-image="./Images/background-scales_justice_v3.png" .center}
+
+:::: {.columns}
+::: {.column width="45%"}
+![](Images/12_1-Fur_Seal_Treaty.png){style="display: block; margin: 0 auto"}
+:::
+
+::: {.column width="5%"}
+
+:::
+
+::: {.column width="50%"}
+
+<br>
+
+**Barrett's Theory of Cooperation**
+
+- Create an Aggregate Gain
+- Distribute the Gain
+- Deter Non-Participation
+- Deter Non-Compliance
+- Deter Entry by Third Parties
+
+:::
+::::
+
+::: notes
+
+Sadly, what makes this possible is not some brilliant piece of institutional design or impressive leadership by powerful states
+
+- The Japanese push the herd to near collapse which makes the Canadians desperate to negotiate any kind of deal to avert disaster
+
+- Japan wins the Russo-Japanese war and claims Robben Island from the Russians which holds a large herd of seals which they now want to protect (to exploit)
+
+<br>
+
+Ok, let's use the treaty to illustrate what Barrett describes as a theory of international cooperation
+
+- In essence, these represent the five necessary criteria that Barrett argues are crucial to developing an effective international institution to manage an environmental resource
+
+<br>
+
+**What does it mean to say that effective environmental regimes create an aggregate gain?**
+
+- (This refers to the benefit that is generated through cooperation that is larger than what is obtainable by acting unilaterally)
+
+<br>
+
+The Fur Seal Treaty generated an aggregate gain by:
+
+1) banning pelagic hunting, which generates massive waste, and 
+
+2) coordinating exploitation of the resource by moving the decision of how many seals to kill to those with the most information (the country that controls each rookery))
+
+<br>
+
+**What does it mean to say that effective environmental regimes distribute the aggregate gain?**
+
+- (All the relevant actors whose behavior you need to modify must have the opportunity to share in the gains of the agreement)
+
+<br>
+
+The Fur Seal Treaty distributed the aggregate gain by:
+
+- Bribing the pelagic hunting nations to stop their hunts (with money and seal skins)
+
+- By sharing the harvest with the pelagic hunting nations everyone now sees a benefit from growing the herd over time
+
+<br>
+
+**What does it mean to say that effective environmental regimes deter non-participation?**
+
+- (Must make sure that everyone will agree to the rules, no loopholes or advantages for being the only state not to join)
+
+<br>
+
+The Fur Seal Treaty deters non-participation by:
+
+1. Sharing the harvest benefit only with parties to the treaty (you want to get paid, agree to the rules!)
+
+2. Setting a participation threshold, all ratify or nobody bound
+
+3. Create an escape clause: If any state withdraws then the treaty is invalidated
+
+<br>
+
+**What does it mean to say that effective environmental regimes deter non-compliance?**
+
+- (Getting states to join the agreement is only half the battle, you still need to ensure they do what they've promised to do!)
+
+<br>
+
+The Fur Seal Treaty deters non-compliance by requiring that every participant had to make violations of the ban a domestic offense
+
+- This means that EVERY state is an active monitor of behavior AND enforcer of rule violations
+
+<br>
+
+**To be clear, why would Canada follow through on this?**
+
+- **Why not join the treaty and keep hunting at sea? If far enough away you probably won't get caught...**
+
+- (Bigger the herd, thanks to good management, the bigger their profit)
+
+- (If they cheat, herd shrinks and the free money shrinks too!)
+
+<br>
+
+**Finally, what does it mean to say that effective environmental regimes deter entry by third parties?**
+
+- (A well designed institution must prevent other states and non-state actors from messing up your deal)
+
+<br>
+
+The fur seal treaty deters entry by third parties by:
+
+- (Fluke of the fur market made London the only market where the big money could be made.)
+
+    1. Home to the “best” dyers and processors of furs.
+
+    2. Much of the trade built on trust. Buyers purchase a large lot of furs but only inspect a few for quality. Reputation matters.
+
+- Article III bans all trade in non-authenticated seal skins.
+
+- SO, UK essentially controls access to the market.
+
+- If you cheat, you cannot sell.
+
+<br>
+
+**Is everybody clear on why these five design choices made this treaty so successful?**
+
+<br>
+
+**SLIDE**: Ok, let's keep going with this theory and the big picture of environmental problem-solving at the international level
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center .smaller}
+
+::: {.r-fit-text}
+**Problem Solving with International Institutions**
+:::
+
+<br>
+
+:::: {.columns}
+::: {.column width="47%"}
+**Our Tools (so far)**
+
+- Legalization (Abbott, Keohane, Moravcsik, Slaughter & Snidal 2000)
+
+- Rational Design (Koremenos, Lipson and Snidal 2001)
+
+- Principal-Agent Theory (Hawkins, Lake, Nielsen and Tierney 2006)
+
+:::
+
+::: {.column width="6%"}
+
+:::
+
+::: {.column width="47%"}
+
+**Barrett's (2003) Theory of Cooperation**
+
+- Create an Aggregate Gain
+- Distribute the Gain
+- Deter Non-Participation
+- Deter Non-Compliance
+- Deter Entry by Third Parties
+
+:::
+::::
+
+::: notes
+
+Let's take a moment to compare and contrast Barrett's approach to the tools we've been working with so far.
+
+- **My question is, does the Barrett list of necessary conditions add something new and useful to our work?**
+
+- **In other words, should we add this to our list of tools regardless of environmental subject or not?**
+
+<br>
+
+*DISCUSS*
+
+- How are they similar?
+
+- How are they different?
+
+- How close to Barrett's conclusions would we have gotten by applying legalization, rational design and PA theory to the Fur Seal treaty?
+
+- Would Barrett's list help us analyze the CAT? Why or why not?
+
+- Would Barrett's list help us analyze the ICC? Why or why not?
+
+<br>
+
+**Bottom line, a useful new tool or not?**
+
+<br>
+
+**SLIDE**: Let's end today by talking about the challenge in measuring the effectiveness of environmental institutions
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/12_1-Young_2011_cover.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Oran Young is an incredibly important researcher in the area of international environmental problem-solving
+
+- In this article he is attempting to summarize a huge literature that now exists to answer the question: Are international environmental regimes effective?
+
+<br>
+
+Let's start by focusing on the opening and the section titled "What Do We Mean by Effectiveness?"
+
+- **What are the different ways effectiveness has been defined according to this review of the concept?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## Did the treaty... {background-image="./Images/background-scales_justice_v3.png" .center}
+
+1. Solve the problem?
+
+2. Produce “outputs or regulations and infrastructure created to move a regime from paper to practice”?
+
+3. Influence the behavior of the relevant actors?
+
+4. Improve things beyond the “no-regime” counterfactual?
+
+5. Come close to the “collective optimum”?
+
+::: notes
+
+By my reading, there are something like five different questions are raised in this section (p19854)
+
+- **Is everybody clear on what each of these mean?**
+
+- *Defining the "collective optimum" represents a huge challenge on its own. Helm and Sprinz (2000) with a useful definition: "Therefore, we will derive the collective optimum by way of another counterfactual- namely, the hypothetical state of affairs that would have come about with a perfect regime" (635).*
+
+<br>
+
+**How distinct are these definitions?**
+
+- **In other words, how much overlap is there between them?**
+
+<br>
+
+What if we applied this list to the Convention Against Torture?
+
+- **Would we say the CAT was effective on any of these five approaches? Why or why not?**
+
+<br>
+
+What about for the International Criminal Court?
+
+- **Would we say the ICC was effective on any of these five approaches? Why or why not?**
+
+<br>
+
+Looking ahead to climate change:
+
+- **If we could only pick one measure of effectiveness for a global climate change policy, which would you pick? Why?**
+
+<br>
+
+**How does Young (2011) ultimately summarize his thoughts on which version of "effectiveness" is the "right" one?**
 
 - (**SLIDE**)
 
@@ -874,223 +1307,86 @@ Annex B represents the emission cuts these states are required to make during th
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**Kyoto Protocol: Annex B Emission Commitments**]
+**Young (2011) on the Effectiveness of International Environmental Institutions**
 
-**Make cuts**
+<br>
 
-- Austria 92, Belgium 92, Bulgaria 92, Canada 94, Croatia 95, Czech Republic 92, Denmark 92, Estonia 92, European Community 92, Finland 92, France 92, Germany 92, Greece 92, Hungary 94, Ireland 92, Italy 92, Japan 94, Latvia 92, Liechtenstein 92, Lithuania 92, Luxembourg 92, Monaco 92, Netherlands 92, Poland 94, Portugal 92, Romania 92, Slovakia 92, Slovenia 92, Spain 92, Sweden 92, Switzerland 92, UK 92, USA 93
+“In every case, we want to compare the actual course of events regarding the relevant problem with what would have happened in the no-regime counterfactual” (19854).
 
-**Hold steady**
-
-- New Zealand 100, Russian Federation 100, Ukraine 100
-
-**Grow more slowly**
-
-- Australia 108, Iceland 110, Norway 101
 
 ::: notes
 
-In essence, even numbers above 100% represent a cut from a state’s projected increase in GHG emissions.
+**What are the pros and cons of using the NRC as our ultimate test of effectivness?**
 
-- These states are allowed to increase emissions but, hopefully, more slowly than they would have otherwise as their economies grow.
+(Cons:)
 
-- For example, Australia gets to actually increase its emissions and call it a cut!
+- Impossible to actually know the NRC, it didn't happen
 
-<br>
+- Are we willing to call a treaty effective if it didn't actually solve the problem?
 
-Let's use the question of why Australia got such a sweetheart deal as a way to explore the design of the Kyoto Protocol and the politics of climate negotiations.
+- Ultimately, using this test of effectiveness in a research paper means making and supporting a completely separate argument about what the NRC would have been. That can be a huge undertaking.
 
-- Everybody read Article 2 and get ready to tell me what we expect Annex B states to do in order to meet their emissions targets
+(Pro:)
 
-<br>
-
-**What is the gist of these instructions? What kinds of things are states supposed to target for emissions reductions?**
-
-- (energy efficiency, plant forests, reduce wasteful oil subsidies, etc.)
-
-- In other words, take an active role in making your society more carbon neutral in an ongoing way.
+- Might be more ambitious for climate policy if the market for clean energy is already taking off on its own. States have to go above and beyond that for the treaty to succeed.
 
 <br>
 
-**Jump to Article 3, what do we learn from the first sentence in 3.7?**
-
-- **What politics likely informs these design choices?**
-
-1. (Kyoto targets only apply for a four year period (2008-2012))
-
-2. (Base year is 1990)
-    - Had to pick a year in the past to keep countries from screwing around with their emissions to mess up the cuts
-
-3. (Special consideration for countries "undergoing the process of transition to a market economy.")
-    - Some countries are UNFCCC Annex I because they are new democracies, but not yet rich enough to contribute
-    
-<br>
-
-**SLIDE**: Now the second sentence in 3.7 is borderline gibberish and is widely known as the "Australia Clause"
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-**Australia: The Politics of an Emissions Cut**
-
-![](Images/13_1-Australia_Land_Clearing.webp){style="display: block; margin: 0 auto"}
-
-::: notes
-
-This clause essentially only applies to Australia.
-
-- At the very last minute, Australian negotiator Robert Hill stands up to say Australia won't agree the Kyoto Protocol UNLESS this clause is added.
-
-- Powerful because the meeting had FINALLY achieved consensus and many were afraid of anything disrupting it.
-
-- Hill was playing chicken with the conference which either makes him an exceptional negotiator, an asshole or both.
-
-- Either way, the conference gives in and the clause is added.
+**SLIDE**: Wrapping up
 
 <br>
 
-What did this clause do to the treaty?
+*NOTES*
 
-- Basically, the treaty emission targets were meant to get states to cut emissions from ongoing sources of CO2 (Factories, oil production, traffic, etc.)
+OMIT, but consider this discussion in future: Let's briefly hit the general and specific findings Young (2011) summarizes in the paper.
 
-- However, Australia was wrapping up a period of massive land clearing exercises.
-    - They were wiping out huge areas of forest for development and the destruction was releasing tons of CO2.
+WHICH FINDINGS ARE MOST RELEVANT FOR OUR WORK ON CLIMATE CHANGE THIS SEMESTER?
 
-- Australia got this clause inserted which treated these one-off releases of CO2 from land clearing as part of their baseline 1990 emissions.
-    - Adding in the land clearing increased their 1990 emissions from 21 to 26 tons (Hamilton and Reynolds 1999) which made it look like Australia was the biggest ongoing CO2 emitters in the world.
+- ANY IMPORTANT ONES WE SHOULD KEEP IN MIND?
 
-- The messed up thing is, Australia was finishing its land clearing exercises at this point.
-    - Those were never going to be ongoing emissions.
+- ANY FINDINGS NEED CLARIFICATION?
 
-- SO, this meant they'd be able to meet their 2012 target without cutting any ongoing sources.
-    - IN FACT, estimates were that they could increase emissions by 25-30% and still hit their target.
+General findings:
 
-- AND THAT'S WHAT THEY DID! (+28% in normal sources)
+1. "Some regimes matter in the sense that they make a (sometimes sizable) difference not only in terms of outputs and outcomes but also in terms of solving the problems that lead to their creation" (19854).
+- Quals find evidence in LRTAP, ozone hole, North Sea pollution and fisheries in Barents Sea.
+- "Environmental regimes can make a difference. However, they do not always work, and they never operate in a vacuum devoid of other causal forces (26)" (19855).
 
-<br>
+2. "Anarchic character of international society is not always an obstacle to the capacity of regimes to contribute to problem solving" (19855).
+- Especially in cases where states have no incentive to cheat, other good reasons to comply exist in the nature of some of these problems.
 
-Even worse, this set a precedent that developing states have been trying to claim
+3. "Regime design is often a more significant determinant of effectiveness than some measure of whether the problem is benign (i.e., easy to solve) or malign (i.e., hard to solve)" (19855).
+- Issues of "fit" and "institutional diagnostics"
 
-- They want their land clearing exercises to count in their totals
+4. "Sizable proportion of the success of environmental regimes is attributable to activities that are not regulatory in the ordinary sense" (19855).
+- Generating knowledge matters!
 
-- Booo Australia. Boooooo.
+5. "Environmental regimes are dynamic in the sense that they change continually after their initial formation" (19855).
 
-:::
+6. "Success of environmental regimes is highly sensitive to contextual factors" (19855).
+- "...it is essential to adopt a diagnostic approach in efforts to design regimes to solve specific problems (29–31)."
 
+Specific Findings
+1. "Active participation on the part of a single dominant actor (commonly known as a hegemon) is not a necessary condition for success in solving international environmental problems" (19855).
 
+2. "Success in the implementation of international regimes is likely to require the establishment and maintenance of maximum winning coalitions rather than minimum winning coalitions" (19855).
 
-## Treaty Design Analysis {background-image="./Images/background-scales_justice_v3.png" .center}
+3. "Maintenance of feelings of fairness and legitimacy is important to effectiveness, especially in cases where success requires active participation on the part of the members of the group over time" (19855).
 
-[**Kyoto Protocol to the United Nations Framework**]
+4. "Casting arrangements in the form of legally binding conventions or treaties do not ensure higher levels of compliance on the part of subjects" (19855).
 
-[**Convention on Climate Change**]
+5. "Arrangements featuring private governance and hybrid systems encompassing both public and private elements can solve some types of environmental problems" (19856).
 
-:::: {.columns}
-::: {.column width="50%"}
-![](Images/02_2-Legalization_Fig1.png)
-:::
+6. "Multiple pathways can lead to success in efforts to solve many environmental problems" (19856).
 
-::: {.column width="50%"}
-![](Images/03_2-KLS_Table1.png)
-:::
-::::
+Findings About Institutional Interplay
+- Operate along two dimensions: Horizontal vs Vertical interactions; Functional (unintended) vs Political interactions
 
-::: notes
+1. "Institutional interplay is just as likely to produce positive or even synergistic results as it is to lead to interference between or among regimes" (19856).
 
-Let's highlight some other important design elements / choices.
+2. "There is generally scope for resolving actual or potential conflicts between regimes through negotiations leading to mutual accommodation rather than by subordinating one regime to the other" (19856).
 
-<br>
-
-Article 3 is really the heart of the treaty and was almost the last element finalized in Kyoto.
-
-**From the perspective of the Annex B states, how seriously are you constrained by each section of Article 3?**
-
-- 3.1: Aims for a global 5% reduction (allows joint estimation)
-
-- 3.2: What is demonstrable progress?
-
-- 3.4: We won't decide how you should be calculating all of these complicated emissions amounts until later and then these rules won't apply in the current period.
-
-- 3.9: We'll discuss commitments after 2012 much later
-
-- 3.13: Save extra emissions? You can bank them and use in the next period
-
-<br>
-
-**What does Article 5 require them to do?**
-
-- (States must track and report emissions.)
-
-<br>
-
-**Is it a serious constraint? Why or why not?**
-
-- (HOWEVER, this means reporting is controlled by the states themselves...)
-
-:::
-
-
-
-## Treaty Design Analysis {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Kyoto Protocol to the United Nations Framework**]
-
-[**Convention on Climate Change**]
-
-:::: {.columns}
-::: {.column width="50%"}
-![](Images/02_2-Legalization_Fig1.png)
-:::
-
-::: {.column width="50%"}
-![](Images/03_2-KLS_Table1.png)
-:::
-::::
-
-::: notes
-
-**How serious is the oversight provided for in Article 8?**
-
-- (Guidelines for review TBD...)
-
-<br>
-
-Everybody read Article 18 and tell me about the compliance mechanism
-
-**What happens if an Annex B state fails to comply with the protocol?**
-
-- "The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session, approve appropriate and effective procedures and mechanisms to determine and to address cases of non-compliance with the provisions of this Protocol, including through the development of an indicative list of consequences, taking into account the cause, type, degree and frequency of non-compliance. Any procedures and mechanisms under this Article entailing binding consequences shall be adopted by means of an amendment to this Protocol."
-
-<br>
-
-In other words, we'll get to that later...
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Article 12: Clean Development Mechanism**]
-
-![](Images/13_1-CDM_Logo.jpg){style="display: block; margin: 0 auto"}
-
-::: notes
-
-Before we finish with our speedy race through the Kyoto Protocol, take a look at Article 12.
-
-**What is the Clean Development Mechanism and how substantial is it?**
-
-<br>
-
-The Clean Development Mechanism, and climate financing in general, remains a heated topic of debate in the global climate negotiations
-
-- Some of the most severe impacts of climate change are being suffered by countries that didn't create the problem and don't have the means to do much about it
-
-- Calls for financing from the developed world are included in the principles of the UNFCCC and we continue to struggle to figure out how best to provide this needed assistance.
+3. "Regime complexes offer a way forward in situations that do not lend themselves to the creation of a single integrated governance system" (19856).
 
 :::
 
@@ -1099,30 +1395,122 @@ The Clean Development Mechanism, and climate financing in general, remains a hea
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**Next Class: Effectiveness of the Kyoto Protocol**]
+### Comparing using international institutions to address environmental problems with preventing political violence
 
-1. Which countries saw the biggest changes in GHG emissions by 2012? (biggest increases and biggest decreases)
+::: {.incremental}
+1. In what specific ways does it seem EASIER to address an environmental problem?
 
-2. Did signatory states see bigger declines than non-signatory states?
-
-3. Did ratifying states see bigger declines in emissions than non-participant states?
-
-4. Did states that ratified more quickly cut emissions more than those who ratified more slowly?
-
-5. Did Annex B states that ratified see bigger declines in emissions than other states?
+2. In what specific ways does it seem HARDER to address an environmental problem?
+:::
 
 ::: notes
 
-*Post prompt on Canvas Module as image of this slide*
+Let's end today with where you started (e.g. the Canvas pre-class discussions)
+
+- **REVEAL**: Share your "easier" arguments
+
+- **REVEAL**: Share your "harder" arguments
 
 <br>
 
-For next class I would like you to use the data I have posted on Canvas to answer these questions.
+**SLIDE**: For next class
 
-- For each question be ready to explain how you reached your answer AND how confident you are in that answer
+:::
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
 
 <br>
+
+**The Impacts of Climate Change on Current Events**
+
+- Find us a news story to help us see where climate change is impacting current events (the more recent, the better AND avoid overlapping cases).
+
+::: notes
 
 **Questions on the assignment?**
 
+<br>
+
+Canvas DISCUSSION:  The Impacts of Climate Change on Current Events
+
+Find us a news story to help us see where climate change is impacting current events (the more recent, the better AND avoid overlapping cases).
+
+1. Provide an APA citation to your news story
+2. Explain the details of your chosen case 
+3. Make an argument that this is an important INTERNATIONAL problem (not just a domestic concern)
+
 :::
+
+
+
+## OLD SLIDES
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/12_1-Iran1953_1.jpg){.absolute width="500" left=0}
+
+![](Images/12_1-Iran1953_3.jpg){.absolute width="450" left=100 bottom=0}
+
+![](Images/12_1-Iran1953_2.webp){.absolute width="400" right=50}
+
+![](Images/12_1-PBS_Headline_Iran1953.png){.absolute width="450" right=0 bottom=0}
+
+
+::: notes
+
+Wait, that's a photo from 1952 of the Iranian Prime Minister, Mohammad Mosaddegh
+
+- And the one on the bottom is a famous photo from shortly after the democratically elected leader decided to nationalize the oil industry because the Brits were stealing all their money...
+
+<br>
+
+**Anybody have any idea why I made this slide in the middle of our discussion of the seals?**
+
+- Oh yeah! Dwight Eisenhower used the CIA to launch a coup in Iran
+
+- We then installed a pro-Western dictatorship that promised to respect our oil companies profits
+
+<br>
+
+Sorry guys, that was distracting.
+
+- **SLIDE**: Ok, back to the seals!
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+:::: {.columns}
+::: {.column width="50%"}
+![](Images/12_1-Maduro_kidnapped.png){width="450"}
+:::
+
+::: {.column width="50%"}
+
+![](Images/12_1-Venezuela_oil.png)
+
+:::
+::::
+
+::: notes
+
+Wait, this looks wrong too...
+
+- Huh, I wonder what about the fur seal case made me think of Trump's actions in Venezuela...
+
+- Weren't we just removing a murderous dictator in order to free his people?
+
+<br>
+
+Maybe it was Trump responding to questions about Maduro with unprompted quotes about how much money we were going to make controlling Venezuela's oil reserves...
+
+<br>
+
+**SLIDE**: Again, my apologies, come on, back to the seals!
+
+:::
+

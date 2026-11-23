@@ -53,7 +53,7 @@ Justin Leinaweaver (Fall 2026)
 
 - Week 10: Can the ICC help us reduce global torture?
 
-- Week 11: Case Studies of ICC Effectiveness
+- Week 11: Wrapping-up Section 2
 
 ::: notes
 
@@ -86,7 +86,7 @@ Section 2 of our class has focused on a big question
 
 - [Week 10: Can the ICC help us reduce global torture?]{style="color:gray;"}
 
-- [Week 11: Case Studies of ICC Effectiveness]{style="color:gray;"}
+- [Week 11: Wrapping-up Section 2]{style="color:gray;"}
 
 ::: notes
 
@@ -460,11 +460,16 @@ Therefore, "Action at the ICC will lead to a decrease in the violence committed 
 
 - Leaders fighting for political survival (during wartime)
 
+::: {.fragment}
+
 **Institutions**
 
 - No (or minimal) domestic legal constraints on using repression or committing atrocities
 
 - The ICC provides a framework for accountability at the international level
+
+:::
+::: {.fragment}
 
 **Interactions**
 
@@ -474,6 +479,7 @@ Therefore, "Action at the ICC will lead to a decrease in the violence committed 
     2. The ICC receives support from powerful states or the leader's allies  (political & financial capital),
     3. The ICC makes clear the trial will happen more quickly
 
+:::
 ::: notes
 
 **Ok, what do you think? Am I missing anything you'd like to add?**
@@ -545,9 +551,53 @@ Everybody turn p628 and let's talk about the outcome variable
 
 <br>
 
-**SLIDE**: Let's examine the analyses
+**SLIDE**: Let's examine the data
 
 :::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/10_1-Hillebrecht_descriptives.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+The online appendix to this article has a bunch of information on the methodology and analyses
+
+- But MOST importantly it has the descriptive statistics table!!
+
+<br>
+
+**Ok, talk to me about what you see here**
+
+- **What do we learn about the ICC's involvement in Libya's war?**
+
+<br>
+
+- Looks like the dataset has 257 days in it
+
+- Huge variance in the overall number of fatalities per day (0 to 718, big SD)
+
+- Focus of the analysis is on government sponsored fatalities (less than all, still bad!)
+
+<br>
+
+- p630-631 explains the Government to Rebels, Rebels to Government, and NATO to Government variables
+
+    - Uses the CAMEO coding scale
+    
+    - Provides a measure of conflict (e.g. threats or use of force) or cooperation between two sides (e.g. expressing intentions to cooperate and allowing humanitarian aid to pass through)
+    
+    - the larger the negative number, the more conflictual the relationship between the actor pairs, and the greater the positive number, the more cooperative the relationship
+
+<br>
+
+**SLIDE**: Let's visualize the results
+
+:::
+
 
 
 
@@ -577,6 +627,10 @@ into the conflict."
 
 - Not gonna lie, this does not strike me as the easiest piece of supporting evidence to interpret.
 
+<br>
+
+**SLIDE**: We need a regression!
+
 :::
 
 
@@ -589,11 +643,89 @@ into the conflict."
 
 ::: notes
 
-Model 2 is a negative binomial regression
+Table 2 gives us the results of the primary regression analysis of the data in the paper
 
-- Includes a 1 day lag (e.g. assumes threats take a day to impact atrocities)
+- Let's use our standard, big picture approach to understanding a regression table
 
-- ICC actions all negative and significant!
+- Meaning we need to focus on four characteristics of the effects:
+
+    1. their direction,
+    
+    2. their size,
+    
+    3. their significance, and
+    
+    4. their robustness
+
+<br>
+
+A regression is simply an attempt to explain the variation in an outcome with the variation in a set of predictors
+
+- e.g. an attempt to measure a relationship
+
+<br>
+
+**What is the outcome variable Hilleberecht is explaining?**
+
+- (The change in the number of fatalities the next day)
+    
+- So, a leader kills 25 people on day t, how many more or less are killed on day t + 1
+
+<br>
+
+As with all other aspects of statistical analysis, variable type determines the tool
+
+- The outcome here is a count of fatalities, so, we need a regression that can explain counts (e.g. a poisson or negative binomial regression)
+
+- Hillebrecht is using a negative binomial regression
+
+<br>
+
+**First, what is the direction of effect measured here?**
+
+- **In other words, after the ICC takes an action do the number of fatalities the next day increase or decrease?**
+
+<br>
+
+Note that Model 2 reported here evaluates each distinct type of ICC action separately
+
+- Model 5 focuses on the cumulative effect of each additional ICC action
+
+<br>
+
+**Second, given the variation in the descriptive stats table for government sponsored fatalities, how big are these effects?**
+
+- (Descriptives: Min = 0, Max = 334, Mean = 4.13, SD = 30.25)
+
+- On average, ICC actions move the mean down to almost zero!
+
+- With case assignment having a much larger effect!
+
+<br>
+
+**Third, are the results statistically significant?**
+
+- (first four yes, last three no)
+
+- Seems a mixed bag to me...
+
+<br>
+
+**SLIDE**: To check robustness we have to see the WHOLE table!
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/10_1-Hillebrecht2016-Table2.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+**Do all of the model specifications here support the idea that these effects are robust to different specifications of the variables?**
+
+- (Fairly consistent effect sizes, directions and significances)
 
 <br>
 
@@ -652,7 +784,7 @@ I'm a little confused.
 
 <br>
 
-Hillebrecht, C., & Straus, S. (2017). Who Pursues the Perpetrators? State Cooperation with the ICC. Human Rights Quarterly, 39(1), 162–188. 
+Hillebrecht, C., & Straus, S. (2017). Who Pursues the Perpetrators? State Cooperation with the ICC. *Human Rights Quarterly*, 39(1), 162–188. 
 
 ::: notes
 

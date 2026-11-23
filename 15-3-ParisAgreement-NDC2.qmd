@@ -1,0 +1,181 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r, echo = FALSE, warning = FALSE, message = FALSE}
+library(tidyverse)
+```
+
+<br>
+
+**Section 3: How effective have international institutions been in addressing global climate change?**
+
+- Analyzing the most recent NDCs (as required by Article 4 of the Paris Agreement)
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Check Canvas submissions
+
+2. Links
+
+    - [NDC Registry Link](https://unfccc.int/NDCREG)
+
+    - [Paris Agreement Reservations](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-d&chapter=27&clang=_en)
+
+    - [Paris Agreement Text](https://unfccc.int/sites/default/files/english_paris_agreement.pdf)
+    
+    - [Least developed countries (LDC)](https://unctad.org/topic/least-developed-countries/list)
+    
+    - [Small island developing states (SIDS)](https://www.un.org/ohrlls/content/list-sids)
+
+<br>
+
+**SLIDE**: This week we are developing answers to our section 3 research question
+
+<br>
+
+Canvas DISCUSSION: Paris Agreement - NDC 2 Case Studies
+
+For this exercise you will focus on the most recent NDC submitted by this state party (unless otherwise specified). As with ALL our assignments, you must cite evidence to support all claims.
+
+1. What country are you analyzing?
+2. On what date was this NDC submitted? How long after the submission of the first NDC is this update?
+3. Does this NDC meet all of the requirements set forth in Article 4 of the Paris Agreement? Be specific
+4. What are the most substantial commitments being made in this NDC?
+5. Are there any attempts in the document to delay action or weaken these pledges (e.g. caveats or conditions attached to the commitments)?
+6. How significant a progression in terms of showing ambition and progress is this latest NDC over the first NDC submitted by this state party? Please give multiple concrete examples to support your argument.
+
+:::
+
+
+
+## Final Project {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Analyzing the Effectiveness of the Paris Agreement**
+
+<br>
+
+**How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4?**
+
+::: notes
+
+Today I want to make sure everybody is in good shape for the final report
+
+- That means I want to do two things:
+
+1. We need to touch base on what you've learned from analyzing the most recent NDCs for your country, and
+
+2. We need to ensure everyone has the outline for a three premise argument that answers this question
+
+<br>
+
+**SLIDE**: Let's get to work!
+
+:::
+
+
+
+## Comparative Case Studies  {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+**Second Submission Nationally Determined Contributions (NDCs)**
+:::
+
+- How significant a progression in terms of showing ambition and progress is this latest NDC over the first NDC submitted by this state party?
+
+::: notes
+
+Let's report back on your prep work for today and we'll focus primarily on the final Canvas question (*not in groups*)
+
+- *Read question on the slide*
+
+- *PRESENT and DISCUSS each*
+
+<br>
+
+**Bottom line, are we seeing significant progress across time or not?**
+
+- **In other words, is it possible the Paris Agreement could help us achieve better outcomes than a new Kyoto Protocol? Why or why not?**
+
+<br>
+
+*Art 4 requirements*
+
+1. Domestic mitigation measures (Art 4.2)
+2. That show progress over time (Art 4.3)
+3. That represent the "highest possible ambition" adjusted for CBDR and "national circumstances" (Art 4.3)
+4. If a developed state: "economy-wide absolute emission reduction targets" (Art 4.4)
+5. "provide the information necessary for clarity, transparency and understanding" (Art 4.8)
+6. "Parties shall promote environmental integrity, transparency, accuracy, completeness, comparability and consistency, and ensure the avoidance of double counting" (Art 4.13)
+
+<br>
+
+**SLIDE**: Outline the final report
+
+:::
+
+
+
+
+## Final Project {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Analyzing the Effectiveness of the Paris Agreement**
+
+<br>
+
+**How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4?**
+
+::: notes
+
+With our time remaining I'd like to make sure everybody has a three premise argument outlined
+
+- So, let's work on this!
+
+- Don't be afraid to consult with each other and discuss your thinking!
+
+- **Questions?**
+
+- Let's go!
+
+<br>
+
+Canvas ASSIGNMENT: Section 3 - Analyzing the Effectiveness of the Paris Agreement
+
+In Section 3 of the class we have focused on answering this question: How effective have international institutions been in addressing global climate change? Over the last three weeks we have used our theories of international institutions, real world case studies and empirical data to evaluate the effectiveness of the UN Framework Convention on Climate Change and the Kyoto Protocol to the UNFCCC. 
+
+Your final assignment is to produce an analysis of the effectiveness of the Paris Agreement by focusing on the Nationally Determined Contributions (NDC) of a single country. You must choose a state party to the agreement that has submitted at least two NDCs, whose NDCs were each separated from each other by at least a few years, and who does not appear on either the least developed countries (LDC) or small island developing states (SIDS) lists. 
+
+Due by the end of the final exam window for this class is a report that answers the question: How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4? While you cannot use a single case study to provide a general answer to this question, a deeply analyzed case study is an excellent way to begin developing this effectiveness argument.
+
+Paper submission requirements:
+
+1. You must register your party selection HERE. No overlapping countries; first-come, first-served.
+2. As is true of everything else in this class, you may not use any AI tools for any aspect of this assignment (e.g. search, summary, annotation, writing, analysis or cleaning up your grammar).
+3. You must include your name and the word count at the top of the first page of the paper.
+4. You must use APA style in-text citations and include a bibliography.
+5. You must submit your paper on Canvas and, because this is the final exam, there can be no late papers accepted. 
+
+:::
+
+
+
+
+
+
+
+
+
+
+

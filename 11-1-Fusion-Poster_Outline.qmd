@@ -1,0 +1,352 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r}
+# background-size="1920px 1080px"
+library(tidyverse)
+library(readxl)
+```
+
+<br>
+
+**Section 2: How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+- Design a research poster
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Review Canvas submissions
+
+2. HAVE THE CLASS CIRCLE UP SEMINAR STYLE
+
+<br>
+
+**SLIDE**: This week we wrap up our work in Section 2 of the class!
+
+:::
+
+
+
+## Design a Fusion Day poster {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+Your assignment is to produce a research poster for Fusion Day that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source** of the weakness and **makes a recommendation** for how the international community can address this weakness.
+
+::: notes
+
+Here is the key part of the poster assignment we are working on in class this week
+
+- Today we will work through this assignment in order to make sure everybody feels good about their next steps in the project
+
+<br>
+
+Before class, each of you submitted the results of brainstorming for the poster
+
+- My expectation is that each of you has chosen either the CAT or the ICC, and
+
+- Has narrowed your poster topic down to two possible weaknesses
+
+<br>
+
+Let's now step through the three parts of the poster
+
+- For each of these I want you to think about how you would complete that part for EACH of the two weaknesses you are considering
+
+- My hope is that this process will clarify the poster requirements AND help each of you choose your focus for the poster
+
+<br>
+
+**SLIDE**: Let's start with Part 1
+
+<br>
+
+Canvas ASSIGNMENT: Section 2 - Fusion Day Poster (Oct 30)
+
+In Section 2 of the class we have focused on answering this question: How effective have international institutions been in reducing the use of torture by governments around the world? Over the last five weeks we have analyzed real world case studies, explored data projects that aim to measure torture around the world and across time, learned academic tools for analyzing the design of international institutions, applied those tools to the Convention Against Torture (CAT) and the International Criminal Court (ICC), examined the academic literature on the effectiveness of those institutions and performed our own data analyses to update and extend the findings in the literature.
+
+Your assignment is to produce a research poster for Fusion Day that identifies a weakness in the Convention Against Torture (CAT) or the International Criminal Court (ICC), explains the source(s) of the weakness and makes a recommendation for how the international community can address this weakness. 
+
+The key to this exercise is to remember that you are making an argument for a non-expert audience. Fusion Day brings in students, parents, faculty, and members of our community interested in seeing the research work being done on campus. My interest is in seeing how effectively you can explain your argument to someone interested in our topic, but who has no background in international law.
+
+We will spend all of our classes during Week 11 working on the posters and they will be due at the end of that week (Oct 30th).
+
+:::
+
+
+
+## Outlining the Poster: Part 1 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Identify a specific weakness in the international institution**
+
+- How specifically is the institution failing us? 
+
+- Who or what is being harmed?
+
+::: {.fragment}
+**Excellent posters will include things like:**
+
+- Can you illustrate this harm with a case study?
+    
+- Can you visualize these impacts with data? (visualizations, tables, etc)
+
+- Is there any published research on these harms?
+:::
+
+::: notes
+
+Part 1 sets up the poster and drives home the importance of the topic for the viewer
+
+- In other words, you need to help them understand what you are focusing on and why they should care about it
+
+- These harms could be at any level that interests you (e.g. individuals, groups, regions, states, the world, etc.)
+
+<br>
+
+What might that look like?
+
+- **REVEAL**
+
+<br>
+
+To be clear, I am NOT saying you have to include all of these things
+
+- These are the kinds of examples that would be compelling evidence in Part 1
+
+- Remember, the test is capturing the attention of a non-expert audience
+
+- Also, you are absolutely allowed to use the research we reviewed in class!
+
+<br>
+
+Everybody now take a moment to reflect on their two weakness options
+
+- Which one would it be easier to explain to a non-expert audience?
+
+- Which one would it be easier to convince a non-expert that it is important?
+
+- Write down any ideas for evidence you can think of that would work for each weakness
+
+- *Give them a few minutes*
+
+<br>
+
+**SLIDE**: Part 2
+
+:::
+
+
+
+## Outlining the Poster: Part 2 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Explain the source of the weakness as a design choice**
+
+::: {.fragment}
+
+- How would legalization explain it? (e.g. hard vs soft law)
+
+- How would rational design explain it?
+
+- How would PA theory explain it?
+:::
+
+::: notes
+
+Part 2 builds directly from your argument and evidence in Part 1
+
+- You've just grabbed the viewers attention and helped them see a serious problem in the functioning of your institution
+
+- A non-expert is likely to see those harms and assume the institution was designed badly
+
+- But you know better than that!s
+
+<br>
+
+**REVEAL**: In Part 2, you bring analysis and expertise to the table so the non-expert understands WHY the institution was designed this way
+
+- Specific design choices are made to overcome specific cooperation dilemmas, and specific design choices are always a trade-off
+
+- Your job in Part 2 is to help the viewer understand how we got here
+
+<br>
+
+Again, I am not requiring you to include all three on your poster
+
+- You could, but your job is to help a non-expert understand the design of the institution that led to this weakness
+
+- Use what you need to get them to this point
+
+- **Does this make sense?**
+
+<br>
+
+At this point I would hope that your class notes have a ton of material to help you complete Part 2
+
+- Everybody take a moment to reflect on their two weakness options
+
+- Which one would be easier to explain as a design choice to a non-expert audience?
+
+<br>
+
+**SLIDE**: Part 3
+
+:::
+
+
+
+## Outlining the Poster: Part 3 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Part 1:** There is a harm we need to reduce
+
+**Part 2:** The harm exists because of a design choice
+
+<br>
+
+**Part 3: Make a recommendation to address this weakness**
+
+::: {.fragment}
+
+- Be Clear: Here is what should be done
+
+- Be Transparent: There will be costs to making this change
+
+- Be Convincing: The costs are worth the benefits
+
+:::
+
+::: notes
+
+In Part 3 we build directly from the work you've completed in Parts 1 and 2
+
+- *Read slide*
+
+<br>
+
+Ok, let's be clear, I am not expecting you to solve the global human rights problem with this poster
+
+- That's **not** the goal of this exercise or the standard I will use to evaluate your work
+
+- Your job is to present a design "fix" to a non-expert viewer that they can understand and evaluate
+
+<br>
+
+What do I mean by understand and evaluate?
+
+- **REVEAL**: *Read slide*
+
+<br>
+
+EVERY design includes trade-offs, your job is to be thoughtful and clear about those trade-offs
+
+- **Does that make sense?**
+
+<br>
+
+Everybody now take a moment to reflect on their two weakness options
+
+- What would a policy "fix" look like for each one?
+
+- Do you think it would be easier to address one of these weaknesses over the other?
+
+<br>
+
+**SLIDE**: Sum it up and get feedback
+
+:::
+
+
+
+
+## Design a Fusion Day poster {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+Your assignment is to produce a research poster for Fusion Day that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source** of the weakness and **makes a recommendation** for how the international community can address this weakness.
+
+::: notes
+
+Ok, let's touch base.
+
+<br>
+
+**Is everybody clear on what I am asking you to do in this poster assignment?**
+
+<br>
+
+**Has everybody chosen the weakness they will focus on?**
+
+- *Let's make sure everybody has their institution and weakness selected*
+
+<br>
+
+**Does everybody have an idea for a policy recommendation?**
+
+- *DISCUSS tough cases and get feedback*
+
+- *If students need help on this have them walk us through Parts 1 and 2 to tee us up for Part 3 brainstorming!*
+
+<br>
+
+**SLIDE**: For next class
+
+:::
+
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Upload a draft version of your poster before class (FUSEPosterTemplate-2026.potx)**
+
+1. Include a title
+
+2. Organize the poster in three parts
+
+3. Outline each part (bullet points)
+
+4. Describe (or show) the evidence in each part
+
+::: notes
+
+**Questions on the assignment?**
+
+<br>
+
+IF time remains, let's get to work!
+
+<br>
+
+Canvas ASSIGNMENT: Fusion Poster Rough Draft
+
+Upload a draft version of your poster before class. 
+
+Your "draft" should be a complete outline of the poster on the required template (The Fusion Day Poster template: FUSEPosterTemplate-2026.potx)
+
+- The poster should have a clear title
+- The poster should be be organized in three parts (in line with the assignment prompt)
+- Outline each part using bullet points (in complete sentences), AND
+- Explain (or show) the kinds of evidence or examples you plan to include to illustrate and support your claims in each part
+
+
+
+:::
+

@@ -8,37 +8,33 @@ format: revealjs
 library(tidyverse)
 library(readxl)
 library(lubridate)
-library(sf)
-library(rnaturalearth)
-library(rnaturalearthdata)
 library(kableExtra)
+# library(sf)
+# library(rnaturalearth)
+# library(rnaturalearthdata)
 
-knitr::opts_chunk$set(echo = FALSE,
-                      eval = TRUE,
-                      error = FALSE,
-                      message = FALSE,
-                      warning = FALSE,
-                      comment = NA)
-
-d <- read_excel("../../Data/Kyoto_Protocol_and_WDI/Data-Kyoto_Protocol_Effectiveness.xlsx", na = c("NA", "")) %>%
+d <- read_excel("../../Data/DATA-Kyoto_VDem_WDI1998-2012.xlsx", na = "NA") |>
   mutate(
-    Kyoto_Sig = ymd(Signature),
-    Kyoto_Rat = ymd(Ratification),
-    Signed = if_else(!is.na(Kyoto_Sig), "Signed", "Didn't Sign"),
-    Ratified = if_else(!is.na(Kyoto_Rat), "Ratified", "Didn't Ratify"),
-    Signature = NULL,
-    Ratification = NULL
-  ) |>
-  select(Country, ccode, Kyoto_Sig:Ratified, everything())
+    signature_date = ymd(signature_date),
+    binding_date = ymd(binding_date)
+  )
+
+# For comparisons
+unfccc <- read_excel("../../Data/DATA-UNFCCC_VDem_WDI1992.xlsx", na = "NA") |>
+  mutate(
+    signature_date = ymd(signature_date),
+    binding_date = ymd(binding_date),
+    open_dte = ymd("1992-06-03"),
+    rat_diff = binding_date - open_dte,
+    rat_diff_yrs = rat_diff/365
+  )
 ```
 
 <br>
 
-**IV. International Institutions for Aggregate Effort**
+**Section 3: How effective have international institutions been in addressing global climate change?**
 
-- Effectiveness Analysis
-
-- Kyoto Protocol to the United Nations Framework Convention on Climate Change
+- Analyzing the effectiveness of the Kyoto Protocol to the United Nations Framework Convention on Climate Change
 
 <br>
 
@@ -50,1339 +46,648 @@ Justin Leinaweaver (Fall 2026)
 
 **Prep for Class**
 
-1. ...
+1. Review Canvas submissions
+
+2. Links
+
+    - Data: DATA-Kyoto_VDem_WDI1998-2012.xlsx
+    
+    - [Review the reservations attached to the Kyoto Protocol](https://treaties.un.org/pages/viewdetails.aspx?src=treaty&mtdsg_no=xxvii-7-a&chapter=27&clang=_en)
 
 <br>
 
-This week we've begun exploring international institutions for aggregate effort.
+**REMINDER:** IDEA evaluation window closes on the 25th
+
+- IFF everyone in class completes the evals before the deadline window closes I will give everyone FIVE points of extra credit on the final
 
 <br>
 
-**Refresh my memory, what is an aggregate effort institution?**
+This week we've been unpacking and analyzing the Kyoto Protocol to the United Nations Framework Convention on Climate Change
 
-- (By aggregate effort we mean outcomes that depend on the contributions of all states)
+- Today we bring data to the table in order to evaluate the effectiveness of the institution
 
-- For our work, we'll be analyzing international institutions focused on fighting climate change
+- **SLIDE**: Q1
+
+<br>
+
+Canvas ASSIGNMENT: Analyzing the Effectiveness of the Kyoto Protocol (10 pts)
+
+Prepare for class by performing some simple data analyses. 
+
+You must do three things for each question: 1) Explain the steps you took to generate the answer, 2) Explain your answer, and 3) Provide a visualization or table to support your answer.
+
+1. How long did it take for half the countries in our sample to bind themselves to the Kyoto Protocol? How long to reach 3/4?
+2. What proportion of the Annex I states that ratified the Kyoto Protocol cut their emissions during the commitment period (2008-2012)? What was the average change in emissions for the Annex I parties?
+3. What proportion of Annex B states that ratified the Kyoto Protocol met their reduction commitment target during the commitment period (2008-2012)? What was the average change in emissions for the Annex B parties?
+
+Data Codebook
+
+- "country" and "country_code" identify the state
+- Measures of the Kyoto Protocol: "signature_date", "signed", "binding_date" and "binding" capture participation with the protocol (UN Treaty Collection 2026), "annex1" and "annexb" capture if the state is included in Annex 1 or B, and "annex_b_target" is the target given to those countries (UNFCCC 1992)
+- Measures of Democracy (3): The "polyarchy" measure is the electoral democracy index taken from the V-Dem (2026) data project. Across the period 1998-2012 I have given you the middle 50% of values for the level of electoral democracy in each state (e.g. the 25th percentile, the median and the 75th percentile).
+- Measures of Emissions (5): I have given you five measures of "total greenhouse gas emissions excluding LULUCF (% change from 1990)" from the World Bank (2026) for each year in the Kyoto Protocol's first commitment period. LULUCF stands for Land Use, Land-Use Change, and Forestry and is typically omitted because we are after a measure of gross emissions, not emissions net of any natural sinks provided by forests, grasslands, woodlands, etc.
 
 :::
 
 
 
+## Question 1 {background-image="./Images/background-scales_justice_v3.png" .center}
 
-## {background-image="./Images/13_1-UNFCCC_Conference.png" .center}
+**How long did it take for half the countries in our sample to bind themselves to the Kyoto Protocol? How long to reach 3/4?**
+
+<br>
+
+1. Process: How did you generate your answer?
+
+2. Conclusion: What was your answer?
+
+3. Communication: How did you visualize the answer?
 
 ::: notes
 
-We started by discussing three of the important legacies of the 1992 United Nations Framework Convention on Climate Change
+Touch base with the people around you
 
-<br>
-
-**What three important elements did we note were established in that treaty?**
-
-1. Article 2 clearly states the "ultimate objective": "...prevent dangerous anthropogenic interference with the climate system"
-
-2. Article 3 lays out the key principles that were selected to guide our efforts
-    - States should act to protect the system, BUT must also protect the developing world and protect economic development
-
-3. States listed in Annex I and II represent the "rich" world who are responsible to do the most and help pay for the efforts of the developing world.
-
-<br>
-
-A substantial framing exercise PLUS the UNFCCC creates the outline of what could become important delegated agents in the future.
-
-:::
-
-
-
-## Treaty Design Analysis {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Kyoto Protocol to the United Nations Framework**]
-
-[**Convention on Climate Change**]
-
-:::: {.columns}
-::: {.column width="50%"}
-![](Images/02_2-Legalization_Fig1.png)
-:::
-
-::: {.column width="50%"}
-![](Images/03_2-KLS_Table1.png)
-:::
-::::
-
-::: notes
-
-Let's apply legalization to our work last class.
-
-**How significant are the obligations, precision and delegation in the Kyoto Protocol?**
-
-<br>
-
-**Is the Kyoto Protocol "hard" or "soft" law?**
-
-<br>
-
-**Which rational design conjectures are implicated by the Kyoto Protocol?**
-
-<br>
-
-- Great example of "Flexibility due to uncertainty about the world" and "Flexibility due to distribution problems"
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Evaluating the Effectiveness of the Kyoto Protocol**]
-
-1. Which countries saw the biggest changes in GHG emissions by 2012? (biggest increases and biggest decreases)
-
-2. Did signatory states see bigger declines than non-signatory states?
-
-3. Did ratifying states see bigger declines in emissions than non-participant states?
-
-4. Did states that ratified more quickly cut emissions more than those who ratified more slowly?
-
-5. Did Annex B states that ratified see bigger declines in emissions than other states?
-
-::: notes
-
-For today I asked you to answer these questions and to be ready to explain how you did it and your confidence in the answers.
-
-<br>
-
-**Everybody ready to go?**
-
-- **Are you getting more comfortable thinking about data?**
-
-- **Manipulating a spreadsheet?**
-
-<br>
-
-In essence, I see this list as the kinds of data analyses we would need to perform if we wanted to write a research paper analyzing the effectiveness of the Kyoto Protocol
-
-- Specifically, I think we would need to establish three broad arguments
-
-<br>
-
-To do this I'm going to put you in NEW groups!
-
-- Time to stretch our legs!
-
-- *ASSIGN STUDENTS TO NEW GROUPS*
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Making an Argument**]
-
-[**Was the Kyoto Protocol Effective?**]
-
-1. Changes in emissions since 1990 are a good proxy for the climate actions in the Kyoto Protocol
-
-    - Theory
-
-::: notes
-
-The first important task for our research paper would be to make clear that the outcome data we have is appropriate for the research question we are trying to answer.
-
-- "Appropriate" is both a theoretical AND an empirical problem.
-
-<br>
-
-**In terms of theory** we need to make an argument that the specific actions required by the Kyoto Protocol (e.g. financing, technology transfers, greater reporting of emissions, etc.) would lead to actual cuts in emissions
-
-<br>
-
-**GROUPS, do you believe the sum of the climate actions required by the Kyoto Protocol will produce changes in emissions levels? Why or why not?**
-
-- Get ready to report back!
+- Show each other how you tackled the three tasks for the first question
 
 - Go!
 
-:::
+<br>
 
+**Ok, how did you generate your answers?**
 
+- **Somebody step us through their process!**
 
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Making an Argument**]
-
-[**Was the Kyoto Protocol Effective?**]
-
-1. Changes in emissions since 1990 are a good proxy for the climate actions in the Kyoto Protocol
-
-    - Theory
-    
-    - Empirics
-
-::: notes
-
-In terms of empirics: We need to demonstrate that our chosen outcome variable, changes in emissions, actually varies across the states in the sample.
+- *Get multiple people to describe their plan of attack*
 
 <br>
 
-If all the states essentially produce the same changes, then there's nothing for us to explain
+*Kyoto Protocol, Art 24.1: "This Protocol shall be open for signature and subject to ratification, acceptance or approval by States and regional economic integration organizations which are Parties to the Convention. It shall be open for signature at United Nations Headquarters in New York from 16 March 1998 to 15 March 1999. This Protocol shall be open for accession from the day after the date on which it is closed for signature. Instruments of ratification, acceptance, approval or accession shall be deposited with the Depositary."*
 
-- In other words, we couldn't show any effect of the Kyoto Protocol because the states behaved the same regardless of the treaty
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**1) Are changes in emissions since 1990 a good proxy for climate action?**]
-
-Which countries saw the biggest changes in GHG emissions by 2012? (biggest increases and biggest decreases)
-
-1. **How** did you answer these questions?
-
-2. **What** are your answers?
-
-3. How **confident** are you in the answers?
-
-::: notes
-
-Groups, dive into this question and get ready to report back.
-
-- Your job is to make sure:
-
-1. Everyone in your group can do this analysis,
-
-2. They understand the results, and 
-
-3. Can discuss how confident they are in the answer
+- *So, ratification could start from 16 March 1998*
 
 <br>
 
-*After they get started interrupt with:*
+**Ok, answer time, how long did it take for the Kyoto Protocol to hit the 50% and 75% thresholds?**
 
-**Groups, how are we attacking this question?**
+- (*Remember that only UNFCCC ratifiers could join so the n is less than 193!*)
 
-- **What specific data analyses should we perform?**
+- (50% in approximately 4.7 years (compared to 2.5 years for UNFCCC))
 
-<br>
-
-1. Sort the column ghg_2012 from highest to smallest
-
-2. Make a histogram of ghg_2012
+- (75% in approximately 7 years (compared to 3.6 years for UNFCCC))
 
 <br>
 
-Back to work!
+**If one of our tests of effectiveness is participation, how did the protocol do?**
 
-- (**SLIDE**: top 10 tables)
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-:::: {.columns}
-::: {.column width="50%"}
-**Biggest Decreases**
-
-```{r}
-# Identify top 10 and bottom 10
-d %>%
-  select(Country, ghg_2012) %>%
-  arrange(ghg_2012) %>%
-  slice(1:10) |>
-  kbl(align = c('l', 'c')) |>
-  kable_styling(font_size = 30)
-```
-:::
-
-::: {.column width="50%"}
-**Biggest Increases**
-
-```{r}
-d %>%
-  select(Country, ghg_2012) %>%
-  arrange(desc(ghg_2012)) %>%
-  slice(1:10) |>
-  kbl(align = c('l', 'c')) |>
-  kable_styling(font_size = 30)
-```
-:::
-::::
-
-::: notes
-
-**Anybody know what's going on with Equitorial Guinea?**
-
-- (**SLIDE**)
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-![](Images/13_2-EG_Oil_Production.png){style="display: block; margin: 0 auto"}
-
-::: notes
-
-*Figure from Worldometers*
+- **Is that as fast or as slow as you expected based on our analysis of its design last class?**
 
 <br>
 
-**Vital note: You must always investigate your outliers**
+Let's talk visualizations!
 
-- If there is an error, fix it or remove it
-
-- If the observation is outside the scope of the study, address it
+- **Give me examples of how you would communicate this finding to an interested audience?**
 
 <br>
 
-- [Per OPEC](https://www.opec.org/opec_web/en/about_us/4319.htm), Equitorial Guinea discovered its massive oil reserves only in 1996.
-
-- Only in 1993 did they begin extracting oil at significant levels (a few million barrels per year)
-
-- 2006-2007 went from 12m to 1.1 billion barrels per year!
-
-- [Per IMF](https://www.imf.org/external/pubs/ft/scr/2006/cr06233.pdf) the economy has exploded since then!
+**SLIDE**: I'm using line plots!
 
 <br>
 
-**So, do we need to remove Equitorial Guinea?**
+```{r, echo=TRUE}
+# Thresholds (95 and 142)
+.5 * 189
+.75 * 189
 
-- **Is it outside the scope of the question or not?**
+# Identify the date of the 97th binding action
+d |>
+  filter(binding == 1) |>
+  arrange(binding_date) |>
+  slice(95) |>
+  select(country, binding_date)
 
-<br>
+# Calculate difference and convert to years
+as.numeric((ymd("2002-12-13") - ymd("1998-03-16"))/365)
 
-I lean towards saying to remove it.
+# Identify the date of the 145th binding action
+d |>
+  filter(binding == 1) |>
+  arrange(binding_date) |>
+  slice(142) |>
+  select(country, binding_date)
 
-- This oil discovery was completely unexpected, massively distortionary and all happened AFTER the Kyoto negotiation.
-
-- Not sure we should critique a treaty for failing to deal with a problem that didn't exist when it was designed
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-:::: {.columns}
-::: {.column width="50%"}
-**Biggest Decreases**
-
-```{r}
-# Identify top 10 and bottom 10
-d %>%
-  select(Country, ghg_2012) %>%
-  arrange(ghg_2012) %>%
-  slice(1:10) |>
-  kbl(align = c('l', 'c')) |>
-  kable_styling(font_size = 30)
-```
-:::
-
-::: {.column width="50%"}
-**Biggest Increases**
-
-```{r}
-d %>%
-  select(Country, ghg_2012) %>%
-  arrange(desc(ghg_2012)) %>%
-  slice(1:10) |>
-  kbl(align = c('l', 'c')) |>
-  kable_styling(font_size = 30)
-```
-:::
-::::
-
-::: notes
-
-Our top ten lists show us that there is a significant difference between the two extremes, but 
-
-- This doesn't answer the question about whether or not this variable is empirically appropriate across the whole range of states
-
-- The extremes can differ while the bulk of observations cluster together in the middle and that would still be a problem
-
-<br>
-
-**SLIDE**: Let's visualize our histograms!
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-# Visualize 2012
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "") +
-  annotate("text", x = 2500, y = 25, label = "Equitorial\n Guinea") +
-  annotate("segment", x = 2500, xend = 2500, y = 20, yend = 5, arrow = arrow(angle = 25), color = "red")
+# Calculate difference and convert to years
+as.numeric((ymd("2005-03-31") - ymd("1998-03-16"))/365)
 ```
 
-::: notes
-
-This is a histogram of emissions changes in the dataset.
-
-**Remind me, what is a histogram?**
-
-- (A bar plot for numeric data with counts of binned numbers)
-
-<br>
-
-So, this shows us the variation in the outcome variable across all of the observations.
-
-- Let's analyze this visualization
-
-<br>
-
-**First, simply describe for me what you see here.**
-
-<br>
-
-This can be tough to analyze given how extreme the outlier is.
-
-- **SLIDE**: Let's ignore EG in order to focus on the bulk of the variation
-
 :::
 
 
 
-## {background-image="./Images/background-scales_justice_v3.png" .center}
+## Question 1 {background-image="./Images/background-scales_justice_v3.png" .center}
 
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%', cache=FALSE}
-# Visualize 2012
-x1 <- table(d$ghg_2012 < 0)
-
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "Count") +
-  xlim(-200, 1000) +
-  annotate("text", x = 600, y = c(32, 30, 28), label = c(str_c("Min: ", min(d$ghg_2012, na.rm = T)), str_c("Median: ", median(d$ghg_2012, na.rm = T)), str_c("Max: ", max(d$ghg_2012, na.rm = T))), hjust = 0, size = 4.5)
-```
-
-::: notes
-
-**Describe for me what you see here**
-
-- **How much variation across the states in the world?**
-
-<br>
-
-**Now, go deeper: Analyze the visualization**
-
-- **What does this tell us about how the states in the world are doing regarding their carbon emissions?**
-
-<br>
-
-- (**SLIDE**: Proportion cutting emissions)
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%', cache=FALSE}
-# Visualize 2012
-x1 <- table(d$ghg_2012 < 0)
-
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "Count") +
-  xlim(-200, 1000) +
-  annotate("text", x = 600, y = 25,
-           label = str_c("States Cutting Emissions\n", x1[[2]], " / ", x1[[1]]+x1[[2]], " = ", round(x1[[2]]/(x1[[1]]+x1[[2]])*100, 1), "%"),
-           size = 5)
-```
-
-::: notes
-
-States differ quite a bit on this measure which gives us a lot to work with.
-
-- This variation means we can usefully ask, does the Kyoto Protocol explain the differences betweeen the 33% who make cuts and the 66% who don't?
-
-<br>
-
-**SLIDE**: We can also visualize the emissions after grouping them using a map.
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-## V1: 3 groups
-d2 <- d |>
+```{r, fig.align='center', fig.asp=0.618}
+# Kyoto
+cumsum1 <- d |>
+  filter(binding == 1) |>
+  arrange(binding_date) |>
   mutate(
-    GHG_cat = case_when(
-      ghg_2012 < 0 ~ "Cut emissions",
-      ghg_2012 <= 100 ~ "Emissions increased (up to 2x)",
-      ghg_2012 > 100 ~ "Emissions more than doubled"
+    binding_yr = year(binding_date)
+  ) |>
+  group_by(binding_yr) |>
+  summarize(
+    count1 = n()
+    ) |>
+  ungroup() |>
+  complete(binding_yr = min(binding_yr):max(binding_yr), fill = list(count1 = 0)) |>
+  arrange(binding_yr) |>
+  mutate(
+    cumsum1 = cumsum(count1),
+    treaty = "Kyoto",
+    year2 = binding_yr - 1998
+  )
+
+# UNFCCC
+cumsum1_unfccc <- unfccc |>
+  filter(binding == 1) |>
+  arrange(binding_date) |>
+  mutate(
+    binding_yr = year(binding_date)
+  ) |>
+  group_by(binding_yr) |>
+  summarize(
+    count1 = n()
+    ) |>
+  ungroup() |>
+  complete(binding_yr = min(binding_yr):max(binding_yr), fill = list(count1 = 0)) |>
+  arrange(binding_yr) |>
+  mutate(
+    cumsum1 = cumsum(count1),
+    treaty = "UNFCCC",
+    year2 = binding_yr - 1992
+  )
+
+rbind(cumsum1, cumsum1_unfccc) |>
+  ggplot(aes(x = year2, y = cumsum1, color = treaty)) +
+  geom_line(linewidth=1.5) +
+  theme_bw() +
+  scale_x_continuous(breaks = 0:15, limits = c(0, 15)) +
+  scale_y_continuous(limits = c(0, 193)) +
+  labs(x = "Ratification Delay (years)", y = "Cumulative Sum of Treaty Ratifications",
+       title = "Participation with the global climate regime (1992-2013)",
+       caption = "Source: UN Treaty Collection (2026)") +
+  guides(color = "none") +
+  scale_color_manual(values = c("blue3", "red4")) +
+  annotate("text", x = 2, y = 160, label = "UNFCCC", size = 6, color = "red4") +
+  annotate("text", x = 5.5, y = 90, label = "Kyoto", size = 6, color = "blue3")
+```
+
+::: notes
+
+In a sense, this is the convention-protocol approach to problem-solving in action
+
+- The convention is written to maximize early and wide participation
+
+- The protocol ramps up the obligations, but hopefully, still manages to get the convention participants on board!
+
+- It takes a bit longer (evidence of substantial commitments?), but we get there in the end!
+
+<br>
+
+**Any idea why the Kyoto protocol ratification line is above the convention line?**
+
+- (Different denominators)
+
+- The convention is aiming to recruit all UN members
+
+- The protocol is aiming to recruit all convention participants
+
+<br>
+
+**SLIDE**: Q2
+
+:::
+
+
+
+## Question 2 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**What proportion of the Annex I states that ratified the Kyoto Protocol cut their emissions during the commitment period (2008-2012)? What was the median change in emissions for the Annex I parties?**
+
+<br>
+
+1. Process: How did you generate your answer?
+
+2. Conclusion: What was your answer?
+
+3. Communication: How did you visualize the answer?
+
+::: notes
+
+Touch base with the people around you
+
+- Show each other how you tackled the three tasks for the first question
+
+- Go!
+
+<br>
+
+**Ok, how did you generate your answers?**
+
+- **Somebody step us through their process!**
+
+<br>
+
+*Get multiple people to describe their plan of attack*
+
+<br>
+
+Answers time!
+
+- **What did you find from your analyses?**
+
+- **How did you show it?**
+
+<br>
+
+**SLIDE**: My version(s)
+
+- v1: Stacked bar plot - dichotomous variable
+- v2: Box plots - Compare IQRs of emissions changes
+- *SKIP: Check for democracy as a confounder since almost all Annex 1 countries are democracies*
+
+<br>
+
+```{r}
+# Classify all annex 1 states by emissions cuts or increases
+d2 <- d |>
+  filter(annex_1 == 1, binding == 1) |>
+  select(country, country_code, annex_1:ghg_1990_2012) |>
+  pivot_longer(cols = ghg_1990_2008:ghg_1990_2012, names_to = "ghg_1990", values_to = "values") |>
+  mutate(
+    cats1 = case_when(
+      values < 0 ~ "Cut Emissions",
+      values > 0 ~ "Increased Emissions"
     )
   )
 
-# Identify country identifiers
-# countrycode::guess_field(d2$ccode)
-# countrycode::guess_field(d2020_1$COW_Code_N) # genc3c, iso3c and wb 100%
+# Output
+table(d2$cats1, d2$ghg_1990)
+proportions(table(d2$cats1, d2$ghg_1990), margin = 2)
 
-#d2020_1$newcode2 <- countrycode::countrycode(d2020_1$COW_Code_A, origin = "cowc", destination = "genc3n")
-#d2020_1$newcode2 <- countrycode::countrycode(d2020_1$UN_Code_N, origin = "iso3n", destination = "genc3n")
-
-## Use rnaturalearth to define world map data
-worldmap <- ne_countries(scale = 'medium', type = 'map_units', returnclass = 'sf')
-
-# countrycode::guess_field(worldmap$un_a3) #98.7% genc3n
-# countrycode::guess_field(worldmap$adm0_a3) #98.7% iso3c
-# countrycode::guess_field(worldmap$iso_n3) #98.3% genc3n
-
-## Merge data onto worldmap
-d10 <- left_join(worldmap, d2, by = c("adm0_a3" = "ccode"))
-
-d10 |>
-  ggplot() +
-  geom_sf(aes(fill = GHG_cat)) +
-  labs(fill = "", title = "Greenhouse Gas Emissions (2012 as % 1990)") +
-  theme(legend.position = "bottom") +
-  #scale_fill_brewer(type = "seq", palette = 7)
-  scale_fill_manual(values = c("royalblue1", "orange", "red"))
+# Average change
+d2 |>
+  group_by(ghg_1990) |>
+  summarize(
+    emissions_25pct = quantile(values, probs = .25),
+    emissions_median = median(values),
+    emissions_75pct = quantile(values, probs = .75)
+  )
 ```
-
-::: notes
-
-Here I've created three groups:
-
-1. Those who cut their emissions relative to 1990 are in blue
-
-2. Emissions increases up to 100% (doubling) are in orange, and
-
-3. Emissions above 100% are in red.
-
-<br>
-
-Note that I am not creating these groups based on the Annex B thresholds.
-
-- My interest here was to see if emissions are going down, not if the arbitrary thresholds are being met.
-
-<br>
-
-**Any surprises on this map? Anything of note?**
-
-<br>
-
-**So, bottom line, are we convinced that emissions changes represent an appropriate  way to measure countries actions on climate change in both theoretical and empirical terms? Why or why not?**
-
-<br>
-
-Alright, everybody stand up and find a new group!
-
-- Go!
-
 :::
 
 
 
-## {background-image="./Images/background-scales_justice_v3.png" .center}
+## Question 2 {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**Making an Argument**]
+```{r, fig.align='center', fig.asp=0.618}
+# What proportion of the Annex I states that ratified the Kyoto Protocol cut their emissions during the commitment period (2008-2012)? 
+# What was the average change in emissions for the Annex I parties?
 
-[**Was the Kyoto Protocol Effective?**]
-
-1. Changes in emissions since 1990 are a good proxy for the climate actions in the Kyoto Protocol
-
-2. Treaty participants (signatories, ratifiers and faster ratifiers) saw bigger declines in emissions
-
-::: notes
-
-Our second task is to to demonstrate that the states that participated with the Kyoto Protocol changed their behavior more than those that didn't.
-
-- This is where we begin to connect our key predictor variables (signature, ratification and speed of ratification) to the outcome (emissions changes)
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-[**2) Did treaty participants see bigger declines in emissions?**]
-
-Check the emissions cuts of the signatories, ratifiers and speedy ratifiers
-
-1. **How** did you answer these questions?
-
-2. **What** are your answers?
-
-3. How **confident** are you in the answers?
-
-::: notes
-
-Groups let's start by agreeing on HOW we want to analyze this question
-
-**What should we make?**
-
-*ON BOARD*
-
-- Compare mean emissions in signatory vs non-signatory
-- Compare median emissions in signatory vs non-signatory
-- Scatterplot: time to ratify and ghg_2012
-
-<br>
-
-Back to work!
-
-<br>
-
-**And what did you find?**
-
-<br>
-
-I think comparing the groups will be easier with box plots
-
-- **SLIDE**: So, let's do a crash course in box plots
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-# summary(d$ghg_2012[!is.na(d$Kyoto_Sig)])
-# summary(d$ghg_2012[is.na(d$Kyoto_Sig)])
-
-
-
-# Overlay box plot on histogram
-#summary(d$ghg_2012)
-#(summary(d$ghg_2012)[[5]] - summary(d$ghg_2012)[[2]]) * 1.5
-
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "white") +
+# Stacked bar plot of the emissions categories by commitment period year
+d2 |>
+  ggplot(aes(x = ghg_1990, fill = cats1)) +
+  geom_bar(position = "fill") +
   theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "",
-       title = "REMEMBER: A histogram is a bar plot of binned numbers") +
-  coord_cartesian(xlim = c(-250, 1000))
+  scale_y_continuous(labels = scales::percent_format()) +
+  scale_x_discrete(labels = c("2008", "2009", "2010", "2011", "2012")) +
+  scale_fill_manual(values = c("dodgerblue3", "brown2")) +
+  #scale_fill_brewer(type = "qual", palette = 4, direction = -1) +
+  labs(x = "", y = "", title = "Change in greenhouse gas emissions (since 1990) during the Kyoto Protocol's commitment period for\n     all Annex I parties",
+       caption = "Source: World Bank (2026)") +
+  guides(fill = "none") +
+  annotate("text", x = 1, y = .72, label = "Decreased\nEmissions", srt = 90, size = 6, color = "white") +
+ annotate("text", x = 1, y = .22, label = "Increased\nEmissions", srt = 90, size = 6, color = "white")
 ```
 
 ::: notes
 
-Whereas a histogram tries to show you the shape of the full distribution, 
+More than half of the Annex I states cut their emissions during the first commitment period!
 
 <br>
 
-The purpose of a box plot is to focus our attention on the middle part only
-
-- Think of it like a summary of the distribution
+**SLIDE**: Box plots to unpack the actual changes in emissions
 
 :::
 
 
 
-## {background-image="./Images/background-scales_justice_v3.png" .center}
+## Question 2 {background-image="./Images/background-scales_justice_v3.png" .center}
 
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "black", fill = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "",
-       title = "Make it white to make overlapping lines easier to read") +
-  coord_cartesian(xlim = c(-250, 1000))
-```
+```{r, fig.align='center', fig.asp=0.618}
+# What proportion of the Annex I states that ratified the Kyoto Protocol cut their emissions during the commitment period (2008-2012)? 
+# What was the average change in emissions for the Annex I parties?
 
-::: notes
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "black", fill = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "",
-       title = "Add a line for the median (middle value)") +
-  coord_cartesian(xlim = c(-250, 1000)) +
-  annotate("segment", x = summary(d$ghg_2012)[[3]], xend = summary(d$ghg_2012)[[3]], y = 20, yend = 40, color = "red", linewidth = 2)
-
-```
-
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "black", fill = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "",
-       title = "Add a box for the middle 50% of values") +
-  coord_cartesian(xlim = c(-250, 1000)) +
-  annotate("rect", xmin = summary(d$ghg_2012)[[2]]-18, xmax = summary(d$ghg_2012)[[5]]+12, ymin = 20, ymax = 40, fill = "cyan2", color = "red") +
-  annotate("segment", x = summary(d$ghg_2012)[[3]], xend = summary(d$ghg_2012)[[3]], y = 20, yend = 40, color = "red", linewidth = 2)
-```
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-d %>%
-  ggplot(aes(x = ghg_2012)) +
-  geom_histogram(bins = 30, color = "black", fill = "white") +
-  theme_bw() +
-  labs(x = "Greenhouse Gas Emissions (% 1990)", y = "",
-       title = "Add whiskers for the next closest values (1.5 x IQR)") +
-  coord_cartesian(xlim = c(-250, 1000)) +
-  annotate("segment", x = summary(d$ghg_2012)[[1]], xend = summary(d$ghg_2012)[[5]] + IQR(d$ghg_2012, na.rm = TRUE) * 1.5, y = 30, yend = 30, color = "red") +
-  annotate("rect", xmin = summary(d$ghg_2012)[[2]]-18, xmax = summary(d$ghg_2012)[[5]]+12, ymin = 20, ymax = 40, fill = "cyan2", color = "red") +
-  annotate("segment", x = summary(d$ghg_2012)[[3]], xend = summary(d$ghg_2012)[[3]], y = 20, yend = 40, color = "red", linewidth = 2)
-```
-
-::: notes
-
-And here is the box plot.
-
-- The dark line the middle value
-
-- The box represents the middle 50% of the distribution
-
-- The whiskers point towards the extremes
-
-<br>
-
-**Questions on reading a box plot?**
-
-<br>
-
-**SLIDE**: Alright, let's use the tool to answer our questions
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='95%'}
-# Did signatory states see bigger declines in emissions than non-signatory states?
-
-# Overall number of Signed
-# d %>%
-#   summarize(
-#     States = n(),
-#     Signed = sum(!is.na(Kyoto_Sig)),
-#     "Didn't Sign" = sum(is.na(Kyoto_Sig)),
-#     Proportion = Signed / States
-#   ) 
-
-# Box plot
-d %>%
-  ggplot(aes(y = Signed, x = ghg_2012)) +
-  geom_vline(xintercept = 0, color = "red", linewidth=1.25) +
+# Box plots of emissions changes by commitment period year
+# d2$country[d2$ghg_1990 == "ghg_1990_2011" & d2$values > 80]
+# d2$country[d2$ghg_1990 == "ghg_1990_2012" & d2$values > 80]
+d2 |>
+  ggplot(aes(x = ghg_1990, y = values)) +
+  geom_hline(yintercept = 0, color = "red", linetype = "dashed") +
   geom_boxplot() +
   theme_bw() +
-  labs(x = "", y = "", 
-       title = "Did signatory states see bigger declines in emissions?",
-       subtitle = "Greenhouse Gas Emissions (2012 as % 1990)") +
-  coord_cartesian(xlim = c(-100, 300)) +
-  scale_y_discrete(labels = c("Didn't Sign\n(n = 108)", "Signed\n(n = 79)"))
-
-# d %>%
-#   ggplot(aes(x = Signed, y = ghg_2012)) +
-#   geom_hline(yintercept = 0, color = "red", linewidth=1.25) +
-#   geom_boxplot() +
-#   theme_bw() +
-#   labs(x = "", y = "", 
-#        title = "Did signatory states see bigger declines in emissions?",
-#        subtitle = "Greenhouse Gas Emissions (2012 as % 1990)") +
-#   coord_cartesian(ylim = c(-100, 300)) +
-#   scale_x_discrete(labels = c("Didn't Sign\n(n = 108)", "Signed\n(n = 79)"))
+  scale_x_discrete(labels = c("2008", "2009", "2010", "2011", "2012")) +
+  scale_y_continuous(breaks = seq(-70, 90, 10)) +
+  labs(x = "", y = "Change in greenhouse gas emissions (since 1990)", title = "Change in greenhouse gas emissions (since 1990) during the Kyoto Protocol's commitment period for\n     all Annex I parties",
+       caption = "Source: World Bank (2026)") +
+  annotate("text", x = 4.25, y = 85, label = "Türkiye", size = 5) +
+  annotate("text", x = 5.25, y = 92, label = "Türkiye", size = 5)
 ```
 
 ::: notes
 
-Zoom in on IQRs!
+Note the extreme outlier that is Turkiye!
 
-**Did signatory states see bigger declines in emissions?**
+- 92% higher emissions in 2012
+
+<br>
+
+The next highest change in Annex I emissions is Australia
+
+- 33% higher emissions in 2012
+
+<br>
+
+**Generally speaking though, do these box plots suggest the developed world is heading in the right direction by 2012?**
+
+<br>
+
+**SLIDE**: Q3 - Focus on the specific mandated cuts in Annex B
 
 :::
 
 
 
+## Question 3 {background-image="./Images/background-scales_justice_v3.png" .center}
 
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-# Did ratifying states see bigger declines in emissions than non-signatory states?
-# High number of rats overall
-# d %>%
-#   summarize(
-#     States = n(),
-#     Ratified = sum(!is.na(Kyoto_Rat)),
-#     "Didn't Ratify" = sum(is.na(Kyoto_Rat)),
-#     Proportion = Ratified / States
-#   ) 
-
-# summary(d$ghg_2012[d$Ratified == "Ratified"])
-# summary(d$ghg_2012[d$Ratified != "Ratified"])
-
-# Box plot
-d %>%
-  ggplot(aes(y = Ratified, x = ghg_2012)) +
-  geom_vline(xintercept = 0, color = "red") +
-  geom_boxplot(varwidth = TRUE) +
-  theme_bw() +
-  labs(x = "", y = "", 
-       title = "Did ratifying states see bigger declines in emissions?", 
-       subtitle = "Greenhouse Gas Emissions (2012 as % 1990)") +
-  coord_cartesian(xlim = c(-100, 300)) +
-  scale_y_discrete(labels = c("Didn't Ratify\n(n = 1)", "Ratified\n(n = 186)")) +
-  annotate("text", y = 1, x = 200, label = "USA!\nUSA!\nUSA!") +
-  annotate("segment", y = 1, yend = 1, x = 175, xend = 15, arrow = arrow(angle = 25), color = "red")
-
-# summary(d$ghg_2012[d$Ratified == "Ratified"])
-```
-
-::: notes
-
-**Did ratifying states see bigger declines in emissions?**
+**What proportion of Annex B states that ratified the Kyoto Protocol met their reduction commitment target during the commitment period (2008-2012)? What was the median change in emissions for the Annex B parties?**
 
 <br>
 
-**Is this almost universal participation a strong vote of effectiveness for Kyoto? Why or why not?**
+1. Process: How did you generate your answer?
 
-- (**SLIDE**: Scatter plot by time to ratify)
+2. Conclusion: What was your answer?
 
-- (**SLIDE**: Scatter plot by time to ratify omitting equitorial guinea outlier)
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-#Did states that ratified more quickly cut emissions more than those who ratified more slowly?
-
-labs1 <- d %>% filter(ghg_2012 > 475) %>% select(Country, ghg_2012, Time_to_Ratify)
-
-d %>%
-  ggplot(aes(x = Time_to_Ratify, y = ghg_2012)) +
-  geom_point() +
-  theme_bw() +
-  labs(x = "Time to Ratify (years)", y = "Greenhouse Gas Emissions (2012 as % 1990)",
-       title = "Did speedy ratifiers cut more emissions?") +
-  geom_smooth(method = "lm", se = FALSE) +
-  ggrepel::geom_label_repel(data = labs1, aes(label = Country), size = 2, min.segment.length = .2)
-```
+3. Communication: How did you visualize the answer?
 
 ::: notes
 
-**Are we surprised by this visualization?**
+Touch base with the people around you
 
-- **Why wouldn't time to ratify vary with emission levels?**
-
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-# Omit Eq Guinea and Mozambique
-d_test <- d |>
-  filter(ghg_2012 < 1000)
-
-labs2 <- d_test %>% filter(ghg_2012 > 300) %>% select(Country, ghg_2012, Time_to_Ratify)
-
-d_test %>%
-  ggplot(aes(x = Time_to_Ratify, y = ghg_2012)) +
-  geom_point() +
-  theme_bw() +
-  labs(x = "Time to Ratify (years)", y = "Greenhouse Gas Emissions (2012 as % 1990)",
-       title = "Did speedy ratifiers cut more emissions?",
-       subtitle = "(Omitting Equitorial Guinea)") +
-  geom_smooth(method = "lm", se = FALSE) +
-  ggrepel::geom_label_repel(data = labs2, aes(label = Country), size = 2, min.segment.length = .2)
-```
-
-::: notes
-
-Remove the outlier and swap the sign of the slope!
-
-**What happened to the slope of the line?**
-
-<br>
-
-**Bottom line on this discussion, what are the pros and cons of testing the effectiveness of the UNFCCC / Kyoto Protocol in these ways?**
-
-<br>
-
-Alright, everybody stand up and find a new group!
+- Show each other how you tackled the three tasks for the first question
 
 - Go!
 
-:::
+<br>
 
+**Ok, how did you generate your answers?**
 
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**Making an Argument**]
-
-[**Was the Kyoto Protocol Effective?**]
-
-1. Changes in emissions since 1990 are a good proxy for the climate actions in the Kyoto Protocol
-
-2. Treaty participants (signatories, ratifiers and faster ratifiers) saw bigger declines in emissions
-
-3. Annex B states significantly changed their emissions behavior
-
-::: notes
-
-Our final piece of the argument is to see if the data shows Annex B states do in fact take the lead on emissions cuts.
-
-- We know the UNFCCC and Kyoto Protocols put the onus on them, so do they accomplish the most?
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-[**3) Did treaty obligations matter for state behavior on climate change?**]
-
-Check the emissions cuts of the Annex B signatories, ratifiers and speedy ratifiers
-
-1. **How** did you answer these questions?
-
-2. **What** are your answers?
-
-3. How **confident** are you in the answers?
-
-::: notes
-
-Groups, dive into this final question and get ready to report back.
-
-- Your job is to make sure everyone understands HOW to answer this question with data, PLUS your answers, PLUS your confidence in them
+- **Somebody step us through their process!**
 
 <br>
 
-Let's first gather approaches
-
-- **Groups, how did you answer the question?**
+*Get multiple people to describe their plan of attack*
 
 <br>
 
-**And what did you find?**
+Answers time!
 
-- (**SLIDE**)
+- **What did you find from your analyses?**
 
-:::
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-:::: {.columns}
-::: {.column width="50%"}
-```{r, fig.retina=3, fig.asp=1, fig.align='center', out.width='100%', fig.width=6}
-## Signed
-xsig <- d %>%
-  group_by(Annex_B) %>%
-  summarize(
-    States = n(),
-    Signed = sum(!is.na(Kyoto_Sig)),
-    "Didn't Sign" = sum(is.na(Kyoto_Sig)),
-    Proportion = Signed / States
-  ) 
-
-xrat <- d %>%
-  group_by(Annex_B) %>%
-  summarize(
-    States = n(),
-    Ratified = sum(!is.na(Kyoto_Rat)),
-    "Didn't Ratify" = sum(is.na(Kyoto_Rat)),
-    Proportion = Ratified / States
-  ) 
-
-# Bar plot
-xsig %>%
-  ggplot(aes(x = Annex_B, y = Proportion)) +
-  geom_col(width = .5) +
-  theme_minimal() +
-  coord_cartesian(ylim = c(0,1)) +
-  scale_y_continuous(labels = scales::percent_format()) +
-  scale_x_discrete(labels = c("Annex B", "Non-Annex B", "Non-Participant")) +
-  labs(y = "", x = "", title = "Kyoto Protocol Signatories") +
-  annotate("text", x = 1, y = .15, label = "35 / 37\n(95%)", color = "white", size = 6) +
-  annotate("text", x = 2, y = .15, label = "44 / 150\n(29%)", color = "white", size = 6)
-```
-:::
-
-::: {.column width="50%"}
-```{r, fig.retina=3, fig.asp=1, fig.align='center', out.width='100%', fig.width=6}
-# Bar plot
-xrat %>%
-  ggplot(aes(x = Annex_B, y = Proportion)) +
-  geom_col(width = .5) +
-  theme_minimal() +
-  coord_cartesian(ylim = c(0,1)) +
-  scale_y_continuous(labels = scales::percent_format()) +
-  scale_x_discrete(labels = c("Annex B", "Non-Annex B", "Non-Participant")) +
-  labs(y = "", x = "", title = "Kyoto Protocol Ratifiers") +
-  annotate("text", x = 1, y = .15, label = "36 / 37\n(97%)", color = "white", size = 6) +
-  annotate("text", x = 2, y = .15, label = "150 / 150\n(100%)", color = "white", size = 6)
-```
-:::
-::::
-
-::: notes
-
-**Is this evidence the treaty obligations mattered for participation? Why or why not?**
-
-:::
-
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-d %>%
-  ggplot(aes(x = Time_to_Ratify, y = ghg_2012, color = Annex_B)) +
-  geom_jitter(width = .2) +
-  theme_bw() +
-  labs(x = "Time to Ratify (years)", y = "Greenhouse Gas Emissions (2012 as % 1990)",
-       title = "Ratification speed by Annex groups") +
-  geom_smooth(method = "lm", se = FALSE) +
-  coord_cartesian(ylim = c(-100, 500)) +
-  scale_color_viridis_d(begin = .4, end = .9)
-
-#summary(d$Time_to_Ratify)
-```
-
-::: notes
-
-**Does this indicate the developed world considered their emissions before ratifying Kyoto?**
-
-- (Not exactly)
-
-- Almost all the dots are on year 4.
+- **How did you show it?**
 
 <br>
 
-**SLIDE**: Box plots emissions by rat + Annex B
+**SLIDE**: My version(s)
 
-:::
+- v1: stacked bar plot - three level ordinal var - hit the target?
 
-
-
-
-## {background-image="./Images/background-scales_justice_v3.png" .center}
-
-```{r, cache=FALSE, fig.retina=3, fig.asp=0.618, fig.align='center', out.width='92%'}
-d %>%
-  filter(ccode != 'USA') %>%
-  ggplot(aes(y = Annex_B, x = ghg_2012)) +
-  geom_vline(xintercept = 0, color = "red") +
-  geom_boxplot(varwidth = TRUE) +
-  theme_bw() +
-  labs(x = "", y = "", title = "Greenhouse Gas Emissions (2012 as % 1990, omit the USA)") +
-  scale_y_discrete(labels = c("Annex B", "Non-Annex B")) +
-  coord_cartesian(xlim = c(-100, 300))
-```
-
-::: notes
-
-**What does this indicate for us?**
+<br>
 
 ```{r}
-summary(d$ghg_2012[d$Annex_B == "Annex B"])
+# What proportion of Annex B states that ratified the Kyoto Protocol met their reduction commitment target during the commitment period (2008-2012)? 
+# What was the median change in emissions for the Annex B parties?
+d3 <- d2 |>
+  filter(annex_b == 1) |>
+  mutate(
+    annex_b_target2 = annex_b_target - 100,
+    met_target = case_when(
+      round(values, 0) > annex_b_target2 ~ "Missed Target",
+      round(values, 0) == annex_b_target2 ~ "Hit Target",
+      round(values, 0) < annex_b_target2 ~ "Exceeded Target"
+    )
+  )
 
-summary(d$ghg_2012[d$Annex_B != "Annex B"])
+table(d3$met_target, d3$ghg_1990)
+proportions(table(d3$met_target, d3$ghg_1990), margin = 2)
+
+# Average change
+d3 |>
+  group_by(ghg_1990) |>
+  summarize(
+    emissions_25pct = quantile(values, probs = .25),
+    emissions_median = median(values),
+    emissions_75pct = quantile(values, probs = .75)
+  )
 ```
+:::
+
+
+
+
+## Question 3 {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r, fig.align='center', fig.asp=0.618}
+# Stacked bar plot of the emissions categories by commitment period year
+d3 |>
+  ggplot(aes(x = ghg_1990, fill = met_target)) +
+  geom_bar(position = "fill") +
+  theme_bw() +
+  scale_y_continuous(labels = scales::percent_format()) +
+  scale_x_discrete(labels = c("2008", "2009", "2010", "2011", "2012")) +
+  scale_fill_manual(values = c("dodgerblue4", "dodgerblue", "brown3")) +
+  #scale_fill_brewer(type = "qual", palette = 4, direction = -1) +
+  labs(x = "", y = "", title = "What proportion of Annex B parties met their targets from the Kyoto Protocol?",
+       fill = "",
+       caption = "Source: World Bank (2026) and the Kyoto Protocol (1998)")  +
+  theme(legend.position = "bottom")
+```
+
+::: notes
+
+I'm glad to see the emission cuts in Q2, but here we see a much more mixed story of treaty compliance
+
+- Much closer to a 50-50 split of meeting targets by 2012
 
 <br>
 
-**Bottom line on this discussion, what are the pros and cons of testing the effectiveness of the UNFCCC / Kyoto Protocol in these ways?**
+The UN itself claims the Kyoto Protocol was a success mostly by focusing on two things:
+
+<br>
+
+FIRST, something close to 364 billion USD was made available for projects in the developing world
+
+- "The majority of funding captured by our study relates to mitigation activities, mostly renewable energy generation projects and energy efficiency" (per the [Climate Policy Initiative](https://www.climatepolicyinitiative.org/publication/global-landscape-of-climate-finance-2012/)).
+
+<br>
+
+SECOND, the UN claims that the Annex I states collectively met the aggregate 5% target set in Article 4
+
+- "During this time, the emissions of the 37 developed countries that had reduction targets declined by more than 22% compared to 1990, far exceeding the initial target of 5% compared to 1990" ([UN Climate Change news source](https://unfccc.int/news/kyoto-s-second-phase-emission-reductions-achievable-but-greater-ambition-needed)).
+
+<br>
+
+**Taking all of this data analysis on board, do you think the Kyoto Protocol was an effective international institution? Why or why not?**
+
+<br>
+
+- **What are the strongest arguments in favor?**
+
+- **What are the strongest arguments against?**
+
+<br>
+
+**SLIDE**: Let's look at an emissions map in 2012 in order to set the table for our work next week
 
 :::
+
 
 
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-```{r, echo = FALSE, fig.align = 'center', out.width = '100%'}
-knitr::include_graphics("Images/13_2-Baetting_Cover.png")
+```{r, fig.align='center', fig.asp=0.618}
+library(sf)
+library(rnaturalearth)
+library(rnaturalearthdata)
+library(countrycode)
+
+# Map of Annex 1 states by emissions change in 2012
+d_annex1 <- d |>
+  filter(annex_1 == 1) |>
+  select(country, country_code, ghg_1990_2012)
+
+#guess_field(d_annex1$country_code)
+
+world <- ne_countries(scale = "medium", returnclass = "sf")
+d10 <- left_join(world, d_annex1, by = c("adm0_a3" = "country_code"))
+
+ggplot(data = d10) +
+  geom_sf(aes(fill = ghg_1990_2012)) +
+  labs(fill = "", title = "Change in greenhouse gas emissions (since 1990) during the Kyoto Protocol's commitment period for\n     all Annex I parties", caption = "Source: World Bank (2026)") +
+  #scale_fill_continuous(na.value = "white")
+  scale_fill_gradient2(na.value = "white", low = scales::muted("blue"), high = scales::muted("red"))
 ```
 
 ::: notes
 
-Shift to a published academic report trying to answer these same questions!
+Here we see the emissions changes since 1990 in Annex I countries only.
+
+- A lot of blue, which is good
+
+- BUT a few problematic reds that need to be addressed
+
+- Always glad when the data suggests the US wasn't one of the villains at this point (thanks to Clinton, GWB and Obama!)
 
 <br>
 
-Baettig, Michèle B, Simone Brander and Dieter M. Imboden. (2008). “Measuring countries' cooperation within the international climate change regime.” Environmental Science & Policy. 11(6), pp. 478–489.
+**SLIDE**: However, keeping to the Kyoto Protocol's approach means ignoring...
 
-- An attempt to identify "cooperative countries" in the world of climate governance.
+::: 
 
-- "Cooperative countries within the international climate regime are countries that commit to common goals within the framework of the UNFCCC and implement measures in line with those agreements" (Baettig, Brander and Imboden 2008, 479).
-
-:::
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide3.png" .center}
-
-::: notes
-
-The first thing these authors test is "commitment" to the UNFCCC and KP.
-
-- They construct an indicator for each that combines the ratification dummy with a measure of ratification 
-
-<br>
-
-They argue the conclusion of this is that states committed "more" to the UNFCCC than to the Kyoto Protocol
-
-<br>
-
-**What do you think of this approach to evaluating the effectiveness of these institutions and this conclusion?**
-
-:::
-
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide5.png" .center}
-
-::: notes
-
-Next the authors examine how well states have met their reporting obligations.
-
-- Per Art 12.1 of the UNFCCC: Each member must regularly submit a "National Communication (NC)" about the development of its anthropogenic emissions and the national steps taken or envisaged for climate protection"
-
-- This indicator measures whether and how fast each member state submitted its most recent report.
-
-<br>
-
-They argue the conclusion of this is that states don't tend to meet their reporting obligations 
-
-<br>
-
-**What do you think of this approach to evaluating the effectiveness of these institutions and this conclusion?**
-
-:::
-
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide7.png" .center}
-
-::: notes
-
-Next the authors examine how well developed states have done in making their required financial contributions.
-
-- They argue that this shows developing states indeed meeting their financial obligations (on average).
-
-<br>
-
-**What do you think of this approach to evaluating the effectiveness of these institutions and this conclusion?**
-
-:::
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide13.png" .center}
-
-::: notes
-
-The authors final test focuses on emissions, but with a twist!
-
-<br>
-
-Essentially, the authors assume the existence of an Environmental Kuznet's Curve.
-
-**Has anybody ever heard of the Environmental Kuznet's Curve?**
-
-<br>
-
-(**SLIDE**)
-
-:::
-
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide9.png" .center}
-
-::: notes
-
-Simon Kuznets was an economist who studied economic inequality in the 50s and 60s.
-
-- His hypothesis: economic development and economic inequality follow an inverted U-shaped relationship
-
-- As an economy grows from the beginning, inequality grows too.
-
-- At a certain point economic growth stops driving inequality and eventually additional growth begins to shrink that inequality.
-
-- The micro-causes of this aren't always clear, but the general idea is that rising wealth and standards of living lead to demands by the population for more services and better amenities.
-
-<br>
-
-**Does that make sense?**
-
-:::
-
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide10.png" .center}
-
-::: notes
-
-Somewhat later on, other economists began to apply this logic to models of pollution.
-
-- As incomes rose so too does pollution until a certain level is reached and then societal demands for a cleaner environment get louder.
-
-- Eventually, regulations follow and future economic growth actually lowers pollution.
-
-<br>
-
-A ton of literature exists debating the EKC and trying to find evidence of it all over the place.
-
-- The general takeaway has been that this trend seems to occur but primarily just on pollutants that are visible and most costly (e.g. smog, lake or river pollution leading to fish kills or sickness, etc.).
-
-<br>
-
-**Does the basic intuition make sense?**
-
-**Is it clear why the ekc only seems to work for some types of pollution and not others?**
-
-:::
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide11.png" .center}
-
-::: notes
-
-What these authors did was model the EKC for CO2 emissions in 13 EU states across time (1870-2002).
-
-- They calculated an EU average for each year and then modeled it using a cubic polynomial function.
-
-<br>
-
-And, indeed, it does seem to show an inverted U relationship.
-
-- So, first of all, that's pretty cool to see!
-
-<br>
-
-They used this to establish a baseline of development.
-
-- Countries could be compared to this trend line to see if they are developing a cleaner economy faster than the EU did.
-
-- In other words, given your current level of development is your country emitting more or fewer CO2 emissions than the avg of these EU 13 at a comparable point in their development?
-
-:::
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide12.png" .center}
-
-::: notes
-
-Technically, they do this comparison two ways.
-
-- First, the "level" component compares your current emissions (1990-1992) to the EU's EKC.
-
-- Second, the "trend" component compares the slope of your line from 1990 to 2002 to the EU's slope over that time period.
-
-<br>
-
-**Questions on this?**
-
-:::
-
-
-
-## {background-image="./Images/13_2-Baettig_oldslide13.png" .center}
-
-::: notes
-
-That brings us back to their results which, they argue, show:
-
-- Developing states appear to be doing their part
-
-- Among the 16 lowest assessed countries (score (0.2) there are five OPEC states (Kuwait, Qatar, Saudi Arabia, Libia, and Iraq) and five AI countries (Australia, Canada, United States, Belgium, and Finland), but no LDC.
-
-<br>
-
-**All in all, how good did we do with our tests as compared to this published research?**
-
-<br>
-
-Pretty good, right?!
-
-<br>
-
-**Bottom line, was the Kyoto Protocol effective?**
-
-- A mixed bag
-
-- Not sure how much credit it should get for poor countries staying poor...
-
-- On the other hand, our data does show evidence of emissions cuts
-
-:::
 
 
 
 ## {background-image="./Images/background-scales_justice_v3.png" .center}
 
-[**Next Class: The Paris Agreement**]
+```{r, fig.align='center', fig.asp=0.618}
+# Map of ALL states by emissions change in 2012
+# Equitorial Guinea (GNQ) and the Maldives (MDV) are extreme outliers; for the purposes of visualizing change their scores to 393 which is the top of the remaining
+d_2012 <- d |>
+  select(country, country_code, ghg_1990_2012)
 
-1. Dimitrov (2016): "The Paris Agreement on Climate Change: Behind Closed Doors"
+d_2012$ghg_1990_2012[d_2012$country_code == "GNQ"] <- 393
+d_2012$ghg_1990_2012[d_2012$country_code == "MDV"] <- 393
 
-2. The IPCC (1995) "AR6 Synthesis Report"
+d11 <- left_join(world, d_2012, by = c("adm0_a3" = "country_code"))
 
-3. Data-Paris_Agreement_Negotiation.xlsx
-
-4. The Paris Agreement (2015)
+ggplot(data = d11) +
+  geom_sf(aes(fill = ghg_1990_2012)) +
+  labs(fill = "", title = "Change in greenhouse gas emissions (since 1990) during the Kyoto Protocol's commitment period for all states", caption = "Source: World Bank (2026)") +
+  #scale_fill_continuous(na.value = "white")
+  scale_fill_gradient2(na.value = "white", low = scales::muted("blue"), high = scales::muted("red"))
+```
 
 ::: notes
 
-Next week we shift to the latest treaty in the global climate regime: The Paris Agreement!
+The next big challenge!
+
+- The next challenge is to broaden the efforts globally!
+
+<br>
+
+THIS is our introduction to the pre-negotiation of our next global climate institution: the Paris Agreement
+
+- Next week we shift to the pre-negotiation!
+
+<br>
+
+**SLIDE**: But first, let's talk final exam!
+
+:::
+
+
+
+
+## Final Project {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Analyzing the Effectiveness of the Paris Agreement**
+
+<br>
+
+**How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4?**
+
+::: notes
+
+Everybody go read the assignment details on Canvas
+
+- **Questions on the assignment?**
+
+<br>
+
+Feel free to start claiming countries now!
+
+<br>
+
+Let's keep this target in mind as we dive into analyzing the pre-negotiation of the Paris Agreement next class!
+
+<br>
+
+Canvas ASSIGNMENT: Section 3 - Analyzing the Effectiveness of the Paris Agreement
+
+In Section 3 of the class we have focused on answering this question: How effective have international institutions been in addressing global climate change? Over the last three weeks we have used our theories of international institutions, real world case studies and empirical data to evaluate the effectiveness of the UN Framework Convention on Climate Change and the Kyoto Protocol to the UNFCCC. 
+
+Your final assignment is to produce an analysis of the effectiveness of the Paris Agreement by focusing on the Nationally Determined Contributions (NDC) of a single country. You must choose a state party to the agreement that has submitted at least two NDCs, whose NDCs were each separated from each other by at least a few years, and who does not appear on either the least developed countries (LDC) or small island developing states (SIDS) lists. 
+
+Due by the end of the final exam window for this class is a report that answers the question: How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4? While you cannot use a single case study to provide a general answer to this question, a deeply analyzed case study is an excellent way to begin developing this effectiveness argument.
+
+Paper submission requirements:
+
+1. You must register your party selection HERE. No overlapping countries; first-come, first-served.
+2. As is true of everything else in this class, you may not use any AI tools for any aspect of this assignment (e.g. search, summary, annotation, writing, analysis or cleaning up your grammar).
+3. You must include your name and the word count at the top of the first page of the paper.
+4. You must use APA style in-text citations and include a bibliography.
+5. You must submit your paper on Canvas and, because this is the final exam, there can be no late papers accepted. 
 
 
 :::
+

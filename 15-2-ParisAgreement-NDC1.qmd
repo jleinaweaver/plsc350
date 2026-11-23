@@ -1,0 +1,180 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r, echo = FALSE, warning = FALSE, message = FALSE}
+library(tidyverse)
+```
+
+<br>
+
+**Section 3: How effective have international institutions been in addressing global climate change?**
+
+- Analyzing first submission NDCs (as required by Article 4 of the Paris Agreement)
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Check Canvas submissions
+
+2. Links
+
+    - [NDC Registry Link](https://unfccc.int/NDCREG)
+
+    - [Paris Agreement Reservations](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-d&chapter=27&clang=_en)
+
+    - [Paris Agreement Text](https://unfccc.int/sites/default/files/english_paris_agreement.pdf)
+    
+    - [Least developed countries (LDC)](https://unctad.org/topic/least-developed-countries/list)
+    
+    - [Small island developing states (SIDS)](https://www.un.org/ohrlls/content/list-sids)
+
+<br>
+
+**SLIDE**: This week we are developing answers to our section 3 research question
+
+<br>
+
+Canvas DISCUSSION: Paris Agreement - NDC 1 Case Studies
+
+For this exercise you will focus on the first NDC submitted by this state party. As with ALL our assignments, you must cite evidence to support all claims.
+
+1. What country are you analyzing?
+2. Did this state party SIGN the Paris Agreement?
+3. When did the state bind itself to the Paris Agreement? How long after the signature window opened was this binding act? (e.g. how long was the ratification delay?)
+4. On what date was this NDC submitted? How long after the binding act did they submit their first NDC?
+5. Does this NDC meet all of the requirements set forth in Article 4 of the Paris Agreement? Be specific
+6. What are the most substantial commitments being made in this NDC?
+7. Are there any attempts in the document to delay action or weaken these pledges (e.g. caveats or conditions attached to the commitments)?
+
+:::
+
+
+
+
+## Final Project {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Analyzing the Effectiveness of the Paris Agreement**
+
+<br>
+
+**How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4?**
+
+::: notes
+
+Specifically, each of you has selected a country as a case study and you will use those case studies to evaluate the effectiveness of the Paris Agreement
+
+- **Any big picture questions on this exercise so far?**
+
+<br>
+
+
+Today I want us to do two things:
+
+1. Perform a comparative case study analysis using your canvas submissions, and
+
+2. Get to work analyzing the next NDC in your country case study
+
+<br>
+
+**SLIDE**: Let's start with the comparative case study analysis
+
+:::
+
+
+
+## Comparative Case Studies  {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+**First Submission Nationally Determined Contributions (NDCs)**
+:::
+
+- What do we learn about the effectiveness of the Paris Agreement from reviewing all of these submissions?
+
+::: notes
+
+Work with the people around you:
+
+- Review the analyses submitted on Canvas for today's class, and
+
+- Get ready to report back any generalizations we can take from this work
+
+- **Questions?**
+
+- Go!
+
+<br>
+
+**Ok, what broad generalizations can we draw out from reviewing these cases?**
+
+<br>
+
+- **Do these cases all hit the requirements of Article 4?**
+
+    1. Domestic mitigation measures (Art 4.2)
+    2. That show progress over time (Art 4.3)
+    3. That represent the "highest possible ambition" adjusted for CBDR and "national circumstances" (Art 4.3)
+    4. If a developed state: "economy-wide absolute emission reduction targets" (Art 4.4)
+    5. "provide the information necessary for clarity, transparency and understanding" (Art 4.8)
+    6. "Parties shall promote environmental integrity, transparency, accuracy, completeness, comparability and consistency, and ensure the avoidance of double counting" (Art 4.13)
+
+- **Any differences between the fast and slow ratifiers in terms of the ambitiousness of the mitigation pledges?**
+
+- **Any significant examples of conditionality in these cases?**
+
+    - **e.g. states saying their cuts depend on other things happening first**
+
+<br>
+
+A big selling point for the Paris Agreement is that we, as a community, would learn from this exercise and apply those lessons in the future
+
+- **SLIDE**: Let's see how the learning is going! NDC 2 time!
+
+:::
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Paris Agreement - NDC 2 Case Studies**
+
+- Summarize and analyze the most recent NDC submitted by your country
+
+::: notes
+
+Everybody take a look at the assignment prompt for next class
+
+- **Questions?**
+
+<br>
+
+Let's get to work!
+
+<br>
+
+Canvas DISCUSSION: Paris Agreement - NDC 2 Case Studies
+
+For this exercise you will focus on the most recent NDC submitted by this state party (unless otherwise specified). As with ALL our assignments, you must cite evidence to support all claims.
+
+1. What country are you analyzing?
+2. On what date was this NDC submitted? How long after the submission of the first NDC is this update?
+3. Does this NDC meet all of the requirements set forth in Article 4 of the Paris Agreement? Be specific
+4. What are the most substantial commitments being made in this NDC?
+5. Are there any attempts in the document to delay action or weaken these pledges (e.g. caveats or conditions attached to the commitments)?
+6. How significant a progression in terms of showing ambition and progress is this latest NDC over the first NDC submitted by this state party? Please give multiple concrete examples to support your argument.
+
+:::
+

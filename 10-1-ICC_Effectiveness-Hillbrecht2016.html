@@ -172,7 +172,7 @@
 <li><p>Week 8: Explaining the Effect of the CAT on Torture</p></li>
 <li><p>Week 9: The International Criminal Court (ICC)</p></li>
 <li><p>Week 10: Can the ICC help us reduce global torture?</p></li>
-<li><p>Week 11: Case Studies of ICC Effectiveness</p></li>
+<li><p>Week 11: Wrapping-up Section 2</p></li>
 </ul>
 <aside class="notes">
 <p>Section 2 of our class has focused on a big question</p>
@@ -203,7 +203,7 @@
 <li><p><strong>Week 8: Explaining the Effect of the CAT on Torture</strong></p></li>
 <li><p><span style="color:gray;">Week 9: The International Criminal Court (ICC)</span></p></li>
 <li><p><span style="color:gray;">Week 10: Can the ICC help us reduce global torture?</span></p></li>
-<li><p><span style="color:gray;">Week 11: Case Studies of ICC Effectiveness</span></p></li>
+<li><p><span style="color:gray;">Week 11: Wrapping-up Section 2</span></p></li>
 </ul>
 <aside class="notes">
 <p>Our first attempt to answer this question focused on the impacts of the Convention Against Torture (1984)</p>
@@ -540,11 +540,14 @@
 <ul>
 <li>Leaders fighting for political survival (during wartime)</li>
 </ul>
+<div class="fragment">
 <p><strong>Institutions</strong></p>
 <ul>
 <li><p>No (or minimal) domestic legal constraints on using repression or committing atrocities</p></li>
 <li><p>The ICC provides a framework for accountability at the international level</p></li>
 </ul>
+</div>
+<div class="fragment">
 <p><strong>Interactions</strong></p>
 <ul>
 <li><p>The ICC’s deterrent effect on repression or atrocities increases as:</p>
@@ -554,6 +557,7 @@
 <li>The ICC makes clear the trial will happen more quickly</li>
 </ol></li>
 </ul>
+</div>
 <aside class="notes">
 <p><strong>Ok, what do you think? Am I missing anything you’d like to add?</strong></p>
 <p><br></p>
@@ -615,7 +619,49 @@
 <li><p>Cumulative: “This cumulative measure is predicated on the idea that each of the ICC’s actions builds on previous actions. The ICC’s actions are sequential and path dependent, meaning that the ICC cannot, for example, issue arrest warrants without first getting a referral.</p></li>
 </ul>
 <p><br></p>
-<p><strong>SLIDE</strong>: Let’s examine the analyses</p>
+<p><strong>SLIDE</strong>: Let’s examine the data</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-6" class="slide level2 center" data-background-image="./Images/background-scales_justice_v3.png">
+<h2></h2>
+
+<img data-src="Images/10_1-Hillebrecht_descriptives.png" style="display: block; margin: 0 auto" class="r-stretch"><aside class="notes">
+<p>The online appendix to this article has a bunch of information on the methodology and analyses</p>
+<ul>
+<li>But MOST importantly it has the descriptive statistics table!!</li>
+</ul>
+<p><br></p>
+<p><strong>Ok, talk to me about what you see here</strong></p>
+<ul>
+<li><strong>What do we learn about the ICC’s involvement in Libya’s war?</strong></li>
+</ul>
+<p><br></p>
+<ul>
+<li><p>Looks like the dataset has 257 days in it</p></li>
+<li><p>Huge variance in the overall number of fatalities per day (0 to 718, big SD)</p></li>
+<li><p>Focus of the analysis is on government sponsored fatalities (less than all, still bad!)</p></li>
+</ul>
+<p><br></p>
+<ul>
+<li><p>p630-631 explains the Government to Rebels, Rebels to Government, and NATO to Government variables</p>
+<ul>
+<li><p>Uses the CAMEO coding scale</p></li>
+<li><p>Provides a measure of conflict (e.g.&nbsp;threats or use of force) or cooperation between two sides (e.g.&nbsp;expressing intentions to cooperate and allowing humanitarian aid to pass through)</p></li>
+<li><p>the larger the negative number, the more conflictual the relationship between the actor pairs, and the greater the positive number, the more cooperative the relationship</p></li>
+</ul></li>
+</ul>
+<p><br></p>
+<p><strong>SLIDE</strong>: Let’s visualize the results</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -648,6 +694,8 @@
 <ul>
 <li>Not gonna lie, this does not strike me as the easiest piece of supporting evidence to interpret.</li>
 </ul>
+<p><br></p>
+<p><strong>SLIDE</strong>: We need a regression!</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -665,10 +713,78 @@
 <p><br></p>
 
 <img data-src="Images/08_1-Hillebrecht2016-Table4.png" style="display: block; margin: 0 auto" class="r-stretch"><aside class="notes">
-<p>Model 2 is a negative binomial regression</p>
+<p>Table 2 gives us the results of the primary regression analysis of the data in the paper</p>
 <ul>
-<li><p>Includes a 1 day lag (e.g.&nbsp;assumes threats take a day to impact atrocities)</p></li>
-<li><p>ICC actions all negative and significant!</p></li>
+<li><p>Let’s use our standard, big picture approach to understanding a regression table</p></li>
+<li><p>Meaning we need to focus on four characteristics of the effects:</p>
+<ol type="1">
+<li><p>their direction,</p></li>
+<li><p>their size,</p></li>
+<li><p>their significance, and</p></li>
+<li><p>their robustness</p></li>
+</ol></li>
+</ul>
+<p><br></p>
+<p>A regression is simply an attempt to explain the variation in an outcome with the variation in a set of predictors</p>
+<ul>
+<li>e.g.&nbsp;an attempt to measure a relationship</li>
+</ul>
+<p><br></p>
+<p><strong>What is the outcome variable Hilleberecht is explaining?</strong></p>
+<ul>
+<li><p>(The change in the number of fatalities the next day)</p></li>
+<li><p>So, a leader kills 25 people on day t, how many more or less are killed on day t + 1</p></li>
+</ul>
+<p><br></p>
+<p>As with all other aspects of statistical analysis, variable type determines the tool</p>
+<ul>
+<li><p>The outcome here is a count of fatalities, so, we need a regression that can explain counts (e.g.&nbsp;a poisson or negative binomial regression)</p></li>
+<li><p>Hillebrecht is using a negative binomial regression</p></li>
+</ul>
+<p><br></p>
+<p><strong>First, what is the direction of effect measured here?</strong></p>
+<ul>
+<li><strong>In other words, after the ICC takes an action do the number of fatalities the next day increase or decrease?</strong></li>
+</ul>
+<p><br></p>
+<p>Note that Model 2 reported here evaluates each distinct type of ICC action separately</p>
+<ul>
+<li>Model 5 focuses on the cumulative effect of each additional ICC action</li>
+</ul>
+<p><br></p>
+<p><strong>Second, given the variation in the descriptive stats table for government sponsored fatalities, how big are these effects?</strong></p>
+<ul>
+<li><p>(Descriptives: Min = 0, Max = 334, Mean = 4.13, SD = 30.25)</p></li>
+<li><p>On average, ICC actions move the mean down to almost zero!</p></li>
+<li><p>With case assignment having a much larger effect!</p></li>
+</ul>
+<p><br></p>
+<p><strong>Third, are the results statistically significant?</strong></p>
+<ul>
+<li><p>(first four yes, last three no)</p></li>
+<li><p>Seems a mixed bag to me…</p></li>
+</ul>
+<p><br></p>
+<p><strong>SLIDE</strong>: To check robustness we have to see the WHOLE table!</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section-7" class="slide level2 center" data-background-image="./Images/background-scales_justice_v3.png">
+<h2></h2>
+
+<img data-src="Images/10_1-Hillebrecht2016-Table2.png" style="display: block; margin: 0 auto" class="r-stretch"><aside class="notes">
+<p><strong>Do all of the model specifications here support the idea that these effects are robust to different specifications of the variables?</strong></p>
+<ul>
+<li>(Fairly consistent effect sizes, directions and significances)</li>
 </ul>
 <p><br></p>
 <p><strong>So, per Hillebrecht (2016), has the ICC been effective?</strong></p>
@@ -690,7 +806,7 @@
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-6" class="slide level2 center smaller" data-background-image="./Images/background-scales_justice_v3.png">
+<section id="section-8" class="slide level2 center smaller" data-background-image="./Images/background-scales_justice_v3.png">
 <h2></h2>
 <p><strong>Hillebrecht (2016): Interactions</strong></p>
 <ul>
@@ -731,7 +847,7 @@
 <section id="for-next-class" class="slide level2 center" data-background-image="./Images/background-scales_justice_v3.png">
 <h2>For Next Class</h2>
 <p><br></p>
-<p>Hillebrecht, C., &amp; Straus, S. (2017). Who Pursues the Perpetrators? State Cooperation with the ICC. Human Rights Quarterly, 39(1), 162–188.</p>
+<p>Hillebrecht, C., &amp; Straus, S. (2017). Who Pursues the Perpetrators? State Cooperation with the ICC. <em>Human Rights Quarterly</em>, 39(1), 162–188.</p>
 <aside class="notes">
 <p><strong>Questions on the assignment?</strong></p>
 <p><br></p>

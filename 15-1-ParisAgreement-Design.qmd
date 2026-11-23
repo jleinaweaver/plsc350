@@ -1,0 +1,694 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r, echo = FALSE, warning = FALSE, message = FALSE}
+library(tidyverse)
+```
+
+<br>
+
+**Section 3: How effective have international institutions been in addressing global climate change?**
+
+- Analyzing the design of the Paris Agreement to the United Nations Framework Convention on Climate Change
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Check Canvas submissions
+
+2. Open your coding spreadsheet for the Paris Agreement: CODING-Paris_Agreement.xlsx
+
+3. Links
+
+    - [NDC Registry Link](https://unfccc.int/NDCREG)
+
+    - [Paris Agreement Reservations](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-d&chapter=27&clang=_en)
+
+    - [Paris Agreement Text](https://unfccc.int/sites/default/files/english_paris_agreement.pdf)
+    
+    - [Least developed countries (LDC)](https://unctad.org/topic/least-developed-countries/list)
+    
+    - [Small island developing states (SIDS)](https://www.un.org/ohrlls/content/list-sids)
+
+<br>
+
+**SLIDE**: Welcome back from break!
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in addressing global climate change?**
+
+- Week 12: Defining and Measuring the Outcome
+
+- Week 13: The United Nations Framework Convention on Climate Change (UNFCCC)
+
+- Week 14: The Kyoto Protocol
+
+- Week 14.5: Pre-Negotiation of the Paris Agreement
+
+- Week 15: The Paris Agreement and Nationally Determined Contributions (NDCs)
+
+::: notes
+
+Section 3 of our class has focused on answering this big RQ
+
+- How effective have international institutions been in addressing global climate change?
+
+<br>
+
+Over the last four weeks we have:
+
+- unpacked the outcome, and
+
+- analyzed the lineage of international institutions designed to combat climate change
+
+<br>
+
+**SLIDE**: Our final project of the semester is to evaluate the Paris Agreement
+
+:::
+
+
+
+
+## Final Project {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Analyzing the Effectiveness of the Paris Agreement**
+
+<br>
+
+**How effective has the Paris Agreement been in leading state parties to propose NDCs that meet or exceed all of the obligations discussed in Article 4?**
+
+::: notes
+
+The Paris Agreement represents the current approach being used by the international community to combat climate change
+
+- Our final work of the semester will be to evaluate the effectiveness of this agreement
+
+<br>
+
+**Has everybody picked a country to analyze that meets the requirements of the assignment?**
+
+- "You must choose a state party to the agreement that has submitted at least two NDCs, whose NDCs were each separated from each other by at least a few years, and who does not appear on either the least developed countries (LDC) or small island developing states (SIDS) lists." 
+
+    - [Least developed countries (LDC)](https://unctad.org/topic/least-developed-countries/list)
+    
+    - [Small island developing states (SIDS)](https://www.un.org/ohrlls/content/list-sids)
+
+<br>
+
+**Has everybody claimed their country on the spreadsheet?**
+
+<br>
+
+**SLIDE**: Ok, in order to evaluate the NDCs we need to analyze the design of the Paris Agreement itself
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/15_1-paris_logo.jpeg){.absolute width="400"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### How does the Paris Agreement create aggregate gains from cooperation?
+
+::: notes
+
+Share what you submitted for Q1 on Canvas with the people around you and get ready to report back
+
+- **Big picture, in what ways does the Paris Agreement generate aggregate gains from cooperation?**
+
+- Go!
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+My stab: The Paris Agreement...
+
+<br>
+
+*My notes and class notes (FA26)*
+
+- 2 - Big picture aims (mostly from prior treaties in the climate lineage)
+- 3 - Add big picture aims that ALL parties to be ambitious and progress commitments over time	Create an Aggregate Gain	
+- 4.1	- We must achieve peak emissions "as soon as possible" and then "to undertake rapid reductions"
+- 4.2 - Each party must participate in the NDC process and they should focus on domestic mitigation
+- 4.3 - Each successive NDC "will represent a progression" and "reflect its highest possible ambition" (with CBDR caveats)
+- 4.4 - Developed countries must cut, developing countries should move towards cuts
+- 4.9 - New NDC every five years
+- 4.11 - Any party may revise an NDC to make it more ambitious any time
+- 4.19 All states should "strive" to develop long-term low emissions plans
+- 5.1 "Parties should take action to conserve and enhance" carbon sinks and reservoirs (e.g. forests)
+- 14 - Provides for a “global stocktake” every five years by the CoP to assess global progress on climate change (Important mechanism for ensuring collective progress despite a bottom-up approach)
+- 15 Creates an expert committee on compliance with the agreement that focuses primarily on “respective national capabilities and circumstances of Parties” (Makes sense as a compliance mechanism, BUT is primarily about adding a check to parties’ use of CBDR as a tool to weaken commitments)
+
+<br>
+
+**SLIDE**: Distribute the aggregate gains
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/15_1-paris_logo.jpeg){.absolute width="400"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### How does the Paris Agreement distribute the aggregate gains of cooperation?
+
+::: notes
+
+Share what you submitted for Q2 on Canvas with the people around you and get ready to report back
+
+- **Big picture, in what ways does the Paris Agreement distribute aggregate gains from cooperation?**
+
+- Go!
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+My stab: The Paris Agreement...
+
+<br>
+
+*My notes and class notes (FA26)*
+
+- 5.2 - "Parties are encouraged" to finance and incentivize forest protection (The forest sinks are primarily in the developing world so we pay them to not use these resources)
+- 7 - Parties establish “global goal on adaptation of enhancing adaptive capacity, strengthening resilience and reducing vulnerability to climate change” (Establishes the idea that parties (e.g. those pursuing mitigation) should be supported in their adaptation needs)
+- 8 - “Parties should enhance understanding, action and support”, with respect to loss and damage. This means cooperating on early warning systems, emergency preparedness, etc	 (Establishes the idea that parties (e.g. those pursuing mitigation) should be supported in their concerns about loss and damage with specific examples that avoid paying for harms but do include facilitating the means to avoid and minimize future harms)
+- 9 - Developed countries should provide financial resources to assist developing countries both mitigate and adapt
+- 10 - Parties should develop and share technologies that help us mitigate AND adapt to climate change
+- 11 - All parties should assist in capacity building in the least developed countries
+- 12 - Parties shall cooperate to “enhance climate change education, training, public awareness, public participation and public access to information”
+
+<br>
+
+**SLIDE**: Deter non-participation
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/15_1-paris_logo.jpeg){.absolute width="400"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### How does the Paris Agreement deter non-participation?
+
+::: notes
+
+Share what you submitted for Q3 on Canvas with the people around you and get ready to report back
+
+- **Big picture, in what ways does the Paris Agreement deter non-participation?**
+
+- Go!
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+My stab: The Paris Agreement...
+
+<br>
+
+*My notes and class notes (FA26)*
+
+- 4.5 - Support provided to developing countries for meeting Art 4 obligations
+- 4.6 - Special accommodations for SIDS and LDCs
+- 4.7 - Mitigation co-benefits from adaptation and economic diversification may be counted as emission cuts
+- **4.15 - While implementing Art 4 don't forget the concerns of countries you may be hurting (e.g. Saudi Arabia if you cut oil usage)! THIS IS THE WORST**
+- 4.16 - REIOs (e.g. the EU) must translate Art 4 into their circumstances
+- 4.17 - Each member of the REIO is on the hook for the terms of their arrangement
+- 4.18 - The REIO itself is also responsible for its members
+- 6 - Parties may choose to pursue “voluntary cooperation” to mitigate emissions and promote sustainable development; Rules for carbon market trading and non-market investments (e.g. invest in mitigation where it is cheaper than doing it at home) (Makes it cheaper for developed states to meet their commitments)
+- 21 - Participation threshold: 55 parties and 55% total GHGs
+- 27 - No reservations
+- 28 - No withdrawals until 3 years after entry into force and notification takes one year
+
+<br>
+
+**SLIDE**: Deter non-compliance
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/15_1-paris_logo.jpeg){.absolute width="400"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### How does the Paris Agreement deter non-compliance?
+
+::: notes
+
+Share what you submitted for Q4 on Canvas with the people around you and get ready to report back
+
+- **Big picture, in what ways does the Paris Agreement deter non-compliance?**
+
+- Go!
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+My stab: The Paris Agreement...
+
+<br>
+
+*My notes and class notes (FA26)*
+
+- 4.8 - NDCs must "provide the information necessary for clarity, transparency and understanding"
+- 4.10 - CoP will "consider" common time frames for future NDCs
+- 4.12 - All NDCs are public
+- 4.13 - Emissions accounting must "promote environmental integrity, transparency, accuracy, completeness, comparability and consistency, and ensure the avoidance of double counting"
+- 4.14 - Apply the same standards to accounting for "removals"
+- 13 - Creates the “enhanced transparency framework” for tracking everything treaty related (emissions, NDC progress, adaptation efforts, finance, tech transfer) and subjects all reporting to expert review
+- 16 - Sets up the CoP for regular meetings to provide oversight of the implementation of the agreement
+- 17 - Transfers convention secretariat to the agreement
+- 18 - Transfers convention subsidiary bodies (1. science and technology, 2. implementation) to the agreement
+- 22 - Amendments procedure
+- 23 - Adoption of annexes procedure
+- 24 - Dispute settlement
+
+<br>
+
+**SLIDE**: Deter entry by third parties
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/15_1-paris_logo.jpeg){.absolute width="400"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### How does the Paris Agreement deter entry by third parties?
+
+::: notes
+
+Share what you submitted for Q5 on Canvas with the people around you and get ready to report back
+
+- **Big picture, in what ways does the Paris Agreement deter entry by third parties?**
+
+- Go!
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+My stab: The Paris Agreement...
+
+<br>
+
+*My notes and class notes (FA26)*
+
+- Basically, all the adaptability aspects in the treaty could do this (e.g. amendments, monitoring by the CoP, annexes, etc)
+
+<br>
+
+**SLIDE**: Final exam requires us to dig deeply into Article 4
+
+:::
+
+
+
+## Final Project {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Analyzing the Effectiveness of the Paris Agreement**
+
+<br>
+
+**What are the specific requirements for an NDC outlined by Article 4?**
+
+::: notes
+
+Ok, let's unpack Article 4
+
+- **What are the specific criteria in Article 4 that we can use to evaluate the NDCs?**
+
+- (*ON BOARD*)
+
+<br>
+
+**SLIDE**: My List
+
+<br>
+
+1. Domestic mitigation measures (Art 4.2)
+2. That show progress over time (Art 4.3)
+3. That represent the "highest possible ambition" adjusted for CBDR and "national circumstances" (Art 4.3)
+4. If a developed state: "economy-wide absolute emission reduction targets" (Art 4.4)
+5. "provide the information necessary for clarity, transparency and understanding" (Art 4.8)
+6. "Parties shall promote environmental integrity, transparency, accuracy, completeness, comparability and consistency, and ensure the avoidance of double counting" (Art 4.13)
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center .smaller}
+
+**What are the specific requirements for an NDC outlined by Article 4?**
+
+1. Domestic mitigation measures (Art 4.2)
+2. That show progress over time (Art 4.3)
+3. That represent the "highest possible ambition" adjusted for CBDR and "national circumstances" (Art 4.3)
+4. If a developed state: "economy-wide absolute emission reduction targets" (Art 4.4)
+5. "provide the information necessary for clarity, transparency and understanding" (Art 4.8)
+6. "Parties shall promote environmental integrity, transparency, accuracy, completeness, comparability and consistency, and ensure the avoidance of double counting" (Art 4.13)
+
+::: notes
+
+<br>
+
+**Does everybody have this list in their notes?**
+
+- This is what I want you to use when evaluating the NDCs for your final exam
+
+<br>
+
+**SLIDE**: Let's get to work on your assignment for next class
+
+:::
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Paris Agreement - NDC 1 Case Studies**
+
+- Summarize and analyze the first NDC submitted by your country
+
+::: notes
+
+Everybody take a look at the assignment prompt for next class
+
+- **Questions?**
+
+<br>
+
+Let's get to work!
+
+<br>
+
+Canvas DISCUSSION: Paris Agreement - NDC 1 Case Studies
+
+For this exercise you will focus on the first NDC submitted by this state party. As with ALL our assignments, you must cite evidence to support all claims.
+
+1. What country are you analyzing?
+2. Did this state party SIGN the Paris Agreement?
+3. When did the state bind itself to the Paris Agreement? How long after the signature window opened was this binding act? (e.g. how long was the ratification delay?)
+4. On what date was this NDC submitted? How long after the binding act did they submit their first NDC?
+5. Does this NDC meet all of the requirements set forth in Article 4 of the Paris Agreement? Be specific
+6. What are the most substantial commitments being made in this NDC?
+7. Are there any attempts in the document to delay action or weaken these pledges (e.g. caveats or conditions attached to the commitments)?
+
+
+:::
+
+
+
+
+
+
+
+
+
+
+## OLD slides
+
+Might be cool, if lots of time, to review an expert assessment of the Paris Agreement
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/14_1-PA_Design_Old1.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Today we'll start with Dimitrov Radoslav's analysis of the negotiation leading to the Paris Agreement.
+
+**What do we think of Dimitrov as a source of this information? Pros and cons?**
+
+- *Force this discussion*
+
+<br>
+
+**Overall, why does Dimitrov describe the Paris Agreement as a big success?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+![](Images/14_1-PA_Design_Old3.png){style="display: block; margin: 0 auto"}
+
+::: notes
+
+Quote from China's Closing Statement at top of paper: "The Paris Agreement is fair and just, comprehensive and balanced, highly ambitious, enduring and effective, and with legally binding force."
+
+1. (Policy obligations for all states)
+
+2. (Attempt to offer the best of a bottom-up and a top-down treaty)
+
+<br>
+
+**How does the PA blend a bottom-up and a top-down approach to institution building?**
+
+- (countries set own goals BUT int'l community oversight and pushing you to ratchet up pledges every five years)
+
+- "The new climate deal is a laissez-faire accord among nations that leaves the content of domestic policy to governments but creates international legal obligations to develop, implement, and regularly strengthen actions" (2).
+
+<br>
+
+**Who are Dimitrov's "winners" and "losers" from the PA? In terms of countries and ideas?**
+
+- **Anybody need clarification on these points?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**Winners and Losers of the Paris Agreement (Dimitrov 2016)**
+
+<br>
+
+"Strengths of the agreement pertain to principled obligations to act, regularity and progression of national policy development, international transparency and accountability" (8). 
+
+"The PA is weaker on the long-term global goal, adaptation policy, compensation for loss and damage, and technology transfer. Crucially, the PA lacks specificity on the international division of labor for reducing emissions" (8).
+
+::: notes
+
+Dimitrov argues that the PA generally favors developed countries of the North.
+
+- Basically a pledge and review system (first proposed by Japan in the 1990s. (8)
+
+<br>
+
+Least fair to the African Group and other Least Developed Countries
+
+- No reference to their special circumstances, weak on adaptation and "precludes any future claims for liability and compensation."
+
+<br>
+
+*SKIP GROUP ACTIVITY*
+
+**SLIDE**: Let's jump into the specific provisions of the Paris Agreement that Dimitrov argues were the most important 
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center .smaller}
+
+**Key provisions of the Paris Agreement (Dimitrov 2016)**
+
+- Temp increases below 2° C, pursue efforts below 1.5° C (Art 2)
+- Global emissions should peak as soon as possible (Art 4)
+- States should "intend to achieve" their NDCs (Art 4.2)
+- NDCs should be ambitious (Art 2) and be strengthened every five years
+- Developed countries take the lead, developing states should enhance their efforts in light of national circumstances (Art 4.4)
+- Developed states shall provide financial resources (Art 9)
+- Encourages market based mechanisms and carbon trading
+- Compliance done by facilitative committee whose work is "non-adversarial and non-punitive" (Art 15)
+
+::: notes
+
+Here are the key provisions of the treaty according to Dimitrov.
+
+<br>
+
+**What are the big steps forward here? Why?**
+
+<br>
+
+**Anything on this list you think was a mistake? Things we shouldn't have given away?**
+
+- *Force this discussion*
+
+<br>
+
+*SKIP DISCUSSION of Dimitrov's three reasons for success (social learning and secrecy)*
+
+<br>
+
+Let's audit Dimitrov's list!
+
+- Do you agree that each of his key provisions is accurately represented in the treaty?
+
+- Does the text of the treaty change how you understand these provisions? Why or why not?
+
+<br>
+
+**To what degree do we agree with Dimitrov's list?**
+
+<br>
+
+**Any significant delegation in the treaty?**
+
+<br>
+
+**Notes from prior classes**
+
+Article 4 contains the main guidance for states when designing their NDC submissions.
+
+- 4.1: All States - Context is GHG emissions
+- 4.2: All States - Specific domestic mitigation measures (policies)
+- 4.3: All States - Highest possible ambition BUT CBDR + national circumstances
+- 4.4: Developed only - economy-wide absolute emission reduction targets
+- 4.4: Developing only - "enhance" efforts, "encouraged" to set targets
+- 4.5: Developing only - Ambition can be contingent on financing
+- 4.7: All - adaptation co-benefits count as mitigation
+- 4.8: All - Provide all needed info for "clarity, transparency and understanding"
+
+:::
+
+
+
+
+## {background-image="./Images/14_1-Carbon_Capture_v3.png" .center}
+
+**Has the Paris Agreement been effective?**
+
+1. Are countries submitting NDCs?
+
+2. Is the COP completing the rulebook?
+
+3. Are financing obligations being met?
+
+4. Are NDC policies being implemented?
+
+5. Are countries hitting emissions targets?
+
+6. Is ambition increasing over time?
+
+::: notes
+
+There are SO MANY moving parts to the PA that effectiveness depends entirely on what part of the treaty you are evaluating!
+
+<br>
+
+1. Are countries submitting NDCs?
+    - Are they on time?
+    - Do they represent the highest ambition (given CBDR)?
+
+2. Is the COP developing the metrics needed to evaluate the NDCs?
+    - Is the global stock-take on track?
+    
+3. Is the developed world meeting its financing goals to assist the developing world in mitigation and adaptation?
+
+4. Are countries actually implementing the policies they have proposed?
+
+5. Are countries hitting the emissions targets they have pledged to hit?
+    - You might take all the proposed actions and still not hit your estimated targets!
+
+6. Over Time: Are second submission NDCs ratcheted up in ambition?
+
+<br>
+
+**Make sense?**
+
+:::
+
+    
+    

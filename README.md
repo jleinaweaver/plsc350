@@ -52,13 +52,13 @@ Data, slides and errata for my class at Drury University (PLSC350: International
 
 10-2-ICC_Effectiveness-HillbrechtStraus2017.html
 
-10-3-Fusion-Poster1.html
+10-3-ICC_Effectiveness-Cases.html
 
-11-1-Fusion-Poster2.html
+11-1-Fusion-Poster_Outline.html
 
-11-2-Fusion-Poster3.html
+11-2-Fusion-Poster_Draft.html
 
-11-3-Fusion-Poster4.html
+11-3-Fusion-Poster_Revised.html
 
 12-1-IEAs.html
 

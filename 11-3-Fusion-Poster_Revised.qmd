@@ -1,0 +1,113 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r}
+# background-size="1920px 1080px"
+library(tidyverse)
+library(readxl)
+```
+
+<br>
+
+**Section 2: How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+- Complete the research posters
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Review Canvas submissions
+
+2. HAVE THE CLASS CIRCLE UP SEMINAR STYLE
+
+<br>
+
+**SLIDE**: The assignment prompt
+
+:::
+
+
+
+
+## Design a Fusion Day poster {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+Your assignment is to produce a research poster for Fusion Day that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source** of the weakness and **makes a recommendation** for how the international community can address this weakness.
+
+::: notes
+
+Here is what you are working on this week
+
+- **Any big picture questions on the assignment?**
+
+<br>
+
+Plan for today:
+
+- I would like each of you to get some peer-feedback, and
+
+- See a bunch of examples of how other people in class are doing the assignment
+
+<br>
+
+*Split class into groups of four (NOT the usual suspects, they'll share with them anyway on their own)*
+
+- Go sit with your group!
+
+- **SLIDE**
+
+:::
+
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+Your assignment is to produce a research poster for Fusion Day that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source** of the weakness and **makes a recommendation** for how the international community can address this weakness.
+
+<br>
+
+::: {.incremental}
+
+1. What do you like?
+
+2. Is the intended takeaway from each part clear enough?
+
+3. What other cases, examples or data could be added to boost the visual aspects of the poster?
+
+:::
+::: notes
+
+Ok, groups, take a few minutes focused on each draft poster in your group to give feedback
+
+- I'll ask you to focus on three things
+
+- **REVEAL x 3**
+
+<br>
+
+**Any questions?**
+
+- Go!
+
+<br>
+
+Ok, the rest of our time today is for you to work.
+
+- The posters are due by the end of the day today
+
+- Next week we start Section 3 of our class which focuses on a new research question
+
+:::

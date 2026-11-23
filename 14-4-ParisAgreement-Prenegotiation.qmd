@@ -1,0 +1,740 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r, echo = FALSE, warning = FALSE, message = FALSE}
+library(tidyverse)
+library(readxl)
+library(rnaturalearth)
+```
+
+<br>
+
+**Section 3: How effective have international institutions been in addressing global climate change?**
+
+- The pre-negotiation of the Paris Agreement
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Check Canvas submissions
+
+2. Links
+
+    - the IPCC Fifth Assessment Report (2014)
+    
+    - Dimitrov (2016)
+    
+    - [The Paris Agreement (2015)](https://unfccc.int/sites/default/files/english_paris_agreement.pdf)
+
+<br>
+
+**SLIDE:** We're only at 60%, so let's take 5 and knock out these evals!
+
+- IFF everyone in class completes the evals before the deadline window closes I will give everyone FIVE points of extra credit on the final
+
+<br>
+
+Canvas DISCUSSION: Pre-Negotiation of the Paris Agreement
+
+1. In what specific ways does the IPCC's Fifth Assessment Report represent a leap forward in presenting the climate science to policymakers? How substantially have the conclusions changed since the Second Assessment Report in 1995? Submit at least ONE specific example to illustrate the differences.
+
+2. To what degree are paragraphs 2b and 4 in "Further advancing the Durban Platform" (Decision 1/CP.19) a continuation of the Kyoto Protocol approach? In other words, does this read like an extension of the protocol or a new approach to addressing climate change?
+
+3. There is a draft proposal of the treaty attached to the "Lima Call for Climate Action" (Decision 1/CP.20). If your aim is to design the most effective climate change treaty (which means promoting participation AND selecting rules that actually address the problem), which options would you select and why?
+    - In "C. General / Objective" there are three options for paragraph 3
+    - In "D. Mitigation" there are four options in paragraph 15 
+    - In "E. Adaptation and loss and damage" there are three options in paragraph 29
+    - In "E. Adaptation and loss and damage" there are three options in paragraph 32
+:::
+
+
+
+
+
+## IDEA Evaluations {background-image="Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+[https://drury.campuslabs.com/eval-home/](https://drury.campuslabs.com/eval-home/)
+:::
+
+::: notes
+
+10 mins to complete the course evals
+
+- IFF everyone in class completes the evals before the deadline window closes I will give everyone FIVE points of extra credit on the final
+
+<br>
+
+**SLIDE**: Big picture takeaways so far in section 3
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in addressing global climate change?**
+
+- The United Nations Framework Convention on Climate Change (1992)
+
+- The Kyoto Protocol to the UNFCCC (1998)
+
+<br>
+
+::: {.fragment}
+**What is the strongest argument we can make that these institutions have been effective?**
+:::
+::: notes
+
+Over the last three weeks we have been working to answer this research question by focusing on these two international institutions
+
+<br>
+
+**REVEAL**: At this point, what is the strongest argument we can make that these institutions HAVE been effective in addressing climate change?
+
+- Talk to the people around you and report back!
+
+<br>
+
+- (UNFCCC establishes a clear framing for climate change that prioritizes mitigation and aid to the developing world)
+
+- (UNFCCC widely and rapidly adopted)
+
+- (UNFCCC establishes infrastructure for decision-making and coordinates key ongoing negotiations by the CoPs)
+
+- (Annex B states collectively met (and exceeded!) their aggregate emissions targets under the KP)
+
+<br>
+
+**SLIDE**: The counter-argument
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in addressing global climate change?**
+
+- The United Nations Framework Convention on Climate Change (1992)
+
+- The Kyoto Protocol to the UNFCCC (1998)
+
+<br>
+
+**What is the strongest argument we can make that these institutions have been ineffective?**
+
+::: notes
+
+**And what about the counter-argument?**
+
+- **In what ways have these treaties been ineffective?**
+
+- (The UNFCCC's issue framing adopts the word "dangerous" as the kind of climate change to be prevented as opposed to an adjective justifying greater action like "serious" or "any")
+
+- (KP: Not all of the Annex B states met their targets AND some received VERY generous targets)
+
+- (The KP placed basically no concrete emission cutting requirements on the bulk of the countries in the world representing most current emissions)
+
+- (Many criticisms from the developing world that the aid being provided is not "new" so much as just repurposed from earlier pledges AND is nowhere near enough needed to mitigate and adapt to climate change)
+
+- (KP: Specific processes for accounting and measuring actual emissions left TBD)
+
+- (KP: Penalties for not meeting targets applied to second period, BUT no second period actually agreed in KP)
+
+<br>
+
+So, clearly, there is work to be done and that takes us to the final institution of our semester
+
+- **SLIDE**: The Paris Agreement
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**The Paris Agreement (2015)**
+:::
+
+![](Images/14_5-Paris_Agreement_Photo.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+The Paris Agreement was completed in 2015
+
+- This is the current international institution the world is using to address climate change
+
+- In some ways this is an obvious continuation of the convention-protocol approach embodied by the UNFCCC and the Kyoto Protocol
+
+- And in others it represents a VERY big departure from the prior models
+
+<br>
+
+Today we'll focus on the pre-negotiation of the treaty
+
+- That will include the state of the science and tracking the key decisions that moved the world from Kyoto to Paris
+
+<br>
+
+Next week we will analyze the design of the treaty and then evaluate its effectiveness
+
+<br>
+
+**SLIDE**: Just like we did with the UNFCCC, let's start with the science!
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png"}
+
+![](Images/14_4-IPCC1995-Cover.jpeg){.absolute width="250" left=0 top=0}
+
+![](Images/14_4-IPCC2014_Cover.jpeg){.absolute width="250" left=0 bottom=0}
+
+:::: {.columns}
+::: {.column width="30%"}
+
+:::
+
+::: {.column width="70%"}
+
+<br>
+<br>
+<br>
+
+::: {.fragment}
+::: {.r-fit-text}
+
+**The IPCC as a Climate Negotiator**
+
+1. How has the science evolved?
+
+2. How has the issue framing evolved?
+:::
+:::
+:::
+::::
+
+::: notes
+
+For today I asked each of you to reflect on these two reports in order to help us think about the state of the science at the time the Paris Agreement was being written
+
+<br>
+
+However, I want our evaluation to focus more than just on scientific uncertainty
+
+- The IPCC is ABSOLUTELY a climate negotiator
+
+- It's work is designed to set the agenda for the climate regime and it is useful to think of it that way
+
+<br>
+
+So, I'd like our discussion to focus on two things
+
+- **REVEAL**
+
+<br>
+
+Share what you submitted on Canvas with the people around you and get ready to report back
+
+- **In what specific ways does the IPCC's Fifth Assessment Report represent a leap forward in presenting the climate science to policymakers?**
+
+- (*PRESENT and DISCUSS each*)
+
+<br>
+
+1995 - Uncertainties abound!
+
+- Greenhouse gases are rising and this has led to positive radiative forcing (warming) (21)
+
+- Anthropogenic aerosols (particulate matter from burning fuel) contributes to "negative forcing" (temperatures going down) (21)
+
+- The climate has changed over the last 100 years BUT "There are inadequate data to determine whether consistent global changes in climate variability or weather extremes have occurred over the 20th century" (22).
+
+- "the balance of evidence suggests that there is a discernible human influence on global climate"
+
+- "Our ability to quantify the human influence on global climate is currently limited because the expected signal is still emerging from the noise of natural variability, and because there are uncertainties in key factors" (22).
+
+- Climate is expected to change in the future ("best estimates")
+
+    - "models project an increase in global mean surface air temperature relative to 1990 of about 2°C by 2100" (23)
+  
+    - "models project an increase in sea level of about 50 cm from the present to 2100"
+  
+    - We expect more extremely hot days and a decrease in the occurrence of
+extremely cold days
+
+    - "...more severe droughts and/or floods in some places and less severe droughts and/or floods in other places"
+
+2014
+
+- "Human influence on the climate system is clear..." (SPM 1) and "unequivocal" (SPM 1.1)
+
+- "Recent climate changes have had widespread impacts on human and natural systems" (SPM 1) and "many of the observed changes are unprecedented over decades to millennia" (SPM 1.1)
+
+- We are causing it! "Their effects, together with those of other anthropogenic drivers, have been detected throughout the climate system and are extremely likely to have been the dominant cause of the observed warming since the mid-20th century" (SPM 1.2)
+
+- the high likelihood is that human emissions have led directly to more extreme weather events (7-8)
+
+- SPM 2 (**Issue framing!**): "Continued emission of greenhouse gases will cause further warming and long-lasting changes in all components of the climate system, increasing the likelihood of severe, pervasive and irreversible impacts for people and ecosystems. Limiting climate change would require substantial and sustained reductions in greenhouse gas emissions which, together with adaptation, can limit climate change risks" (8).
+
+- SPM 2.3: "Climate change will amplify existing risks and create new risks for natural and human systems. Risks are unevenly distributed and are generally greater for disadvantaged people and communities in countries at all levels of development" (13).
+
+- And so much more...
+
+<br>
+
+Bottom line time:
+
+**FIRST, How much has our scientific uncertainty shrunk in these 10 years?**
+
+- (MASSIVELY)
+
+- (The climate is changing in DANGEROUS ways and we caused it)
+
+<br>
+
+**SECOND, How much has the style of the policymaker summary changed in 10 years?**
+
+- (In every conceivable way: Much clearer writing, more graphics, and much more explicit issue framing)
+
+<br>
+
+**Has the IPCC gone too far in its advocacy approach?**
+
+- **Do you have any concerns that the IPCC's evolution in style undermines its credibility?**
+
+<br>
+
+**SLIDE**: Alright, let's now track the political milestones in the pre-negotiation
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**The Durban Platform (COP17 in 2011)**
+:::
+
+![](Images/14_5-Durban_Platform.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+The Durban Platform, aka "Establishment of an Ad Hoc Working Group on the Durban Platform for Enhanced Action", was agreed in South Africa at COP17 in 2011
+
+<br>
+
+**Remind me, where are we in the Kyoto Protocol in 2011?**
+
+- (The protocol was agreed in 1998 and proposed cuts for the developed world during its first commitment phase from 2008 - 2012)
+
+- BUT, the KP provides no details on a second commitment period, SO...
+
+- COP 17 is feeling the pressure and they agree this platform
+
+<br>
+
+Clearly the Durban Platform is meant to provide the baseline structure for a new institution
+
+- e.g. like an actual "platform" meaning "a flat, raised surface or a base that supports an activity, structure, or system" (Merriam-Webster)
+
+<br>
+
+**By your reading of the document, does this represent any key shifts in the framing of climate change or the international approach to solving it?**
+
+<br>
+
+- Preamble
+
+    - "Recognizing that climate change represents an urgent and potentially irreversible threat to human societies and the planet and thus requires to be urgently addressed by **all Parties**..."
+
+    - "**Noting with grave concern** the significant gap between the aggregate effect of Parties’ mitigation pledges... and aggregate emission pathways consistent with having a likely chance of holding the increase in global average temperature below 2 °C or 1.5 °C above pre-industrial levels"
+    
+- Para 4: Sets a target date for the new instrument: COP21 in 1995
+
+- Para 6: Reflect on 5AR from IPCCC and "raise the level of ambition"
+
+- Para 7: We must close the "ambition gap with a view to ensuring the highest possible mitigation efforts by **all Parties**"
+
+<br>
+
+Bottom line, at COP17 in Durban, South Africa, parties established the Ad Hoc Group on the Durban Platform for Enhanced Action (ADP) to design "a protocol, another legal instrument or an agreed outcome with legal force" applicable to all UNFCCC members, shifting away from the rigid developed-versus-developing nation divide of the Kyoto Protocol.
+
+<br>
+
+**SLIDE**: Jump forward two years to Warsaw
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**Further Advancing the Durban Platform (COP19 in 2013)**
+:::
+
+![](Images/14_5-COP19_warsaw.webp){style="display: block; margin: 0 auto"}
+
+::: notes
+
+The next big milestone is the "Further advancing the Durban Platform" agreement reached in 2013 at COP19 in Warsaw, Poland
+
+- This one is a BIGGIE because it completely changes the way we approach climate commitments
+
+<br>
+
+For Q2 on Canvas I asked you to focus on paragraphs 2b and 4
+
+- Compare notes with the people around you and then report back
+
+- **How specifically is this a new approach to addressing climate change?**
+
+<br>
+
+The Kyoto Protocol set top-down obligations on the developed world
+
+- It included a ton of wiggle room in those obligations, skipped enforcement and was gamed by many of the participants (boo Australia)
+
+- And it... kind of worked? But was REALLY hard to negotiate
+
+<br>
+
+COP19 decides to skip past all that complexity and instead asks all countries to propose their own climate action plans
+
+- e.g. Intended Nationally Determined Contributions (INDCs)
+
+- e.g. self-defined national emission-reduction pledges
+
+<br>
+
+What do you think of this as a change in strategy?
+
+- **In what ways does letting each country propose its own mitigation plan help us address climate change?** 
+
+<br>
+
+**Ok, and how does this bite us in the proverbial rear-end?**
+
+- **In other words, what are the draw-backs of letting each country propose its own plan?**
+
+<br>
+
+**On balance, do you think the gains outweigh the costs of this approach? Why or why not?**
+
+<br>
+
+Well, this is the plan and that means institutional design can take a big leap forward!
+
+- **SLIDE**: Off to Lima!
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**Lima Call for Climate Action (COP20 in 2014)**
+:::
+
+![](Images/14_5-cop_lima002.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+*Note: I'm skipping the discussion of the "Lima Call for Climate Action" in favor of debating the treaty draft*
+
+<br>
+
+At COP20 in Lima, Peru we get access to the draft of the treaty that is being written
+
+- Here very clearly the framings from Durban and the approach from Warsaw have been made central to the design of the new institution
+
+<br>
+
+**First, what did you think of getting a chance to review a draft treaty?**
+
+- **Cool to see the options being actively debated, no?**
+
+<br>
+
+For your Canvas assignment I tried to pick out some substantive portions under debate that we could weigh in on together
+
+- So, let's talk!
+
+- **SLIDE**
+
+<br>
+
+*Notes on Lima*
+
+- Para 2: "...applicable to all Parties shall address in a balanced manner, inter alia, mitigation, adaptation, finance, technology development and transfer, and capacity-building, and transparency of action and support"
+
+- Para 9: Please send us your INDC
+
+- Para 10: Your INDC is more than you are doing now
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**If your aim is to design the most effective climate change treaty (which means promoting participation AND selecting rules that actually address the problem), which options would you select and why?**
+
+<br>
+
+**C. General / Objective, Paragraph 3: What is our big picture goal?**
+
+- Option 1
+
+- Option 2
+
+- Option 3
+
+
+::: notes
+
+Report back what you submitted for this decision to your group
+
+- Get ready to report back on your preferred option and be ready to explain why!
+
+- Go!
+
+<br>
+
+**Can we tell who is proposing each of these options and why?**
+
+- **e.g. developed vs developing world?**
+
+<br>
+
+**How substantial are the differences across the three options?**
+
+<br>
+
+**So, where do you end up?**
+
+- **What would your recommendation be and why?**
+
+<br>
+
+**SLIDE**: Paragraph 15
+
+:::
+
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**If your aim is to design the most effective climate change treaty (which means promoting participation AND selecting rules that actually address the problem), which options would you select and why?**
+
+<br>
+
+**D. Mitigation, Paragraph 15: How aggressive should the emission cuts be?**
+
+- Option 1
+
+- Option 2
+
+- Option 3
+
+- Option 4
+
+::: notes
+
+Report back what you submitted for this decision to your group
+
+- Get ready to report back on your preferred option and be ready to explain why!
+
+- Go!
+
+<br>
+
+**Can we tell who is proposing each of these options and why?**
+
+- **e.g. developed vs developing world?**
+
+<br>
+
+**How substantial are the differences across the three options?**
+
+<br>
+
+**So, where do you end up?**
+
+- **What would your recommendation be and why?**
+
+<br>
+
+**SLIDE**: Moving to adaptation
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**If your aim is to design the most effective climate change treaty (which means promoting participation AND selecting rules that actually address the problem), which options would you select and why?**
+
+<br>
+
+**E. Adaptation and loss and damage, paragraph 29: Who does the monitoring?**
+
+- Option 1
+
+- Option 2
+
+- Option 3
+
+::: notes
+
+Report back what you submitted for this decision to your group
+
+- Get ready to report back on your preferred option and be ready to explain why!
+
+- Go!
+
+<br>
+
+**Can we tell who is proposing each of these options and why?**
+
+- **e.g. developed vs developing world?**
+
+<br>
+
+**How substantial are the differences across the three options?**
+
+<br>
+
+**So, where do you end up?**
+
+- **What would your recommendation be and why?**
+
+<br>
+
+**SLIDE**: We end with loss and damage
+
+:::
+
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**If your aim is to design the most effective climate change treaty (which means promoting participation AND selecting rules that actually address the problem), which options would you select and why?**
+
+<br>
+
+**E. Adaptation and loss and damage, paragraph 32: Will the developed world pay for loss and damage?**
+
+- Option 1
+
+- Option 2
+
+- Option 3
+
+::: notes
+
+Report back what you submitted for this decision to your group
+
+- Get ready to report back on your preferred option and be ready to explain why!
+
+- Go!
+
+<br>
+
+**Can we tell who is proposing each of these options and why?**
+
+- **e.g. developed vs developing world?**
+
+<br>
+
+Loss and damage is a VERY contentious part of the climate change debates
+
+- "Loss and damage refer to the negative consequences of climate change on human societies and the natural environment" ([LSE 2022](https://www.lse.ac.uk/granthaminstitute/explainers/what-is-climate-change-loss-and-damage/)). 
+
+- "‘Loss and Damage’ has a distinct but contested meaning in the international climate change policy debate. It is predominately about how to support developing countries that are particularly vulnerable to the adverse effects of climate change."
+
+- In short, if the developed world caused the bulk of climate change, then they should be forced to compensate developing countries who are suffering the consequences of those choices.
+
+<br>
+
+**How substantial are the differences across the three options?**
+
+<br>
+
+**So, where do you end up?**
+
+- **What would your recommendation be and why?**
+
+<br>
+
+**SLIDE**: With time remaining, let's turn to the Paris Agreement!
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**Summarize the Paris Agreement using Barrett's (2006) Conditions**
+:::
+
+<br>
+
+What are the specific ways the treaty...
+
+1. creates an aggregate gain from cooperation?
+
+2. distributes the aggregate gains?
+
+3. deters non-participation?
+
+4. deters non-compliance?
+
+5. deters entry by third parties?
+
+::: notes
+
+I'd like us to use Barrett's (2006) "necessary conditions" to unpack the Paris Agreement
+
+- Groups, get to work!
+
+- Try classifying each piece of the treaty under these five categories
+
+- Go!
+
+<br>
+
+*Before class ends*
+
+- Completing this exercise is your assignment for next class!
+
+:::
+

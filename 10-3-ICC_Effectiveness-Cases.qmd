@@ -1,0 +1,396 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="./Images/background-scales_justice_v3.png" .center}
+
+```{r}
+# background-size="1920px 1080px"
+library(tidyverse)
+library(readxl)
+```
+
+<br>
+
+**Section 2: How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+- Is the International Criminal Court (ICC) a successful example of international delegation?
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Fall 2026)
+:::
+
+::: notes
+
+**Prep for Class**
+
+1. Review Canvas submissions - 2 discussion boards
+
+2. Save 10 mins for poster prompt and assignment discussion for next class
+
+<br>
+
+**SLIDE**: Over the last two weeks we've been analyzing the International Criminal Court
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+- [Week 6: Defining and Measuring the Outcome]{style="color:gray;"}
+
+- [Week 7: The Convention Against Torture (CAT)]{style="color:gray;"}
+
+- [Week 8: Explaining the Effect of the CAT on Torture]{style="color:gray;"}
+
+- **Week 9: The International Criminal Court (ICC)**
+
+- **Week 10: Can the ICC help us reduce global torture?**
+
+- [Week 11: Wrapping-up Section 2]{style="color:gray;"}
+
+::: notes
+
+Our work has been to consider the ICC as a predictor in our research project
+
+- Specifically, has the ICC successfully helped to reduce the use of torture and repression by governments around the world
+
+<br>
+
+To do this we've:
+
+- Unpacked principal-agent theory as a new tool for understanding international delegation,
+
+- Identified the key elements of the Rome Statute that were intended to generate the benefits of delegation,
+
+- Identified the key elements of the Rome Statute that were intended to implement the control mechanisms needed to minimize agency slack, and
+
+- Analyzed two research articles that aimed to evaluate the effectiveness of the ICC in the real world
+
+<br>
+
+**SLIDE**: Today I want us to build on the research from this week by bringing our analyses more up-to-date with case studies
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+<br>
+
+**Gathering Case Studies**
+
+- The ICC is an example of successful delegation
+
+- The ICC is a cautionary tale for what can go wrong with delegation
+
+::: notes
+
+For today I asked each of you to find us case studies we could use to think about ICC effectiveness
+
+- These are discussion boards so you have access to everybody's submissions
+
+<br>
+
+*Split class in half*
+
+- Go sit with your group and claim half the big board
+
+<br>
+
+**SLIDE**: Building an argument
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+<br>
+
+**Setting up the Argument**
+
+- Group 1: The benefits of the ICC outweigh its costs **to the member states**
+
+- Group 2: The costs of the ICC outweigh its benefits **to the member states**
+
+::: notes
+
+Group 1, focus on the benefits side of the equation
+
+- Review ALL the success cases on the discussion board and then build this argument on the board with strongest evidence
+
+- Remember, your focus is on the states, not us as individuals
+
+- It is too easy to make an argument that holding human rights abusers accountable is a good thing
+
+- Your job is to make an argument that states benefit from participating in the ICC
+
+<br>
+
+Group 2, focus on the costs side of the equation
+
+- Review ALL the failure cases on the discussion board and then build this argument on the board with strongest evidence
+
+- Focus on the costs to the states
+
+<br>
+
+**Questions?**
+
+- Work directly on the board and let's get to it!
+
+<br>
+
+**SLIDE**: *After each group has a list of PA benefits or costs shift them to the harder argument you want them to make!*
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+<br>
+
+**Making the Argument**
+
+- Group 1: ALL non-member states should join the ICC (even if they fear investigation / prosecution)
+
+- Group 2: All member states should leave the ICC / the ICC should be dissolved
+
+::: notes
+
+
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+**Bottom line where do we end up on this question?**
+
+- **Has more recent history built a stronger benefits or costs case for the ICC? Why?**
+
+<br>
+
+**SLIDE**: Our plan for next week
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+**How effective have international institutions been in reducing the use of torture by governments around the world?**
+
+- [Week 6: Defining and Measuring the Outcome]{style="color:gray;"}
+
+- [Week 7: The Convention Against Torture (CAT)]{style="color:gray;"}
+
+- [Week 8: Explaining the Effect of the CAT on Torture]{style="color:gray;"}
+
+- [Week 9: The International Criminal Court (ICC)]{style="color:gray;"}
+
+- [Week 10: Can the ICC help us reduce global torture?]{style="color:gray;"}
+
+- **Week 11: Wrapping-up Section 2**
+
+::: notes
+
+In Section 2 of the class we have focused on answering this question
+
+- Next week we wrap up our work and take stock of what we have learned
+
+- Specifically, I'd like to see what YOU have learned from our work in this section of the class
+
+<br>
+
+Here's how we're going to do that
+
+- **SLIDE**: Over the next week, each of you will design a poster for Fusion Day next Spring
+
+:::
+
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**Assignment: Design a Fusion Day poster**
+:::
+
+![](Images/10_3-Fusion_Day.jpg){style="display: block; margin: 0 auto"}
+
+::: notes
+
+**Has anybody done a Fusion Day poster before?**
+
+<br>
+
+I love this exercise for a number of reasons:
+
+<br>
+
+FIRST, we have been investigating an incredibly important research question
+
+- Political violence by governments is on the rise and we need to better understand what can be done to combat it
+
+<br>
+
+SECOND, you will never understand a topic well until you try to teach it to other people
+
+- Your target audience are non-experts and that means you have to find a way to explain a complicated topic in simple terms
+
+<br>
+
+THIRD, our work in Section 2 of the class is at the cutting edge of our knowledge
+
+- Nobody in that audience knows the answer to this question, AND
+
+- There's a ton of debate amongst experts too!
+
+- You get to introduce a true unknown to an audience that wants to better understand the world!
+
+<br>
+
+The assignment prompt is on Canvas, but let's talk through the assignment in chunks
+
+- **SLIDE**: The big picture assignment prompt
+
+:::
+
+
+
+## {background-image="./Images/background-scales_justice_v3.png" .center}
+
+::: {.r-fit-text}
+**Assignment: Design a Fusion Day poster**
+:::
+
+<br>
+
+Your assignment is to produce a research poster for Fusion Day that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source** of the weakness and **makes a recommendation** for how the international community can address this weakness. 
+
+
+::: notes
+
+*Read the slide*
+
+<br>
+
+Essentially your job is to make a policy recommendation argument
+
+- e.g. Something specific you believe should be implemented to change or supplement these institutions to make them more effective
+
+<br>
+
+BECAUSE our target audience is made up of non-experts I am specifically requiring this be done in three parts
+
+<br>
+
+Part 1 is to clearly identify the problem you are focusing on
+
+- Don't assume the audience understands the state of the world, and definitely don't assume they've heard of these institutions
+
+- Part 1 is really about making sure the audience understands the importance of the problem
+
+- **Does that make sense?**
+
+<br>
+
+Part 2 is your chance to apply our research tools to the problem you have identified
+
+- Legalization, rational design, principal-agent theory and the research articles we read all attempt to explain the WHY behind what we see in the world
+
+- Part 2 is about using those tools to help the audience understand how we get to this point
+
+- **Does that make sense?**
+
+<br>
+
+In Part 3 you propose a specific recommendation for how the international community could address the problem
+
+- A convincing recommendation must be built on the importance of the problem and some understanding of why it exists!
+
+- In other words, Part 3 is only possible once you've effectively walked them through Parts 1 and 2
+
+- **Does that make sense?**
+
+<br>
+
+We will spend all of our classes next week (Week 11) working on the posters and they will be due at the end of the week (Oct 30th).
+
+- **Any big picture questions on the assignment?**
+
+<br>
+
+**SLIDE**: Step 1 in working toward this goal
+
+<br>
+
+Canvas ASSIGNMENT: Section 2 - Fusion Day Poster (Oct 30)
+
+In Section 2 of the class we have focused on answering this question: **How effective have international institutions been in reducing the use of torture by governments around the world?** Over the last five weeks we have analyzed real world case studies, explored data projects that aim to measure torture around the world and across time, learned academic tools for analyzing the design of international institutions, applied those tools to the Convention Against Torture (CAT) and the International Criminal Court (ICC), examined the academic literature on the effectiveness of those institutions and performed our own data analyses to update and extend the findings in the literature.
+
+Your assignment is to produce a **research poster for Fusion Day** that **identifies a weakness** in the Convention Against Torture (CAT) or the International Criminal Court (ICC), **explains the source(s)** of the weakness and **makes a recommendation** for how the international community can address this weakness. 
+
+The key to this exercise is to remember that you are making an argument for a **non-expert audience**. Fusion Day brings in students, parents, faculty, and members of our community interested in seeing the research work being done on campus. My interest is in seeing **how effectively you can explain your argument to someone interested in our topic, but who has no background in international law**.
+
+We will spend all of our classes during Week 11 working on the posters and they will be due at the end of that week (Oct 30th).
+
+:::
+
+
+
+
+## For Next Class {background-image="./Images/background-scales_justice_v3.png" .center}
+
+<br>
+
+**Brainstorming for your Poster**
+
+::: {.fragment}
+
+1. Would you rather focus on the CAT or the ICC? Why?
+
+2. What is **ONE** thing your chosen institution (Q1) does poorly? (with a real-world example)
+
+3. What is a **SECOND** thing your chosen institution (Q1) does poorly? (with a real-world example)
+
+:::
+::: notes
+
+Your Canvas assignment for Monday is meant to help you get ready to attack this poster assignment
+
+- I'd like each of you to tell me which institution you want to focus on and brainstorm two options for the weakness you want to target
+
+- **REVEAL**
+
+<br>
+
+**Questions on the assignment for next class?**
+
+<br>
+
+Canvas ASSIGNMENT: Brainstorming for your Poster
+
+1. Would you rather focus your poster on the CAT or the ICC? Why?
+2. What is ONE thing your chosen institution (Q1) does poorly? (cite evidence)
+3. What is a SECOND thing your chosen institution (Q1) does poorly? (cite evidence)
+
+:::
