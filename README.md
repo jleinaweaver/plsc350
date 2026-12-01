@@ -32,9 +32,9 @@ Data, slides and errata for my class at Drury University (PLSC350: International
 
 06-3-Torture-VDem.html
 
-07-1-CAT_Design.html
+07-1-CAT_Part1_and_2.html
 
-07-2-Reservations.html
+07-2-CAT_Part3_and_Reservations.html
 
 07-3-CAT_Effectiveness-Bivariate_Analyses.html
 
@@ -64,7 +64,7 @@ Data, slides and errata for my class at Drury University (PLSC350: International
 
 12-2-Climate_Change_Impacts.html
 
-12-3-Climate_Change_Data.html
+12-3-Climate_Change_Targets.html
 
 13-1-UNFCCC-Background.html
 
@@ -78,8 +78,10 @@ Data, slides and errata for my class at Drury University (PLSC350: International
 
 14-3-KyotoProtocol-Effectiveness.html
 
-15-1-ParisAgreement-Condensed.html
+14-4-ParisAgreement-Prenegotiation.html
 
-15-2-ParisAgreement-Design.html
+15-1-ParisAgreement-Design.html
 
-15-3-ParisAgreement-NDCs.html
+15-2-ParisAgreement-NDC1.html
+
+15-3-ParisAgreement-NDC2.html
